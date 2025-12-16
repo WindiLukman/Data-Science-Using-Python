@@ -1,0 +1,115 @@
+Average_deal,Country,Country_label,INDUSTRY,STAGE,Year
+1.18887,SWE,Sweden,Energy, raw materials and utilities,VC,2016
+1.205946,SWE,Sweden,Energy, raw materials and utilities,VC,2018
+105,SWE,Sweden,Energy, raw materials and utilities,VC,2021
+815.0441543999999,SWE,Sweden,Energy, raw materials and utilities,VC,2022
+1595.084799,SWE,Sweden,Energy, raw materials and utilities,VC,2023
+141.5379152,SWE,Sweden,Energy, raw materials and utilities,VC,2024
+5.526717,SWE,Sweden,Energy, raw materials and utilities,VC,2025
+1.780129,DEU,Germany,Energy, raw materials and utilities,VC,2017
+1.4559795,DEU,Germany,Energy, raw materials and utilities,VC,2018
+4.97109675,DEU,Germany,Energy, raw materials and utilities,VC,2019
+,DEU,Germany,Energy, raw materials and utilities,VC,2020
+27.466913,DEU,Germany,Energy, raw materials and utilities,VC,2021
+18.6882478,DEU,Germany,Energy, raw materials and utilities,VC,2022
+72.6199301,DEU,Germany,Energy, raw materials and utilities,VC,2023
+409.062234,DEU,Germany,Energy, raw materials and utilities,VC,2024
+69.404208,DEU,Germany,Energy, raw materials and utilities,VC,2025
+8.6516295,CHN,China (People's Republic of),Energy, raw materials and utilities,VC,2012
+0.815067,CHN,China (People's Republic of),Energy, raw materials and utilities,VC,2014
+6.121839,CHN,China (People's Republic of),Energy, raw materials and utilities,VC,2015
+5.658303,CHN,China (People's Republic of),Energy, raw materials and utilities,VC,2016
+30.3550295,CHN,China (People's Republic of),Energy, raw materials and utilities,VC,2017
+8,CHN,China (People's Republic of),Energy, raw materials and utilities,VC,2018
+32.3559615,CHN,China (People's Republic of),Energy, raw materials and utilities,VC,2019
+73.215585,CHN,China (People's Republic of),Energy, raw materials and utilities,VC,2020
+87.40766930769232,CHN,China (People's Republic of),Energy, raw materials and utilities,VC,2021
+59.24541688461538,CHN,China (People's Republic of),Energy, raw materials and utilities,VC,2022
+142.34446094444445,CHN,China (People's Republic of),Energy, raw materials and utilities,VC,2023
+14.167826,CHN,China (People's Republic of),Energy, raw materials and utilities,VC,2024
+15.074765285714284,CHN,China (People's Republic of),Energy, raw materials and utilities,VC,2025
+10.95068,EU27,EU27,Energy, raw materials and utilities,VC,2012
+1.308001,EU27,EU27,Energy, raw materials and utilities,VC,2013
+0.7610333333333333,EU27,EU27,Energy, raw materials and utilities,VC,2014
+0.5844309999999999,EU27,EU27,Energy, raw materials and utilities,VC,2015
+1.032488,EU27,EU27,Energy, raw materials and utilities,VC,2016
+4.085584333333333,EU27,EU27,Energy, raw materials and utilities,VC,2017
+4.975332416666666,EU27,EU27,Energy, raw materials and utilities,VC,2018
+2.8640280000000002,EU27,EU27,Energy, raw materials and utilities,VC,2019
+1.270098,EU27,EU27,Energy, raw materials and utilities,VC,2020
+14.07265666,EU27,EU27,Energy, raw materials and utilities,VC,2021
+224.4715214736842,EU27,EU27,Energy, raw materials and utilities,VC,2022
+79.77318162499999,EU27,EU27,Energy, raw materials and utilities,VC,2023
+110.02281027777778,EU27,EU27,Energy, raw materials and utilities,VC,2024
+22.560011058823527,EU27,EU27,Energy, raw materials and utilities,VC,2025
+10.727582416666666,OECD,OECD countries,Energy, raw materials and utilities,VC,2012
+5.924579705882353,OECD,OECD countries,Energy, raw materials and utilities,VC,2013
+2.5992246923076925,OECD,OECD countries,Energy, raw materials and utilities,VC,2014
+6.205272125,OECD,OECD countries,Energy, raw materials and utilities,VC,2015
+3.0928975999999997,OECD,OECD countries,Energy, raw materials and utilities,VC,2016
+8.663855782608696,OECD,OECD countries,Energy, raw materials and utilities,VC,2017
+7.955755822580645,OECD,OECD countries,Energy, raw materials and utilities,VC,2018
+10.375509354838709,OECD,OECD countries,Energy, raw materials and utilities,VC,2019
+8.531505189189188,OECD,OECD countries,Energy, raw materials and utilities,VC,2020
+16.5356377625,OECD,OECD countries,Energy, raw materials and utilities,VC,2021
+81.44620906060605,OECD,OECD countries,Energy, raw materials and utilities,VC,2022
+38.73737964197531,OECD,OECD countries,Energy, raw materials and utilities,VC,2023
+45.63238404861111,OECD,OECD countries,Energy, raw materials and utilities,VC,2024
+15.146417684210526,OECD,OECD countries,Energy, raw materials and utilities,VC,2025
+10.727582416666666,GPAI,GPAI countries,Energy, raw materials and utilities,VC,2012
+5.628374777777778,GPAI,GPAI countries,Energy, raw materials and utilities,VC,2013
+2.5992246923076925,GPAI,GPAI countries,Energy, raw materials and utilities,VC,2014
+5.5846352222222215,GPAI,GPAI countries,Energy, raw materials and utilities,VC,2015
+2.946735761904762,GPAI,GPAI countries,Energy, raw materials and utilities,VC,2016
+7.47508637037037,GPAI,GPAI countries,Energy, raw materials and utilities,VC,2017
+7.289205191176471,GPAI,GPAI countries,Energy, raw materials and utilities,VC,2018
+9.327610885714286,GPAI,GPAI countries,Energy, raw materials and utilities,VC,2019
+7.2922525227272725,GPAI,GPAI countries,Energy, raw materials and utilities,VC,2020
+15.479188139534884,GPAI,GPAI countries,Energy, raw materials and utilities,VC,2021
+72.97373457792209,GPAI,GPAI countries,Energy, raw materials and utilities,VC,2022
+36.1419660862069,GPAI,GPAI countries,Energy, raw materials and utilities,VC,2023
+40.36212482530121,GPAI,GPAI countries,Energy, raw materials and utilities,VC,2024
+13.71897623076923,GPAI,GPAI countries,Energy, raw materials and utilities,VC,2025
+3.983333333333333,USA,United States,Energy, raw materials and utilities,VC,2012
+8.577142857142857,USA,United States,Energy, raw materials and utilities,VC,2013
+3.0228571428571427,USA,United States,Energy, raw materials and utilities,VC,2014
+5.001251666666667,USA,United States,Energy, raw materials and utilities,VC,2015
+4.08,USA,United States,Energy, raw materials and utilities,VC,2016
+11.521995416666664,USA,United States,Energy, raw materials and utilities,VC,2017
+11.322857142857144,USA,United States,Energy, raw materials and utilities,VC,2018
+11.855066466666667,USA,United States,Energy, raw materials and utilities,VC,2019
+10.758806611111112,USA,United States,Energy, raw materials and utilities,VC,2020
+22.533129103448275,USA,United States,Energy, raw materials and utilities,VC,2021
+36.52217841666667,USA,United States,Energy, raw materials and utilities,VC,2022
+14.700623289473684,USA,United States,Energy, raw materials and utilities,VC,2023
+36.513501793103444,USA,United States,Energy, raw materials and utilities,VC,2024
+15.266809157894736,USA,United States,Energy, raw materials and utilities,VC,2025
+27.754282,JPN,Japan,Energy, raw materials and utilities,VC,2017
+11.956019000000001,JPN,Japan,Energy, raw materials and utilities,VC,2018
+91.746466,JPN,Japan,Energy, raw materials and utilities,VC,2019
+2.4133215000000003,JPN,Japan,Energy, raw materials and utilities,VC,2020
+15.538569,JPN,Japan,Energy, raw materials and utilities,VC,2021
+12.081155,JPN,Japan,Energy, raw materials and utilities,VC,2023
+5.75653,JPN,Japan,Energy, raw materials and utilities,VC,2024
+3.8474515,JPN,Japan,Energy, raw materials and utilities,VC,2025
+42.4807425,ISR,Israel,Energy, raw materials and utilities,VC,2012
+15,ISR,Israel,Energy, raw materials and utilities,VC,2013
+3.9,ISR,Israel,Energy, raw materials and utilities,VC,2016
+10,ISR,Israel,Energy, raw materials and utilities,VC,2020
+6,ISR,Israel,Energy, raw materials and utilities,VC,2021
+14.333333333333334,ISR,Israel,Energy, raw materials and utilities,VC,2022
+27.5,ISR,Israel,Energy, raw materials and utilities,VC,2023
+2.125,CAN,Canada,Energy, raw materials and utilities,VC,2012
+2.8139563333333335,CAN,Canada,Energy, raw materials and utilities,VC,2013
+4.4766395,CAN,Canada,Energy, raw materials and utilities,VC,2014
+3.9142725,CAN,Canada,Energy, raw materials and utilities,VC,2015
+3.3771224285714285,CAN,Canada,Energy, raw materials and utilities,VC,2016
+5.382585333333334,CAN,Canada,Energy, raw materials and utilities,VC,2017
+7.45,CAN,Canada,Energy, raw materials and utilities,VC,2018
+2.66,CAN,Canada,Energy, raw materials and utilities,VC,2019
+2.2549816666666667,CAN,Canada,Energy, raw materials and utilities,VC,2020
+9.407217722222223,CAN,Canada,Energy, raw materials and utilities,VC,2021
+13.610681666666666,CAN,Canada,Energy, raw materials and utilities,VC,2022
+16.663681,CAN,Canada,Energy, raw materials and utilities,VC,2023
+18.733333333333334,CAN,Canada,Energy, raw materials and utilities,VC,2024
+16.917586625,CAN,Canada,Energy, raw materials and utilities,VC,2025

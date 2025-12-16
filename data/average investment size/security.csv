@@ -1,0 +1,124 @@
+Average_deal,Country,Country_label,INDUSTRY,STAGE,Year
+15.184667444444443,USA,United States,Digital security,VC,2012
+7.910425531914894,USA,United States,Digital security,VC,2013
+14.214444444444444,USA,United States,Digital security,VC,2014
+24.149050485294115,USA,United States,Digital security,VC,2015
+16.749285714285715,USA,United States,Digital security,VC,2016
+20.701271438356162,USA,United States,Digital security,VC,2017
+21.75022187209302,USA,United States,Digital security,VC,2018
+31.720165022471907,USA,United States,Digital security,VC,2019
+28.452451401785712,USA,United States,Digital security,VC,2020
+33.12861168085106,USA,United States,Digital security,VC,2021
+27.08738311764706,USA,United States,Digital security,VC,2022
+17.57791225625,USA,United States,Digital security,VC,2023
+21.204959260115608,USA,United States,Digital security,VC,2024
+24.615087778523492,USA,United States,Digital security,VC,2025
+5.0220725,CHN,China (People's Republic of),Digital security,VC,2012
+10,CHN,China (People's Republic of),Digital security,VC,2013
+1.627212,CHN,China (People's Republic of),Digital security,VC,2014
+18.2887925,CHN,China (People's Republic of),Digital security,VC,2015
+21.384434166666665,CHN,China (People's Republic of),Digital security,VC,2016
+37.26316416666666,CHN,China (People's Republic of),Digital security,VC,2017
+15.048465799999999,CHN,China (People's Republic of),Digital security,VC,2018
+57.30847466666666,CHN,China (People's Republic of),Digital security,VC,2019
+25.886429357142855,CHN,China (People's Republic of),Digital security,VC,2020
+48.19513284210526,CHN,China (People's Republic of),Digital security,VC,2021
+15.187679208333334,CHN,China (People's Republic of),Digital security,VC,2022
+14.6634595,CHN,China (People's Republic of),Digital security,VC,2023
+14.7400255,CHN,China (People's Republic of),Digital security,VC,2024
+15.55171,CHN,China (People's Republic of),Digital security,VC,2025
+13.25,CHE,Switzerland,Digital security,VC,2013
+5.564562,CHE,Switzerland,Digital security,VC,2014
+18.108813,CHE,Switzerland,Digital security,VC,2016
+8.638096500000001,CHE,Switzerland,Digital security,VC,2017
+20.108832,CHE,Switzerland,Digital security,VC,2018
+74.470815,CHE,Switzerland,Digital security,VC,2019
+6.6955072499999995,CHE,Switzerland,Digital security,VC,2020
+40.08810592857143,CHE,Switzerland,Digital security,VC,2021
+67.06800416666667,CHE,Switzerland,Digital security,VC,2022
+3.6414075,CHE,Switzerland,Digital security,VC,2023
+8.4499686,CHE,Switzerland,Digital security,VC,2024
+14.20876,CHE,Switzerland,Digital security,VC,2025
+4.66,CAN,Canada,Digital security,VC,2012
+1.506508,CAN,Canada,Digital security,VC,2013
+9.833333333333334,CAN,Canada,Digital security,VC,2014
+28.725,CAN,Canada,Digital security,VC,2015
+100,CAN,Canada,Digital security,VC,2016
+2.44937825,CAN,Canada,Digital security,VC,2017
+28.2395808,CAN,Canada,Digital security,VC,2018
+10.6176308,CAN,Canada,Digital security,VC,2019
+3.7287568571428564,CAN,Canada,Digital security,VC,2020
+40.29003278571429,CAN,Canada,Digital security,VC,2021
+6.473721333333333,CAN,Canada,Digital security,VC,2022
+15.000641166666666,CAN,Canada,Digital security,VC,2023
+12.830811666666667,CAN,Canada,Digital security,VC,2024
+11.5,CAN,Canada,Digital security,VC,2025
+2.7597400000000003,EST,Estonia,Digital security,VC,2018
+,EST,Estonia,Digital security,VC,2019
+7.8589125,EST,Estonia,Digital security,VC,2020
+69,EST,Estonia,Digital security,VC,2021
+100,EST,Estonia,Digital security,VC,2022
+13.020942,EST,Estonia,Digital security,VC,2024
+48.327439,EST,Estonia,Digital security,VC,2025
+11.997568916666667,OECD,OECD countries,Digital security,VC,2012
+6.683215103174603,OECD,OECD countries,Digital security,VC,2013
+11.80449515060241,OECD,OECD countries,Digital security,VC,2014
+19.057487677419356,OECD,OECD countries,Digital security,VC,2015
+14.515937467532467,OECD,OECD countries,Digital security,VC,2016
+14.939112305084747,OECD,OECD countries,Digital security,VC,2017
+17.07668048275862,OECD,OECD countries,Digital security,VC,2018
+23.286792475177304,OECD,OECD countries,Digital security,VC,2019
+19.468604868421053,OECD,OECD countries,Digital security,VC,2020
+26.925542018151813,OECD,OECD countries,Digital security,VC,2021
+21.528965211764703,OECD,OECD countries,Digital security,VC,2022
+15.463614054435483,OECD,OECD countries,Digital security,VC,2023
+16.67158294927536,OECD,OECD countries,Digital security,VC,2024
+19.94335634897959,OECD,OECD countries,Digital security,VC,2025
+11.219606403846154,GPAI,GPAI countries,Digital security,VC,2012
+6.895836007575758,GPAI,GPAI countries,Digital security,VC,2013
+12.021108303571427,GPAI,GPAI countries,Digital security,VC,2014
+18.636574974226804,GPAI,GPAI countries,Digital security,VC,2015
+13.51105225301205,GPAI,GPAI countries,Digital security,VC,2016
+13.8891476484375,GPAI,GPAI countries,Digital security,VC,2017
+15.975669316455697,GPAI,GPAI countries,Digital security,VC,2018
+20.810019854037268,GPAI,GPAI countries,Digital security,VC,2019
+17.48599201851852,GPAI,GPAI countries,Digital security,VC,2020
+25.589987187306498,GPAI,GPAI countries,Digital security,VC,2021
+19.987139708633094,GPAI,GPAI countries,Digital security,VC,2022
+14.879457740671642,GPAI,GPAI countries,Digital security,VC,2023
+15.886925074074075,GPAI,GPAI countries,Digital security,VC,2024
+19.160788265503875,GPAI,GPAI countries,Digital security,VC,2025
+0.6,ISR,Israel,Digital security,VC,2012
+1,ISR,Israel,Digital security,VC,2013
+7,ISR,Israel,Digital security,VC,2014
+3.125,ISR,Israel,Digital security,VC,2015
+10.5,ISR,Israel,Digital security,VC,2016
+5.783333333333332,ISR,Israel,Digital security,VC,2017
+10.328125,ISR,Israel,Digital security,VC,2018
+16.74375,ISR,Israel,Digital security,VC,2019
+22.313008230769228,ISR,Israel,Digital security,VC,2020
+29.638461538461538,ISR,Israel,Digital security,VC,2021
+23.389590461538457,ISR,Israel,Digital security,VC,2022
+12.147368421052633,ISR,Israel,Digital security,VC,2023
+14.442105263157893,ISR,Israel,Digital security,VC,2024
+29.12829205263158,ISR,Israel,Digital security,VC,2025
+0.11055,HUN,Hungary,Digital security,VC,2017
+0.575275,HUN,Hungary,Digital security,VC,2018
+1.121314,HUN,Hungary,Digital security,VC,2019
+11.636974,HUN,Hungary,Digital security,VC,2021
+94,HUN,Hungary,Digital security,VC,2022
+2.5,HUN,Hungary,Digital security,VC,2023
+43.5,HUN,Hungary,Digital security,VC,2025
+7.1,BRA,Brazil,Digital security,VC,2012
+30,BRA,Brazil,Digital security,VC,2013
+30,BRA,Brazil,Digital security,VC,2014
+30,BRA,Brazil,Digital security,VC,2015
+0.142093,BRA,Brazil,Digital security,VC,2016
+0.60387,BRA,Brazil,Digital security,VC,2017
+1.6563525,BRA,Brazil,Digital security,VC,2018
+20.69539225,BRA,Brazil,Digital security,VC,2019
+0.8542361428571429,BRA,Brazil,Digital security,VC,2020
+13.553983666666667,BRA,Brazil,Digital security,VC,2021
+3.0846289999999996,BRA,Brazil,Digital security,VC,2022
+1.0110401666666666,BRA,Brazil,Digital security,VC,2023
+0.904834,BRA,Brazil,Digital security,VC,2025

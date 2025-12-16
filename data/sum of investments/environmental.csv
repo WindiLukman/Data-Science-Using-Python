@@ -1,0 +1,100 @@
+Country,Country_label,INDUSTRY,STAGE,Sum_of_deals,Year
+GPAI,GPAI countries,Environmental services,VC,63.55167,2012
+GPAI,GPAI countries,Environmental services,VC,99.17486099999999,2013
+GPAI,GPAI countries,Environmental services,VC,27.562132,2014
+GPAI,GPAI countries,Environmental services,VC,50.178174,2015
+GPAI,GPAI countries,Environmental services,VC,75.34559,2016
+GPAI,GPAI countries,Environmental services,VC,78.78999999999999,2017
+GPAI,GPAI countries,Environmental services,VC,201.2124,2018
+GPAI,GPAI countries,Environmental services,VC,175.203774,2019
+GPAI,GPAI countries,Environmental services,VC,151.6592255,2020
+GPAI,GPAI countries,Environmental services,VC,293.1469425,2021
+GPAI,GPAI countries,Environmental services,VC,591.667081,2022
+GPAI,GPAI countries,Environmental services,VC,350.9089055,2023
+GPAI,GPAI countries,Environmental services,VC,377.8366995,2024
+GPAI,GPAI countries,Environmental services,VC,128.751535,2025
+OECD,OECD countries,Environmental services,VC,63.55167,2012
+OECD,OECD countries,Environmental services,VC,97.574861,2013
+OECD,OECD countries,Environmental services,VC,26.740000000000002,2014
+OECD,OECD countries,Environmental services,VC,50.178174,2015
+OECD,OECD countries,Environmental services,VC,74.274752,2016
+OECD,OECD countries,Environmental services,VC,71.02,2017
+OECD,OECD countries,Environmental services,VC,201.2124,2018
+OECD,OECD countries,Environmental services,VC,172.128612,2019
+OECD,OECD countries,Environmental services,VC,148.1334835,2020
+OECD,OECD countries,Environmental services,VC,287.3347415,2021
+OECD,OECD countries,Environmental services,VC,560.690791,2022
+OECD,OECD countries,Environmental services,VC,342.9568875,2023
+OECD,OECD countries,Environmental services,VC,352.9775825,2024
+OECD,OECD countries,Environmental services,VC,123.751535,2025
+USA,United States,Environmental services,VC,37.930722,2012
+USA,United States,Environmental services,VC,97.574861,2013
+USA,United States,Environmental services,VC,26.740000000000002,2014
+USA,United States,Environmental services,VC,46.18,2015
+USA,United States,Environmental services,VC,71.52,2016
+USA,United States,Environmental services,VC,71.00999999999999,2017
+USA,United States,Environmental services,VC,188.78,2018
+USA,United States,Environmental services,VC,165.36,2019
+USA,United States,Environmental services,VC,108.79,2020
+USA,United States,Environmental services,VC,218.46,2021
+USA,United States,Environmental services,VC,371.880424,2022
+USA,United States,Environmental services,VC,181.544914,2023
+USA,United States,Environmental services,VC,198.799997,2024
+USA,United States,Environmental services,VC,83.42122599999999,2025
+CHN,China (People's Republic of),Environmental services,VC,2.5,2014
+CHN,China (People's Republic of),Environmental services,VC,0,2015
+CHN,China (People's Republic of),Environmental services,VC,39.402206,2016
+CHN,China (People's Republic of),Environmental services,VC,208.401296,2017
+CHN,China (People's Republic of),Environmental services,VC,9,2018
+CHN,China (People's Republic of),Environmental services,VC,25.808861,2019
+CHN,China (People's Republic of),Environmental services,VC,19.552611000000002,2020
+CHN,China (People's Republic of),Environmental services,VC,76.818172,2021
+CHN,China (People's Republic of),Environmental services,VC,34.1934775,2022
+CHN,China (People's Republic of),Environmental services,VC,153.884251,2023
+CHN,China (People's Republic of),Environmental services,VC,2.807932,2024
+CHN,China (People's Republic of),Environmental services,VC,15.55171,2025
+EU27,EU27,Environmental services,VC,25.620948,2012
+EU27,EU27,Environmental services,VC,3.320385,2015
+EU27,EU27,Environmental services,VC,2.754752,2016
+EU27,EU27,Environmental services,VC,1.7242864999999998,2019
+EU27,EU27,Environmental services,VC,9.855811,2021
+EU27,EU27,Environmental services,VC,126.922722,2022
+EU27,EU27,Environmental services,VC,38.265285,2023
+EU27,EU27,Environmental services,VC,88.939408,2024
+EU27,EU27,Environmental services,VC,22.410167,2025
+GBR,United Kingdom,Environmental services,VC,0.01,2017
+GBR,United Kingdom,Environmental services,VC,0.605063,2018
+GBR,United Kingdom,Environmental services,VC,2.7440935,2019
+GBR,United Kingdom,Environmental services,VC,11.648468000000001,2020
+GBR,United Kingdom,Environmental services,VC,32.603235,2021
+GBR,United Kingdom,Environmental services,VC,27.321979,2022
+GBR,United Kingdom,Environmental services,VC,73.9238375,2023
+GBR,United Kingdom,Environmental services,VC,38.3195675,2024
+GBR,United Kingdom,Environmental services,VC,3.651407,2025
+FRA,France,Environmental services,VC,8.711719,2012
+FRA,France,Environmental services,VC,0.79484,2015
+FRA,France,Environmental services,VC,2.222071,2016
+FRA,France,Environmental services,VC,4.325697,2021
+FRA,France,Environmental services,VC,99.077039,2022
+FRA,France,Environmental services,VC,6.256038,2023
+FRA,France,Environmental services,VC,13.018684,2024
+FRA,France,Environmental services,VC,1.829585,2025
+DEU,Germany,Environmental services,VC,2.6,2021
+DEU,Germany,Environmental services,VC,8.484778500000001,2022
+DEU,Germany,Environmental services,VC,9.277021999999999,2023
+DEU,Germany,Environmental services,VC,58.405288,2024
+DEU,Germany,Environmental services,VC,2.585476,2025
+KOR,Korea,Environmental services,VC,0.177789,2015
+KOR,Korea,Environmental services,VC,1.827337,2018
+KOR,Korea,Environmental services,VC,0.893132,2019
+KOR,Korea,Environmental services,VC,18.830022,2020
+KOR,Korea,Environmental services,VC,0,2021
+KOR,Korea,Environmental services,VC,20.355995,2022
+KOR,Korea,Environmental services,VC,0,2023
+KOR,Korea,Environmental services,VC,3.5574820000000003,2024
+KOR,Korea,Environmental services,VC,2.684006,2025
+ISR,Israel,Environmental services,VC,10,2018
+ISR,Israel,Environmental services,VC,6,2021
+ISR,Israel,Environmental services,VC,11.5,2023
+ISR,Israel,Environmental services,VC,14.5,2024
+ISR,Israel,Environmental services,VC,5,2025

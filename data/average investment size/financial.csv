@@ -1,0 +1,128 @@
+Average_deal,Country,Country_label,INDUSTRY,STAGE,Year
+2.0391506666666666,CHN,China (People's Republic of),Financial and insurance services,VC,2013
+8.883650083333334,CHN,China (People's Republic of),Financial and insurance services,VC,2014
+33.61001695652174,CHN,China (People's Republic of),Financial and insurance services,VC,2015
+186.54593596428572,CHN,China (People's Republic of),Financial and insurance services,VC,2016
+132.41678609090906,CHN,China (People's Republic of),Financial and insurance services,VC,2017
+292.5802972380952,CHN,China (People's Republic of),Financial and insurance services,VC,2018
+42.828130900000005,CHN,China (People's Republic of),Financial and insurance services,VC,2019
+33.988570875,CHN,China (People's Republic of),Financial and insurance services,VC,2020
+62.728284307692306,CHN,China (People's Republic of),Financial and insurance services,VC,2021
+32.2147276,CHN,China (People's Republic of),Financial and insurance services,VC,2022
+63.1976545,CHN,China (People's Republic of),Financial and insurance services,VC,2023
+34.003612454545454,CHN,China (People's Republic of),Financial and insurance services,VC,2024
+39.535107125,CHN,China (People's Republic of),Financial and insurance services,VC,2025
+60.55233,SWE,Sweden,Financial and insurance services,VC,2014
+18.434394,SWE,Sweden,Financial and insurance services,VC,2016
+2.9552680000000002,SWE,Sweden,Financial and insurance services,VC,2017
+20,SWE,Sweden,Financial and insurance services,VC,2018
+141.37925125,SWE,Sweden,Financial and insurance services,VC,2019
+123.17884035714285,SWE,Sweden,Financial and insurance services,VC,2020
+278.8234783333333,SWE,Sweden,Financial and insurance services,VC,2021
+144.669652,SWE,Sweden,Financial and insurance services,VC,2022
+38.656494,SWE,Sweden,Financial and insurance services,VC,2023
+5.977618,SWE,Sweden,Financial and insurance services,VC,2024
+10.8663285,SWE,Sweden,Financial and insurance services,VC,2025
+6.386666666666667,USA,United States,Financial and insurance services,VC,2012
+7.395462526315789,USA,United States,Financial and insurance services,VC,2013
+24.70197712280702,USA,United States,Financial and insurance services,VC,2014
+39.12312625757576,USA,United States,Financial and insurance services,VC,2015
+19.847391515151514,USA,United States,Financial and insurance services,VC,2016
+25.74896756097561,USA,United States,Financial and insurance services,VC,2017
+32.481259092592595,USA,United States,Financial and insurance services,VC,2018
+33.065387847328246,USA,United States,Financial and insurance services,VC,2019
+39.3138084661017,USA,United States,Financial and insurance services,VC,2020
+41.51320948927038,USA,United States,Financial and insurance services,VC,2021
+38.30724788207547,USA,United States,Financial and insurance services,VC,2022
+81.3264095971223,USA,United States,Financial and insurance services,VC,2023
+16.649342018292682,USA,United States,Financial and insurance services,VC,2024
+26.983861096551724,USA,United States,Financial and insurance services,VC,2025
+1.56339425,GBR,United Kingdom,Financial and insurance services,VC,2012
+28.515248999999997,GBR,United Kingdom,Financial and insurance services,VC,2013
+1.9749615,GBR,United Kingdom,Financial and insurance services,VC,2014
+24.765792249999997,GBR,United Kingdom,Financial and insurance services,VC,2015
+10.96321269230769,GBR,United Kingdom,Financial and insurance services,VC,2016
+23.4376514375,GBR,United Kingdom,Financial and insurance services,VC,2017
+12.64679736111111,GBR,United Kingdom,Financial and insurance services,VC,2018
+30.452619,GBR,United Kingdom,Financial and insurance services,VC,2019
+6.546736608695652,GBR,United Kingdom,Financial and insurance services,VC,2020
+15.40525125,GBR,United Kingdom,Financial and insurance services,VC,2021
+17.765762583333334,GBR,United Kingdom,Financial and insurance services,VC,2022
+15.083498299999999,GBR,United Kingdom,Financial and insurance services,VC,2023
+11.340757000000002,GBR,United Kingdom,Financial and insurance services,VC,2024
+168.16081886764707,GBR,United Kingdom,Financial and insurance services,VC,2025
+5.565794790697675,OECD,OECD countries,Financial and insurance services,VC,2012
+7.8239462500000005,OECD,OECD countries,Financial and insurance services,VC,2013
+21.504086511235954,OECD,OECD countries,Financial and insurance services,VC,2014
+28.89857763716814,OECD,OECD countries,Financial and insurance services,VC,2015
+13.801288023076923,OECD,OECD countries,Financial and insurance services,VC,2016
+17.607136420382165,OECD,OECD countries,Financial and insurance services,VC,2017
+24.317088572580644,OECD,OECD countries,Financial and insurance services,VC,2018
+31.734743257575758,OECD,OECD countries,Financial and insurance services,VC,2019
+26.474195453441297,OECD,OECD countries,Financial and insurance services,VC,2020
+39.23965275842696,OECD,OECD countries,Financial and insurance services,VC,2021
+30.20117915985577,OECD,OECD countries,Financial and insurance services,VC,2022
+47.9231650942029,OECD,OECD countries,Financial and insurance services,VC,2023
+13.525730003571429,OECD,OECD countries,Financial and insurance services,VC,2024
+42.307166379844965,OECD,OECD countries,Financial and insurance services,VC,2025
+3,CHE,Switzerland,Financial and insurance services,VC,2014
+1.1,CHE,Switzerland,Financial and insurance services,VC,2015
+12.35532,CHE,Switzerland,Financial and insurance services,VC,2016
+1.3922565,CHE,Switzerland,Financial and insurance services,VC,2017
+9.9948635,CHE,Switzerland,Financial and insurance services,VC,2018
+48.1545535,CHE,Switzerland,Financial and insurance services,VC,2019
+3.7688245555555557,CHE,Switzerland,Financial and insurance services,VC,2020
+115.14873216666666,CHE,Switzerland,Financial and insurance services,VC,2021
+59.770199250000005,CHE,Switzerland,Financial and insurance services,VC,2022
+20.375,CHE,Switzerland,Financial and insurance services,VC,2023
+8.440000000000001,CHE,Switzerland,Financial and insurance services,VC,2024
+29.704627799999997,CHE,Switzerland,Financial and insurance services,VC,2025
+5.648020787234042,GPAI,GPAI countries,Financial and insurance services,VC,2012
+7.578610586206897,GPAI,GPAI countries,Financial and insurance services,VC,2013
+19.81394694845361,GPAI,GPAI countries,Financial and insurance services,VC,2014
+25.8417855,GPAI,GPAI countries,Financial and insurance services,VC,2015
+12.298807065359476,GPAI,GPAI countries,Financial and insurance services,VC,2016
+14.5797637893401,GPAI,GPAI countries,Financial and insurance services,VC,2017
+20.501670197826087,GPAI,GPAI countries,Financial and insurance services,VC,2018
+25.95958693,GPAI,GPAI countries,Financial and insurance services,VC,2019
+22.517198746223567,GPAI,GPAI countries,Financial and insurance services,VC,2020
+33.297863616928446,GPAI,GPAI countries,Financial and insurance services,VC,2021
+26.18789895833333,GPAI,GPAI countries,Financial and insurance services,VC,2022
+41.82940670487106,GPAI,GPAI countries,Financial and insurance services,VC,2023
+12.791172730878186,GPAI,GPAI countries,Financial and insurance services,VC,2024
+37.59529408940398,GPAI,GPAI countries,Financial and insurance services,VC,2025
+4.1727995,EU27,EU27,Financial and insurance services,VC,2012
+5.017189857142857,EU27,EU27,Financial and insurance services,VC,2013
+41.445356272727274,EU27,EU27,Financial and insurance services,VC,2014
+27.630505033333336,EU27,EU27,Financial and insurance services,VC,2015
+7.294586095238095,EU27,EU27,Financial and insurance services,VC,2016
+7.955358333333333,EU27,EU27,Financial and insurance services,VC,2017
+3.1915893461538456,EU27,EU27,Financial and insurance services,VC,2018
+39.71890008695652,EU27,EU27,Financial and insurance services,VC,2019
+32.6555778,EU27,EU27,Financial and insurance services,VC,2020
+54.72512064,EU27,EU27,Financial and insurance services,VC,2021
+31.652704857142858,EU27,EU27,Financial and insurance services,VC,2022
+14.075892346153847,EU27,EU27,Financial and insurance services,VC,2023
+6.663610338235294,EU27,EU27,Financial and insurance services,VC,2024
+16.109236644736843,EU27,EU27,Financial and insurance services,VC,2025
+0.8,THA,Thailand,Financial and insurance services,VC,2015
+0.7052025,THA,Thailand,Financial and insurance services,VC,2016
+0.55,THA,Thailand,Financial and insurance services,VC,2018
+,THA,Thailand,Financial and insurance services,VC,2020
+55.166666666666664,THA,Thailand,Financial and insurance services,VC,2021
+10.5,THA,Thailand,Financial and insurance services,VC,2022
+20,THA,Thailand,Financial and insurance services,VC,2023
+195,THA,Thailand,Financial and insurance services,VC,2024
+4.345599,FRA,France,Financial and insurance services,VC,2012
+6.822865,FRA,France,Financial and insurance services,VC,2013
+11.553627,FRA,France,Financial and insurance services,VC,2014
+9.514065333333333,FRA,France,Financial and insurance services,VC,2015
+13.0597855,FRA,France,Financial and insurance services,VC,2016
+22.672248666666665,FRA,France,Financial and insurance services,VC,2017
+37.41971575,FRA,France,Financial and insurance services,VC,2019
+26.205871600000002,FRA,France,Financial and insurance services,VC,2020
+74.119589375,FRA,France,Financial and insurance services,VC,2021
+18.378839166666666,FRA,France,Financial and insurance services,VC,2022
+11.061980166666666,FRA,France,Financial and insurance services,VC,2023
+7.6972145,FRA,France,Financial and insurance services,VC,2024
+20.455314416666667,FRA,France,Financial and insurance services,VC,2025

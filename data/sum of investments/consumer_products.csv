@@ -1,0 +1,121 @@
+Country,Country_label,INDUSTRY,STAGE,Sum_of_deals,Year
+GPAI,GPAI countries,Consumer products,VC,113.67900499999999,2012
+GPAI,GPAI countries,Consumer products,VC,183.960023,2013
+GPAI,GPAI countries,Consumer products,VC,832.368985,2014
+GPAI,GPAI countries,Consumer products,VC,1006.6318550000001,2015
+GPAI,GPAI countries,Consumer products,VC,238.1892945,2016
+GPAI,GPAI countries,Consumer products,VC,727.9630050000001,2017
+GPAI,GPAI countries,Consumer products,VC,736.3200885,2018
+GPAI,GPAI countries,Consumer products,VC,401.0112025,2019
+GPAI,GPAI countries,Consumer products,VC,728.9351469999999,2020
+GPAI,GPAI countries,Consumer products,VC,3446.9536,2021
+GPAI,GPAI countries,Consumer products,VC,920.6710815,2022
+GPAI,GPAI countries,Consumer products,VC,590.9849745,2023
+GPAI,GPAI countries,Consumer products,VC,350.058222,2024
+GPAI,GPAI countries,Consumer products,VC,342.8075155,2025
+OECD,OECD countries,Consumer products,VC,113.67900499999999,2012
+OECD,OECD countries,Consumer products,VC,183.056903,2013
+OECD,OECD countries,Consumer products,VC,821.872577,2014
+OECD,OECD countries,Consumer products,VC,998.3583610000001,2015
+OECD,OECD countries,Consumer products,VC,214.8989265,2016
+OECD,OECD countries,Consumer products,VC,722.5419959999999,2017
+OECD,OECD countries,Consumer products,VC,682.8118015,2018
+OECD,OECD countries,Consumer products,VC,362.4205725,2019
+OECD,OECD countries,Consumer products,VC,706.691652,2020
+OECD,OECD countries,Consumer products,VC,3348.581546,2021
+OECD,OECD countries,Consumer products,VC,568.72762,2022
+OECD,OECD countries,Consumer products,VC,547.5429835,2023
+OECD,OECD countries,Consumer products,VC,334.651814,2024
+OECD,OECD countries,Consumer products,VC,313.13978050000003,2025
+USA,United States,Consumer products,VC,108.25,2012
+USA,United States,Consumer products,VC,174.486903,2013
+USA,United States,Consumer products,VC,811.3399999999999,2014
+USA,United States,Consumer products,VC,983.0238059999999,2015
+USA,United States,Consumer products,VC,166.945,2016
+USA,United States,Consumer products,VC,654.78,2017
+USA,United States,Consumer products,VC,571.649109,2018
+USA,United States,Consumer products,VC,294.177039,2019
+USA,United States,Consumer products,VC,602.8898459999999,2020
+USA,United States,Consumer products,VC,1302.794498,2021
+USA,United States,Consumer products,VC,220.280921,2022
+USA,United States,Consumer products,VC,280.97053700000004,2023
+USA,United States,Consumer products,VC,104.552188,2024
+USA,United States,Consumer products,VC,249.185013,2025
+CHN,China (People's Republic of),Consumer products,VC,5.098174,2012
+CHN,China (People's Republic of),Consumer products,VC,11.604705,2013
+CHN,China (People's Republic of),Consumer products,VC,20.071331,2014
+CHN,China (People's Republic of),Consumer products,VC,82.3945445,2015
+CHN,China (People's Republic of),Consumer products,VC,346.24690549999997,2016
+CHN,China (People's Republic of),Consumer products,VC,81.952365,2017
+CHN,China (People's Republic of),Consumer products,VC,404.275022,2018
+CHN,China (People's Republic of),Consumer products,VC,180.991477,2019
+CHN,China (People's Republic of),Consumer products,VC,623.993057,2020
+CHN,China (People's Republic of),Consumer products,VC,306.002702,2021
+CHN,China (People's Republic of),Consumer products,VC,820.1740585,2022
+CHN,China (People's Republic of),Consumer products,VC,357.463176,2023
+CHN,China (People's Republic of),Consumer products,VC,1568.2915309999998,2024
+CHN,China (People's Republic of),Consumer products,VC,534.7666644999999,2025
+TUR,Türkiye,Consumer products,VC,1.28,2018
+TUR,Türkiye,Consumer products,VC,1850,2021
+TUR,Türkiye,Consumer products,VC,0.38,2022
+TUR,Türkiye,Consumer products,VC,3,2023
+KOR,Korea,Consumer products,VC,0.057138,2014
+KOR,Korea,Consumer products,VC,1.108271,2015
+KOR,Korea,Consumer products,VC,1.9553895,2016
+KOR,Korea,Consumer products,VC,13.603183,2017
+KOR,Korea,Consumer products,VC,0.202268,2018
+KOR,Korea,Consumer products,VC,21.104667499999998,2019
+KOR,Korea,Consumer products,VC,42.780916,2020
+KOR,Korea,Consumer products,VC,132.192976,2021
+KOR,Korea,Consumer products,VC,169.439648,2022
+KOR,Korea,Consumer products,VC,99.076839,2023
+KOR,Korea,Consumer products,VC,108.449799,2024
+KOR,Korea,Consumer products,VC,8.261986,2025
+IND,India,Consumer products,VC,0.9031199999999999,2013
+IND,India,Consumer products,VC,0.372468,2014
+IND,India,Consumer products,VC,8.273494,2015
+IND,India,Consumer products,VC,10.599368,2016
+IND,India,Consumer products,VC,5.241708,2017
+IND,India,Consumer products,VC,19.523728,2018
+IND,India,Consumer products,VC,22.245963,2019
+IND,India,Consumer products,VC,8.810057,2020
+IND,India,Consumer products,VC,61.738124,2021
+IND,India,Consumer products,VC,341.18140600000004,2022
+IND,India,Consumer products,VC,43.441991,2023
+IND,India,Consumer products,VC,3.355238,2024
+IND,India,Consumer products,VC,26.667735,2025
+CHE,Switzerland,Consumer products,VC,5.564562,2014
+CHE,Switzerland,Consumer products,VC,4.3828879999999995,2015
+CHE,Switzerland,Consumer products,VC,7.5,2017
+CHE,Switzerland,Consumer products,VC,32,2018
+CHE,Switzerland,Consumer products,VC,14.853457500000001,2019
+CHE,Switzerland,Consumer products,VC,14.041682,2020
+CHE,Switzerland,Consumer products,VC,11.520799,2021
+CHE,Switzerland,Consumer products,VC,28.635353,2022
+CHE,Switzerland,Consumer products,VC,43,2023
+CHE,Switzerland,Consumer products,VC,38.059001,2024
+CHE,Switzerland,Consumer products,VC,10,2025
+ISR,Israel,Consumer products,VC,3,2012
+ISR,Israel,Consumer products,VC,6.75,2013
+ISR,Israel,Consumer products,VC,2,2014
+ISR,Israel,Consumer products,VC,6.65,2015
+ISR,Israel,Consumer products,VC,22.5,2016
+ISR,Israel,Consumer products,VC,32.5,2017
+ISR,Israel,Consumer products,VC,40,2018
+ISR,Israel,Consumer products,VC,23,2019
+ISR,Israel,Consumer products,VC,18,2020
+ISR,Israel,Consumer products,VC,5,2021
+ISR,Israel,Consumer products,VC,17.1,2022
+ISR,Israel,Consumer products,VC,4,2023
+ISR,Israel,Consumer products,VC,5,2024
+JPN,Japan,Consumer products,VC,0.03,2015
+JPN,Japan,Consumer products,VC,6.200463000000001,2016
+JPN,Japan,Consumer products,VC,10.751926999999998,2017
+JPN,Japan,Consumer products,VC,11.020864,2018
+JPN,Japan,Consumer products,VC,0.479311,2019
+JPN,Japan,Consumer products,VC,17.928533,2020
+JPN,Japan,Consumer products,VC,22.419224,2021
+JPN,Japan,Consumer products,VC,41.937325,2022
+JPN,Japan,Consumer products,VC,31.755457,2023
+JPN,Japan,Consumer products,VC,15.100407,2024
+JPN,Japan,Consumer products,VC,12.754945,2025

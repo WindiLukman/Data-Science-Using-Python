@@ -1,0 +1,141 @@
+Country,Country_label,Deals,INDUSTRY,STAGE,Year
+GPAI,GPAI countries,264,Other,VC,2012
+GPAI,GPAI countries,418,Other,VC,2013
+GPAI,GPAI countries,581,Other,VC,2014
+GPAI,GPAI countries,818,Other,VC,2015
+GPAI,GPAI countries,1176,Other,VC,2016
+GPAI,GPAI countries,1512,Other,VC,2017
+GPAI,GPAI countries,1823,Other,VC,2018
+GPAI,GPAI countries,2229,Other,VC,2019
+GPAI,GPAI countries,2173,Other,VC,2020
+GPAI,GPAI countries,1367,Other,VC,2021
+GPAI,GPAI countries,980,Other,VC,2022
+GPAI,GPAI countries,561,Other,VC,2023
+GPAI,GPAI countries,427,Other,VC,2024
+GPAI,GPAI countries,251,Other,VC,2025
+OECD,OECD countries,264,Other,VC,2012
+OECD,OECD countries,418,Other,VC,2013
+OECD,OECD countries,580,Other,VC,2014
+OECD,OECD countries,817,Other,VC,2015
+OECD,OECD countries,1174,Other,VC,2016
+OECD,OECD countries,1509,Other,VC,2017
+OECD,OECD countries,1818,Other,VC,2018
+OECD,OECD countries,2222,Other,VC,2019
+OECD,OECD countries,2167,Other,VC,2020
+OECD,OECD countries,1360,Other,VC,2021
+OECD,OECD countries,976,Other,VC,2022
+OECD,OECD countries,559,Other,VC,2023
+OECD,OECD countries,426,Other,VC,2024
+OECD,OECD countries,250,Other,VC,2025
+USA,United States,190,Other,VC,2012
+USA,United States,309,Other,VC,2013
+USA,United States,403,Other,VC,2014
+USA,United States,532,Other,VC,2015
+USA,United States,731,Other,VC,2016
+USA,United States,903,Other,VC,2017
+USA,United States,1022,Other,VC,2018
+USA,United States,1218,Other,VC,2019
+USA,United States,1192,Other,VC,2020
+USA,United States,818,Other,VC,2021
+USA,United States,519,Other,VC,2022
+USA,United States,282,Other,VC,2023
+USA,United States,214,Other,VC,2024
+USA,United States,130,Other,VC,2025
+CHN,China (People's Republic of),12,Other,VC,2012
+CHN,China (People's Republic of),25,Other,VC,2013
+CHN,China (People's Republic of),77,Other,VC,2014
+CHN,China (People's Republic of),286,Other,VC,2015
+CHN,China (People's Republic of),355,Other,VC,2016
+CHN,China (People's Republic of),618,Other,VC,2017
+CHN,China (People's Republic of),599,Other,VC,2018
+CHN,China (People's Republic of),573,Other,VC,2019
+CHN,China (People's Republic of),474,Other,VC,2020
+CHN,China (People's Republic of),415,Other,VC,2021
+CHN,China (People's Republic of),200,Other,VC,2022
+CHN,China (People's Republic of),111,Other,VC,2023
+CHN,China (People's Republic of),92,Other,VC,2024
+CHN,China (People's Republic of),79,Other,VC,2025
+EU27,EU27,36,Other,VC,2012
+EU27,EU27,45,Other,VC,2013
+EU27,EU27,55,Other,VC,2014
+EU27,EU27,107,Other,VC,2015
+EU27,EU27,175,Other,VC,2016
+EU27,EU27,234,Other,VC,2017
+EU27,EU27,308,Other,VC,2018
+EU27,EU27,438,Other,VC,2019
+EU27,EU27,399,Other,VC,2020
+EU27,EU27,207,Other,VC,2021
+EU27,EU27,184,Other,VC,2022
+EU27,EU27,99,Other,VC,2023
+EU27,EU27,76,Other,VC,2024
+EU27,EU27,27,Other,VC,2025
+GBR,United Kingdom,13,Other,VC,2012
+GBR,United Kingdom,29,Other,VC,2013
+GBR,United Kingdom,48,Other,VC,2014
+GBR,United Kingdom,64,Other,VC,2015
+GBR,United Kingdom,110,Other,VC,2016
+GBR,United Kingdom,150,Other,VC,2017
+GBR,United Kingdom,171,Other,VC,2018
+GBR,United Kingdom,219,Other,VC,2019
+GBR,United Kingdom,187,Other,VC,2020
+GBR,United Kingdom,117,Other,VC,2021
+GBR,United Kingdom,100,Other,VC,2022
+GBR,United Kingdom,60,Other,VC,2023
+GBR,United Kingdom,38,Other,VC,2024
+GBR,United Kingdom,31,Other,VC,2025
+JPN,Japan,5,Other,VC,2012
+JPN,Japan,8,Other,VC,2013
+JPN,Japan,18,Other,VC,2014
+JPN,Japan,28,Other,VC,2015
+JPN,Japan,55,Other,VC,2016
+JPN,Japan,80,Other,VC,2017
+JPN,Japan,142,Other,VC,2018
+JPN,Japan,159,Other,VC,2019
+JPN,Japan,173,Other,VC,2020
+JPN,Japan,103,Other,VC,2021
+JPN,Japan,90,Other,VC,2022
+JPN,Japan,73,Other,VC,2023
+JPN,Japan,79,Other,VC,2024
+JPN,Japan,40,Other,VC,2025
+ISR,Israel,9,Other,VC,2012
+ISR,Israel,11,Other,VC,2013
+ISR,Israel,31,Other,VC,2014
+ISR,Israel,34,Other,VC,2015
+ISR,Israel,54,Other,VC,2016
+ISR,Israel,77,Other,VC,2017
+ISR,Israel,86,Other,VC,2018
+ISR,Israel,99,Other,VC,2019
+ISR,Israel,114,Other,VC,2020
+ISR,Israel,67,Other,VC,2021
+ISR,Israel,48,Other,VC,2022
+ISR,Israel,22,Other,VC,2023
+ISR,Israel,14,Other,VC,2024
+ISR,Israel,13,Other,VC,2025
+FRA,France,7,Other,VC,2012
+FRA,France,15,Other,VC,2013
+FRA,France,16,Other,VC,2014
+FRA,France,39,Other,VC,2015
+FRA,France,47,Other,VC,2016
+FRA,France,63,Other,VC,2017
+FRA,France,89,Other,VC,2018
+FRA,France,114,Other,VC,2019
+FRA,France,89,Other,VC,2020
+FRA,France,56,Other,VC,2021
+FRA,France,51,Other,VC,2022
+FRA,France,34,Other,VC,2023
+FRA,France,17,Other,VC,2024
+FRA,France,7,Other,VC,2025
+CAN,Canada,12,Other,VC,2012
+CAN,Canada,18,Other,VC,2013
+CAN,Canada,24,Other,VC,2014
+CAN,Canada,48,Other,VC,2015
+CAN,Canada,47,Other,VC,2016
+CAN,Canada,64,Other,VC,2017
+CAN,Canada,87,Other,VC,2018
+CAN,Canada,90,Other,VC,2019
+CAN,Canada,102,Other,VC,2020
+CAN,Canada,54,Other,VC,2021
+CAN,Canada,32,Other,VC,2022
+CAN,Canada,23,Other,VC,2023
+CAN,Canada,7,Other,VC,2024
+CAN,Canada,10,Other,VC,2025

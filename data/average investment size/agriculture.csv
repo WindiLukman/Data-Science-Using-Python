@@ -1,0 +1,118 @@
+Average_deal,Country,Country_label,INDUSTRY,STAGE,Year
+1.8033333333333335,USA,United States,Agriculture,VC,2012
+1.9937500000000001,USA,United States,Agriculture,VC,2013
+8.155,USA,United States,Agriculture,VC,2014
+10.212727272727273,USA,United States,Agriculture,VC,2015
+13.975454545454545,USA,United States,Agriculture,VC,2016
+25.94728645,USA,United States,Agriculture,VC,2017
+26.45475325,USA,United States,Agriculture,VC,2018
+22.377618761904763,USA,United States,Agriculture,VC,2019
+49.20409308333333,USA,United States,Agriculture,VC,2020
+54.1804056,USA,United States,Agriculture,VC,2021
+26.216841239999997,USA,United States,Agriculture,VC,2022
+44.09655552631579,USA,United States,Agriculture,VC,2023
+33.24870742857143,USA,United States,Agriculture,VC,2024
+9.014572454545455,USA,United States,Agriculture,VC,2025
+20,CHN,China (People's Republic of),Agriculture,VC,2014
+18.0939675,CHN,China (People's Republic of),Agriculture,VC,2015
+0.3845995,CHN,China (People's Republic of),Agriculture,VC,2016
+0.442305,CHN,China (People's Republic of),Agriculture,VC,2017
+,CHN,China (People's Republic of),Agriculture,VC,2018
+15.088686666666668,CHN,China (People's Republic of),Agriculture,VC,2019
+172.49979,CHN,China (People's Republic of),Agriculture,VC,2020
+27.097313500000002,CHN,China (People's Republic of),Agriculture,VC,2021
+14.974003833333333,CHN,China (People's Republic of),Agriculture,VC,2022
+2.214588,CHN,China (People's Republic of),Agriculture,VC,2023
+10.110935,CHN,China (People's Republic of),Agriculture,VC,2024
+8.696865,CHN,China (People's Republic of),Agriculture,VC,2025
+1.4353468333333332,OECD,OECD countries,Agriculture,VC,2012
+1.6388721538461537,OECD,OECD countries,Agriculture,VC,2013
+6.904817850000001,OECD,OECD countries,Agriculture,VC,2014
+6.877018052631579,OECD,OECD countries,Agriculture,VC,2015
+8.608163409090908,OECD,OECD countries,Agriculture,VC,2016
+16.788464212121212,OECD,OECD countries,Agriculture,VC,2017
+15.566678076923077,OECD,OECD countries,Agriculture,VC,2018
+11.79570777,OECD,OECD countries,Agriculture,VC,2019
+27.21321803846154,OECD,OECD countries,Agriculture,VC,2020
+26.82988508125,OECD,OECD countries,Agriculture,VC,2021
+12.780491381578948,OECD,OECD countries,Agriculture,VC,2022
+16.610034741935483,OECD,OECD countries,Agriculture,VC,2023
+12.086835632075472,OECD,OECD countries,Agriculture,VC,2024
+7.848798862068966,OECD,OECD countries,Agriculture,VC,2025
+1.4353468333333332,GPAI,GPAI countries,Agriculture,VC,2012
+1.6388721538461537,GPAI,GPAI countries,Agriculture,VC,2013
+6.904817850000001,GPAI,GPAI countries,Agriculture,VC,2014
+6.56266715,GPAI,GPAI countries,Agriculture,VC,2015
+7.61933444,GPAI,GPAI countries,Agriculture,VC,2016
+15.121366837837838,GPAI,GPAI countries,Agriculture,VC,2017
+12.568069408163266,GPAI,GPAI countries,Agriculture,VC,2018
+9.964252204918033,GPAI,GPAI countries,Agriculture,VC,2019
+22.57397036507936,GPAI,GPAI countries,Agriculture,VC,2020
+21.798165799019607,GPAI,GPAI countries,Agriculture,VC,2021
+11.773925891304348,GPAI,GPAI countries,Agriculture,VC,2022
+14.839311528169015,GPAI,GPAI countries,Agriculture,VC,2023
+10.647526818181818,GPAI,GPAI countries,Agriculture,VC,2024
+6.8522218,GPAI,GPAI countries,Agriculture,VC,2025
+1.8,CAN,Canada,Agriculture,VC,2012
+0.71,CAN,Canada,Agriculture,VC,2013
+1.99,CAN,Canada,Agriculture,VC,2015
+5.46,CAN,Canada,Agriculture,VC,2016
+0.7226699999999999,CAN,Canada,Agriculture,VC,2017
+5.7762665,CAN,Canada,Agriculture,VC,2018
+11.134222333333334,CAN,Canada,Agriculture,VC,2019
+26.7814215,CAN,Canada,Agriculture,VC,2020
+8.417605769230768,CAN,Canada,Agriculture,VC,2021
+6.537067857142857,CAN,Canada,Agriculture,VC,2022
+3.7075074166666666,CAN,Canada,Agriculture,VC,2023
+9.61663275,CAN,Canada,Agriculture,VC,2024
+25.25,CAN,Canada,Agriculture,VC,2025
+2.3,ISR,Israel,Agriculture,VC,2014
+7,ISR,Israel,Agriculture,VC,2015
+1.25,ISR,Israel,Agriculture,VC,2016
+4,ISR,Israel,Agriculture,VC,2017
+3.5,ISR,Israel,Agriculture,VC,2018
+5.4192415,ISR,Israel,Agriculture,VC,2019
+3.99162,ISR,Israel,Agriculture,VC,2020
+7.141666666666667,ISR,Israel,Agriculture,VC,2021
+31,ISR,Israel,Agriculture,VC,2022
+9.4125,ISR,Israel,Agriculture,VC,2023
+3.5,ISR,Israel,Agriculture,VC,2024
+0.799851,CHE,Switzerland,Agriculture,VC,2012
+1.062114,CHE,Switzerland,Agriculture,VC,2013
+2.09014,CHE,Switzerland,Agriculture,VC,2015
+3.052047,CHE,Switzerland,Agriculture,VC,2016
+14.181047,CHE,Switzerland,Agriculture,VC,2017
+10.945189,CHE,Switzerland,Agriculture,VC,2018
+1.074676,CHE,Switzerland,Agriculture,VC,2019
+8.97,CHE,Switzerland,Agriculture,VC,2020
+9.85,CHE,Switzerland,Agriculture,VC,2021
+3.0666666666666664,CHE,Switzerland,Agriculture,VC,2022
+13.355422749999999,CHE,Switzerland,Agriculture,VC,2023
+4.359726,GBR,United Kingdom,Agriculture,VC,2017
+9.448371,GBR,United Kingdom,Agriculture,VC,2018
+2.74772325,GBR,United Kingdom,Agriculture,VC,2019
+8.358835571428571,GBR,United Kingdom,Agriculture,VC,2020
+32.92993233333333,GBR,United Kingdom,Agriculture,VC,2021
+2.4502566666666667,GBR,United Kingdom,Agriculture,VC,2022
+0.9554382,GBR,United Kingdom,Agriculture,VC,2023
+1.9351645,GBR,United Kingdom,Agriculture,VC,2024
+3.275015,GBR,United Kingdom,Agriculture,VC,2025
+0.60223,FRA,France,Agriculture,VC,2012
+1.57155,FRA,France,Agriculture,VC,2013
+1.4140685,FRA,France,Agriculture,VC,2016
+1.520804,FRA,France,Agriculture,VC,2017
+2.926152,FRA,France,Agriculture,VC,2018
+3.258687666666667,FRA,France,Agriculture,VC,2019
+5.381676,FRA,France,Agriculture,VC,2020
+4.245556714285715,FRA,France,Agriculture,VC,2021
+8.166349166666668,FRA,France,Agriculture,VC,2022
+2.4989893333333333,FRA,France,Agriculture,VC,2023
+5.819674999999999,FRA,France,Agriculture,VC,2024
+18.584029,FRA,France,Agriculture,VC,2025
+4,NOR,Norway,Agriculture,VC,2015
+10.585235,NOR,Norway,Agriculture,VC,2020
+4.1,NOR,Norway,Agriculture,VC,2021
+6.222682666666667,NOR,Norway,Agriculture,VC,2022
+1.781582,NOR,Norway,Agriculture,VC,2023
+11.5,NOR,Norway,Agriculture,VC,2024
+5.529688333333333,NOR,Norway,Agriculture,VC,2025

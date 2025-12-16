@@ -1,0 +1,27 @@
+{
+  "name": "data-visualizer",
+  "version": "1.0.0",
+  "description": "CSV visualization dashboard with Next.js frontend, Express backend, and Python data processing.",
+  "scripts": {
+    "dev": "concurrently \"npm:dev:frontend\" \"npm:dev:backend\"",
+    "dev:frontend": "next dev",
+    "dev:backend": "nodemon server/index.js",
+    "build": "next build",
+    "start": "next start",
+    "server": "node server/index.js",
+    "process-data": "python scripts/process_data.py"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.1",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "next": "^14.1.0",
+    "react": "^18.2.0",
+    "react-chartjs-2": "^5.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.0.2"
+  }
+}

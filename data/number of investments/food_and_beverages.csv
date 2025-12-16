@@ -1,0 +1,99 @@
+Country,Country_label,Deals,INDUSTRY,STAGE,Year
+GPAI,GPAI countries,1,Food and beverages,VC,2012
+GPAI,GPAI countries,2,Food and beverages,VC,2013
+GPAI,GPAI countries,5,Food and beverages,VC,2014
+GPAI,GPAI countries,6,Food and beverages,VC,2015
+GPAI,GPAI countries,7,Food and beverages,VC,2016
+GPAI,GPAI countries,6,Food and beverages,VC,2017
+GPAI,GPAI countries,8,Food and beverages,VC,2018
+GPAI,GPAI countries,15,Food and beverages,VC,2019
+GPAI,GPAI countries,26,Food and beverages,VC,2020
+GPAI,GPAI countries,34,Food and beverages,VC,2021
+GPAI,GPAI countries,36,Food and beverages,VC,2022
+GPAI,GPAI countries,21,Food and beverages,VC,2023
+GPAI,GPAI countries,22,Food and beverages,VC,2024
+GPAI,GPAI countries,15,Food and beverages,VC,2025
+OECD,OECD countries,1,Food and beverages,VC,2012
+OECD,OECD countries,2,Food and beverages,VC,2013
+OECD,OECD countries,4,Food and beverages,VC,2014
+OECD,OECD countries,2,Food and beverages,VC,2015
+OECD,OECD countries,7,Food and beverages,VC,2016
+OECD,OECD countries,5,Food and beverages,VC,2017
+OECD,OECD countries,7,Food and beverages,VC,2018
+OECD,OECD countries,12,Food and beverages,VC,2019
+OECD,OECD countries,21,Food and beverages,VC,2020
+OECD,OECD countries,27,Food and beverages,VC,2021
+OECD,OECD countries,31,Food and beverages,VC,2022
+OECD,OECD countries,19,Food and beverages,VC,2023
+OECD,OECD countries,20,Food and beverages,VC,2024
+OECD,OECD countries,14,Food and beverages,VC,2025
+KOR,Korea,1,Food and beverages,VC,2018
+KOR,Korea,3,Food and beverages,VC,2019
+KOR,Korea,4,Food and beverages,VC,2020
+KOR,Korea,7,Food and beverages,VC,2021
+KOR,Korea,8,Food and beverages,VC,2022
+KOR,Korea,6,Food and beverages,VC,2023
+KOR,Korea,9,Food and beverages,VC,2024
+KOR,Korea,5,Food and beverages,VC,2025
+USA,United States,2,Food and beverages,VC,2013
+USA,United States,4,Food and beverages,VC,2014
+USA,United States,2,Food and beverages,VC,2015
+USA,United States,6,Food and beverages,VC,2016
+USA,United States,2,Food and beverages,VC,2017
+USA,United States,4,Food and beverages,VC,2018
+USA,United States,1,Food and beverages,VC,2019
+USA,United States,4,Food and beverages,VC,2020
+USA,United States,3,Food and beverages,VC,2021
+USA,United States,7,Food and beverages,VC,2022
+USA,United States,3,Food and beverages,VC,2023
+USA,United States,2,Food and beverages,VC,2024
+USA,United States,1,Food and beverages,VC,2025
+EU27,EU27,1,Food and beverages,VC,2012
+EU27,EU27,1,Food and beverages,VC,2019
+EU27,EU27,4,Food and beverages,VC,2020
+EU27,EU27,5,Food and beverages,VC,2021
+EU27,EU27,3,Food and beverages,VC,2022
+EU27,EU27,4,Food and beverages,VC,2023
+EU27,EU27,2,Food and beverages,VC,2024
+EU27,EU27,6,Food and beverages,VC,2025
+IND,India,1,Food and beverages,VC,2014
+IND,India,4,Food and beverages,VC,2015
+IND,India,1,Food and beverages,VC,2017
+IND,India,1,Food and beverages,VC,2018
+IND,India,2,Food and beverages,VC,2019
+IND,India,2,Food and beverages,VC,2020
+IND,India,4,Food and beverages,VC,2021
+IND,India,2,Food and beverages,VC,2022
+IND,India,2,Food and beverages,VC,2023
+IND,India,2,Food and beverages,VC,2024
+IND,India,1,Food and beverages,VC,2025
+CHN,China (People's Republic of),1,Food and beverages,VC,2015
+CHN,China (People's Republic of),2,Food and beverages,VC,2016
+CHN,China (People's Republic of),1,Food and beverages,VC,2019
+CHN,China (People's Republic of),2,Food and beverages,VC,2020
+CHN,China (People's Republic of),4,Food and beverages,VC,2021
+CHN,China (People's Republic of),3,Food and beverages,VC,2022
+CHN,China (People's Republic of),1,Food and beverages,VC,2023
+CHN,China (People's Republic of),2,Food and beverages,VC,2024
+CHN,China (People's Republic of),1,Food and beverages,VC,2025
+CHL,Chile,2,Food and beverages,VC,2017
+CHL,Chile,1,Food and beverages,VC,2018
+CHL,Chile,2,Food and beverages,VC,2019
+CHL,Chile,4,Food and beverages,VC,2020
+CHL,Chile,3,Food and beverages,VC,2021
+CHL,Chile,3,Food and beverages,VC,2022
+GBR,United Kingdom,1,Food and beverages,VC,2016
+GBR,United Kingdom,1,Food and beverages,VC,2017
+GBR,United Kingdom,1,Food and beverages,VC,2018
+GBR,United Kingdom,2,Food and beverages,VC,2019
+GBR,United Kingdom,2,Food and beverages,VC,2020
+GBR,United Kingdom,2,Food and beverages,VC,2021
+GBR,United Kingdom,3,Food and beverages,VC,2022
+GBR,United Kingdom,1,Food and beverages,VC,2023
+GBR,United Kingdom,1,Food and beverages,VC,2024
+AUS,Australia,2,Food and beverages,VC,2019
+AUS,Australia,1,Food and beverages,VC,2020
+AUS,Australia,1,Food and beverages,VC,2021
+AUS,Australia,2,Food and beverages,VC,2022
+AUS,Australia,2,Food and beverages,VC,2023
+AUS,Australia,2,Food and beverages,VC,2024

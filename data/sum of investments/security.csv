@@ -1,0 +1,138 @@
+Country,Country_label,INDUSTRY,STAGE,Sum_of_deals,Year
+GPAI,GPAI countries,Digital security,VC,583.419533,2012
+GPAI,GPAI countries,Digital security,VC,455.1251765,2013
+GPAI,GPAI countries,Digital security,VC,1009.7730975,2014
+GPAI,GPAI countries,Digital security,VC,1807.7477725,2015
+GPAI,GPAI countries,Digital security,VC,1121.417337,2016
+GPAI,GPAI countries,Digital security,VC,1777.810899,2017
+GPAI,GPAI countries,Digital security,VC,2524.155752,2018
+GPAI,GPAI countries,Digital security,VC,3350.4131965,2019
+GPAI,GPAI countries,Digital security,VC,3776.974276,2020
+GPAI,GPAI countries,Digital security,VC,8265.5658615,2021
+GPAI,GPAI countries,Digital security,VC,5556.424839,2022
+GPAI,GPAI countries,Digital security,VC,3987.6946745,2023
+GPAI,GPAI countries,Digital security,VC,4718.416747,2024
+GPAI,GPAI countries,Digital security,VC,4943.4833725,2025
+OECD,OECD countries,Digital security,VC,575.883308,2012
+OECD,OECD countries,Digital security,VC,421.0425515,2013
+OECD,OECD countries,Digital security,VC,979.7730975,2014
+OECD,OECD countries,Digital security,VC,1772.346354,2015
+OECD,OECD countries,Digital security,VC,1117.727185,2016
+OECD,OECD countries,Digital security,VC,1762.815252,2017
+OECD,OECD countries,Digital security,VC,2476.11867,2018
+OECD,OECD countries,Digital security,VC,3283.437739,2019
+OECD,OECD countries,Digital security,VC,3699.034925,2020
+OECD,OECD countries,Digital security,VC,8158.4392315,2021
+OECD,OECD countries,Digital security,VC,5489.8861289999995,2022
+OECD,OECD countries,Digital security,VC,3834.9762855,2023
+OECD,OECD countries,Digital security,VC,4601.356894,2024
+OECD,OECD countries,Digital security,VC,4886.1223055,2025
+USA,United States,Digital security,VC,546.648028,2012
+USA,United States,Digital security,VC,371.79,2013
+USA,United States,Digital security,VC,895.51,2014
+USA,United States,Digital security,VC,1642.135433,2015
+USA,United States,Digital security,VC,820.715,2016
+USA,United States,Digital security,VC,1511.1928149999999,2017
+USA,United States,Digital security,VC,1870.519081,2018
+USA,United States,Digital security,VC,2823.094687,2019
+USA,United States,Digital security,VC,3186.674557,2020
+USA,United States,Digital security,VC,6228.178996,2021
+USA,United States,Digital security,VC,3683.884104,2022
+USA,United States,Digital security,VC,2812.465961,2023
+USA,United States,Digital security,VC,3668.457952,2024
+USA,United States,Digital security,VC,3667.648079,2025
+ISR,Israel,Digital security,VC,0.6,2012
+ISR,Israel,Digital security,VC,1,2013
+ISR,Israel,Digital security,VC,35,2014
+ISR,Israel,Digital security,VC,12.5,2015
+ISR,Israel,Digital security,VC,21,2016
+ISR,Israel,Digital security,VC,34.699999999999996,2017
+ISR,Israel,Digital security,VC,165.25,2018
+ISR,Israel,Digital security,VC,133.95,2019
+ISR,Israel,Digital security,VC,290.069107,2020
+ISR,Israel,Digital security,VC,770.6,2021
+ISR,Israel,Digital security,VC,608.1293519999999,2022
+ISR,Israel,Digital security,VC,230.8,2023
+ISR,Israel,Digital security,VC,274.4,2024
+ISR,Israel,Digital security,VC,553.437549,2025
+CHN,China (People's Republic of),Digital security,VC,10.044145,2012
+CHN,China (People's Republic of),Digital security,VC,10,2013
+CHN,China (People's Republic of),Digital security,VC,1.627212,2014
+CHN,China (People's Republic of),Digital security,VC,73.15517,2015
+CHN,China (People's Republic of),Digital security,VC,64.1533025,2016
+CHN,China (People's Republic of),Digital security,VC,223.578985,2017
+CHN,China (People's Republic of),Digital security,VC,75.242329,2018
+CHN,China (People's Republic of),Digital security,VC,515.776272,2019
+CHN,China (People's Republic of),Digital security,VC,362.410011,2020
+CHN,China (People's Republic of),Digital security,VC,915.7075239999999,2021
+CHN,China (People's Republic of),Digital security,VC,182.2521505,2022
+CHN,China (People's Republic of),Digital security,VC,87.980757,2023
+CHN,China (People's Republic of),Digital security,VC,58.960102,2024
+CHN,China (People's Republic of),Digital security,VC,15.55171,2025
+EU27,EU27,Digital security,VC,1.728352,2012
+EU27,EU27,Digital security,VC,17.32656,2013
+EU27,EU27,Digital security,VC,4.286263,2014
+EU27,EU27,Digital security,VC,4.70025,2015
+EU27,EU27,Digital security,VC,16.202396999999998,2016
+EU27,EU27,Digital security,VC,50.28741,2017
+EU27,EU27,Digital security,VC,36.392932,2018
+EU27,EU27,Digital security,VC,50.463488999999996,2019
+EU27,EU27,Digital security,VC,93.498885,2020
+EU27,EU27,Digital security,VC,184.0614605,2021
+EU27,EU27,Digital security,VC,504.5739415,2022
+EU27,EU27,Digital security,VC,129.9758505,2023
+EU27,EU27,Digital security,VC,115.8511565,2024
+EU27,EU27,Digital security,VC,349.77147399999996,2025
+CAN,Canada,Digital security,VC,23.3,2012
+CAN,Canada,Digital security,VC,1.506508,2013
+CAN,Canada,Digital security,VC,29.5,2014
+CAN,Canada,Digital security,VC,57.45,2015
+CAN,Canada,Digital security,VC,100,2016
+CAN,Canada,Digital security,VC,9.797513,2017
+CAN,Canada,Digital security,VC,141.197904,2018
+CAN,Canada,Digital security,VC,53.088154,2019
+CAN,Canada,Digital security,VC,26.101297999999996,2020
+CAN,Canada,Digital security,VC,564.060459,2021
+CAN,Canada,Digital security,VC,97.10582,2022
+CAN,Canada,Digital security,VC,90.003847,2023
+CAN,Canada,Digital security,VC,76.98487,2024
+CAN,Canada,Digital security,VC,34.5,2025
+CHE,Switzerland,Digital security,VC,26.5,2013
+CHE,Switzerland,Digital security,VC,5.564562,2014
+CHE,Switzerland,Digital security,VC,72.435252,2016
+CHE,Switzerland,Digital security,VC,51.828579000000005,2017
+CHE,Switzerland,Digital security,VC,140.761824,2018
+CHE,Switzerland,Digital security,VC,148.94163,2019
+CHE,Switzerland,Digital security,VC,26.782028999999998,2020
+CHE,Switzerland,Digital security,VC,280.6167415,2021
+CHE,Switzerland,Digital security,VC,402.408025,2022
+CHE,Switzerland,Digital security,VC,14.56563,2023
+CHE,Switzerland,Digital security,VC,42.249843,2024
+CHE,Switzerland,Digital security,VC,42.62628,2025
+GBR,United Kingdom,Digital security,VC,0.7881425,2013
+GBR,United Kingdom,Digital security,VC,7.0052579999999995,2014
+GBR,United Kingdom,Digital security,VC,52.191265,2015
+GBR,United Kingdom,Digital security,VC,78.893687,2016
+GBR,United Kingdom,Digital security,VC,91.192325,2017
+GBR,United Kingdom,Digital security,VC,111.631678,2018
+GBR,United Kingdom,Digital security,VC,8.835715,2019
+GBR,United Kingdom,Digital security,VC,46.700956,2020
+GBR,United Kingdom,Digital security,VC,38.081346,2021
+GBR,United Kingdom,Digital security,VC,79.2449325,2022
+GBR,United Kingdom,Digital security,VC,68.807407,2023
+GBR,United Kingdom,Digital security,VC,352.919918,2024
+GBR,United Kingdom,Digital security,VC,170.2456945,2025
+KOR,Korea,Digital security,VC,3.606928,2012
+KOR,Korea,Digital security,VC,2.131341,2013
+KOR,Korea,Digital security,VC,1.398836,2014
+KOR,Korea,Digital security,VC,3.3032880000000002,2015
+KOR,Korea,Digital security,VC,6.816795,2016
+KOR,Korea,Digital security,VC,11.822218,2017
+KOR,Korea,Digital security,VC,2.633962,2018
+KOR,Korea,Digital security,VC,50.1467295,2019
+KOR,Korea,Digital security,VC,19.153094,2020
+KOR,Korea,Digital security,VC,56.582218499999996,2021
+KOR,Korea,Digital security,VC,60.270476,2022
+KOR,Korea,Digital security,VC,476.569462,2023
+KOR,Korea,Digital security,VC,22.369014,2024
+KOR,Korea,Digital security,VC,25.963986,2025

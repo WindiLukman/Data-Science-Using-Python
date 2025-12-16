@@ -1,0 +1,127 @@
+Country,Country_label,Deals,INDUSTRY,STAGE,Year
+GPAI,GPAI countries,24,Mobility and autonomous vehicles,VC,2012
+GPAI,GPAI countries,26,Mobility and autonomous vehicles,VC,2013
+GPAI,GPAI countries,37,Mobility and autonomous vehicles,VC,2014
+GPAI,GPAI countries,61,Mobility and autonomous vehicles,VC,2015
+GPAI,GPAI countries,61,Mobility and autonomous vehicles,VC,2016
+GPAI,GPAI countries,100,Mobility and autonomous vehicles,VC,2017
+GPAI,GPAI countries,116,Mobility and autonomous vehicles,VC,2018
+GPAI,GPAI countries,140,Mobility and autonomous vehicles,VC,2019
+GPAI,GPAI countries,127,Mobility and autonomous vehicles,VC,2020
+GPAI,GPAI countries,239,Mobility and autonomous vehicles,VC,2021
+GPAI,GPAI countries,245,Mobility and autonomous vehicles,VC,2022
+GPAI,GPAI countries,198,Mobility and autonomous vehicles,VC,2023
+GPAI,GPAI countries,188,Mobility and autonomous vehicles,VC,2024
+GPAI,GPAI countries,150,Mobility and autonomous vehicles,VC,2025
+OECD,OECD countries,22,Mobility and autonomous vehicles,VC,2012
+OECD,OECD countries,26,Mobility and autonomous vehicles,VC,2013
+OECD,OECD countries,37,Mobility and autonomous vehicles,VC,2014
+OECD,OECD countries,57,Mobility and autonomous vehicles,VC,2015
+OECD,OECD countries,58,Mobility and autonomous vehicles,VC,2016
+OECD,OECD countries,92,Mobility and autonomous vehicles,VC,2017
+OECD,OECD countries,97,Mobility and autonomous vehicles,VC,2018
+OECD,OECD countries,122,Mobility and autonomous vehicles,VC,2019
+OECD,OECD countries,105,Mobility and autonomous vehicles,VC,2020
+OECD,OECD countries,194,Mobility and autonomous vehicles,VC,2021
+OECD,OECD countries,209,Mobility and autonomous vehicles,VC,2022
+OECD,OECD countries,163,Mobility and autonomous vehicles,VC,2023
+OECD,OECD countries,160,Mobility and autonomous vehicles,VC,2024
+OECD,OECD countries,126,Mobility and autonomous vehicles,VC,2025
+CHN,China (People's Republic of),6,Mobility and autonomous vehicles,VC,2012
+CHN,China (People's Republic of),7,Mobility and autonomous vehicles,VC,2013
+CHN,China (People's Republic of),8,Mobility and autonomous vehicles,VC,2014
+CHN,China (People's Republic of),41,Mobility and autonomous vehicles,VC,2015
+CHN,China (People's Republic of),49,Mobility and autonomous vehicles,VC,2016
+CHN,China (People's Republic of),54,Mobility and autonomous vehicles,VC,2017
+CHN,China (People's Republic of),79,Mobility and autonomous vehicles,VC,2018
+CHN,China (People's Republic of),56,Mobility and autonomous vehicles,VC,2019
+CHN,China (People's Republic of),65,Mobility and autonomous vehicles,VC,2020
+CHN,China (People's Republic of),165,Mobility and autonomous vehicles,VC,2021
+CHN,China (People's Republic of),166,Mobility and autonomous vehicles,VC,2022
+CHN,China (People's Republic of),137,Mobility and autonomous vehicles,VC,2023
+CHN,China (People's Republic of),119,Mobility and autonomous vehicles,VC,2024
+CHN,China (People's Republic of),99,Mobility and autonomous vehicles,VC,2025
+USA,United States,17,Mobility and autonomous vehicles,VC,2012
+USA,United States,21,Mobility and autonomous vehicles,VC,2013
+USA,United States,33,Mobility and autonomous vehicles,VC,2014
+USA,United States,48,Mobility and autonomous vehicles,VC,2015
+USA,United States,42,Mobility and autonomous vehicles,VC,2016
+USA,United States,64,Mobility and autonomous vehicles,VC,2017
+USA,United States,57,Mobility and autonomous vehicles,VC,2018
+USA,United States,63,Mobility and autonomous vehicles,VC,2019
+USA,United States,65,Mobility and autonomous vehicles,VC,2020
+USA,United States,95,Mobility and autonomous vehicles,VC,2021
+USA,United States,77,Mobility and autonomous vehicles,VC,2022
+USA,United States,66,Mobility and autonomous vehicles,VC,2023
+USA,United States,62,Mobility and autonomous vehicles,VC,2024
+USA,United States,48,Mobility and autonomous vehicles,VC,2025
+IND,India,2,Mobility and autonomous vehicles,VC,2012
+IND,India,2,Mobility and autonomous vehicles,VC,2015
+IND,India,2,Mobility and autonomous vehicles,VC,2016
+IND,India,5,Mobility and autonomous vehicles,VC,2017
+IND,India,14,Mobility and autonomous vehicles,VC,2018
+IND,India,14,Mobility and autonomous vehicles,VC,2019
+IND,India,17,Mobility and autonomous vehicles,VC,2020
+IND,India,34,Mobility and autonomous vehicles,VC,2021
+IND,India,30,Mobility and autonomous vehicles,VC,2022
+IND,India,32,Mobility and autonomous vehicles,VC,2023
+IND,India,26,Mobility and autonomous vehicles,VC,2024
+IND,India,22,Mobility and autonomous vehicles,VC,2025
+EU27,EU27,1,Mobility and autonomous vehicles,VC,2012
+EU27,EU27,2,Mobility and autonomous vehicles,VC,2013
+EU27,EU27,1,Mobility and autonomous vehicles,VC,2014
+EU27,EU27,3,Mobility and autonomous vehicles,VC,2015
+EU27,EU27,4,Mobility and autonomous vehicles,VC,2016
+EU27,EU27,9,Mobility and autonomous vehicles,VC,2017
+EU27,EU27,7,Mobility and autonomous vehicles,VC,2018
+EU27,EU27,9,Mobility and autonomous vehicles,VC,2019
+EU27,EU27,6,Mobility and autonomous vehicles,VC,2020
+EU27,EU27,29,Mobility and autonomous vehicles,VC,2021
+EU27,EU27,29,Mobility and autonomous vehicles,VC,2022
+EU27,EU27,25,Mobility and autonomous vehicles,VC,2023
+EU27,EU27,30,Mobility and autonomous vehicles,VC,2024
+EU27,EU27,26,Mobility and autonomous vehicles,VC,2025
+KOR,Korea,4,Mobility and autonomous vehicles,VC,2012
+KOR,Korea,3,Mobility and autonomous vehicles,VC,2016
+KOR,Korea,6,Mobility and autonomous vehicles,VC,2017
+KOR,Korea,10,Mobility and autonomous vehicles,VC,2018
+KOR,Korea,19,Mobility and autonomous vehicles,VC,2019
+KOR,Korea,11,Mobility and autonomous vehicles,VC,2020
+KOR,Korea,28,Mobility and autonomous vehicles,VC,2021
+KOR,Korea,37,Mobility and autonomous vehicles,VC,2022
+KOR,Korea,18,Mobility and autonomous vehicles,VC,2023
+KOR,Korea,17,Mobility and autonomous vehicles,VC,2024
+KOR,Korea,17,Mobility and autonomous vehicles,VC,2025
+JPN,Japan,2,Mobility and autonomous vehicles,VC,2016
+JPN,Japan,6,Mobility and autonomous vehicles,VC,2017
+JPN,Japan,8,Mobility and autonomous vehicles,VC,2018
+JPN,Japan,11,Mobility and autonomous vehicles,VC,2019
+JPN,Japan,9,Mobility and autonomous vehicles,VC,2020
+JPN,Japan,10,Mobility and autonomous vehicles,VC,2021
+JPN,Japan,34,Mobility and autonomous vehicles,VC,2022
+JPN,Japan,23,Mobility and autonomous vehicles,VC,2023
+JPN,Japan,31,Mobility and autonomous vehicles,VC,2024
+JPN,Japan,16,Mobility and autonomous vehicles,VC,2025
+GBR,United Kingdom,1,Mobility and autonomous vehicles,VC,2013
+GBR,United Kingdom,1,Mobility and autonomous vehicles,VC,2014
+GBR,United Kingdom,3,Mobility and autonomous vehicles,VC,2015
+GBR,United Kingdom,1,Mobility and autonomous vehicles,VC,2016
+GBR,United Kingdom,2,Mobility and autonomous vehicles,VC,2017
+GBR,United Kingdom,8,Mobility and autonomous vehicles,VC,2018
+GBR,United Kingdom,5,Mobility and autonomous vehicles,VC,2019
+GBR,United Kingdom,5,Mobility and autonomous vehicles,VC,2020
+GBR,United Kingdom,13,Mobility and autonomous vehicles,VC,2021
+GBR,United Kingdom,11,Mobility and autonomous vehicles,VC,2022
+GBR,United Kingdom,16,Mobility and autonomous vehicles,VC,2023
+GBR,United Kingdom,10,Mobility and autonomous vehicles,VC,2024
+GBR,United Kingdom,8,Mobility and autonomous vehicles,VC,2025
+DEU,Germany,1,Mobility and autonomous vehicles,VC,2015
+DEU,Germany,1,Mobility and autonomous vehicles,VC,2017
+DEU,Germany,1,Mobility and autonomous vehicles,VC,2018
+DEU,Germany,3,Mobility and autonomous vehicles,VC,2019
+DEU,Germany,2,Mobility and autonomous vehicles,VC,2020
+DEU,Germany,12,Mobility and autonomous vehicles,VC,2021
+DEU,Germany,7,Mobility and autonomous vehicles,VC,2022
+DEU,Germany,10,Mobility and autonomous vehicles,VC,2023
+DEU,Germany,5,Mobility and autonomous vehicles,VC,2024
+DEU,Germany,6,Mobility and autonomous vehicles,VC,2025

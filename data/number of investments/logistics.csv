@@ -1,0 +1,131 @@
+Country,Country_label,Deals,INDUSTRY,STAGE,Year
+GPAI,GPAI countries,12,Logistics, wholesale and retail,VC,2012
+GPAI,GPAI countries,20,Logistics, wholesale and retail,VC,2013
+GPAI,GPAI countries,44,Logistics, wholesale and retail,VC,2014
+GPAI,GPAI countries,61,Logistics, wholesale and retail,VC,2015
+GPAI,GPAI countries,80,Logistics, wholesale and retail,VC,2016
+GPAI,GPAI countries,78,Logistics, wholesale and retail,VC,2017
+GPAI,GPAI countries,115,Logistics, wholesale and retail,VC,2018
+GPAI,GPAI countries,135,Logistics, wholesale and retail,VC,2019
+GPAI,GPAI countries,140,Logistics, wholesale and retail,VC,2020
+GPAI,GPAI countries,281,Logistics, wholesale and retail,VC,2021
+GPAI,GPAI countries,212,Logistics, wholesale and retail,VC,2022
+GPAI,GPAI countries,159,Logistics, wholesale and retail,VC,2023
+GPAI,GPAI countries,173,Logistics, wholesale and retail,VC,2024
+GPAI,GPAI countries,127,Logistics, wholesale and retail,VC,2025
+OECD,OECD countries,12,Logistics, wholesale and retail,VC,2012
+OECD,OECD countries,18,Logistics, wholesale and retail,VC,2013
+OECD,OECD countries,36,Logistics, wholesale and retail,VC,2014
+OECD,OECD countries,44,Logistics, wholesale and retail,VC,2015
+OECD,OECD countries,51,Logistics, wholesale and retail,VC,2016
+OECD,OECD countries,62,Logistics, wholesale and retail,VC,2017
+OECD,OECD countries,89,Logistics, wholesale and retail,VC,2018
+OECD,OECD countries,90,Logistics, wholesale and retail,VC,2019
+OECD,OECD countries,97,Logistics, wholesale and retail,VC,2020
+OECD,OECD countries,192,Logistics, wholesale and retail,VC,2021
+OECD,OECD countries,161,Logistics, wholesale and retail,VC,2022
+OECD,OECD countries,124,Logistics, wholesale and retail,VC,2023
+OECD,OECD countries,135,Logistics, wholesale and retail,VC,2024
+OECD,OECD countries,111,Logistics, wholesale and retail,VC,2025
+USA,United States,10,Logistics, wholesale and retail,VC,2012
+USA,United States,13,Logistics, wholesale and retail,VC,2013
+USA,United States,30,Logistics, wholesale and retail,VC,2014
+USA,United States,30,Logistics, wholesale and retail,VC,2015
+USA,United States,27,Logistics, wholesale and retail,VC,2016
+USA,United States,36,Logistics, wholesale and retail,VC,2017
+USA,United States,47,Logistics, wholesale and retail,VC,2018
+USA,United States,44,Logistics, wholesale and retail,VC,2019
+USA,United States,39,Logistics, wholesale and retail,VC,2020
+USA,United States,93,Logistics, wholesale and retail,VC,2021
+USA,United States,67,Logistics, wholesale and retail,VC,2022
+USA,United States,53,Logistics, wholesale and retail,VC,2023
+USA,United States,58,Logistics, wholesale and retail,VC,2024
+USA,United States,62,Logistics, wholesale and retail,VC,2025
+CHN,China (People's Republic of),4,Logistics, wholesale and retail,VC,2012
+CHN,China (People's Republic of),3,Logistics, wholesale and retail,VC,2013
+CHN,China (People's Republic of),13,Logistics, wholesale and retail,VC,2014
+CHN,China (People's Republic of),18,Logistics, wholesale and retail,VC,2015
+CHN,China (People's Republic of),21,Logistics, wholesale and retail,VC,2016
+CHN,China (People's Republic of),35,Logistics, wholesale and retail,VC,2017
+CHN,China (People's Republic of),30,Logistics, wholesale and retail,VC,2018
+CHN,China (People's Republic of),23,Logistics, wholesale and retail,VC,2019
+CHN,China (People's Republic of),29,Logistics, wholesale and retail,VC,2020
+CHN,China (People's Republic of),50,Logistics, wholesale and retail,VC,2021
+CHN,China (People's Republic of),47,Logistics, wholesale and retail,VC,2022
+CHN,China (People's Republic of),42,Logistics, wholesale and retail,VC,2023
+CHN,China (People's Republic of),12,Logistics, wholesale and retail,VC,2024
+CHN,China (People's Republic of),12,Logistics, wholesale and retail,VC,2025
+IND,India,2,Logistics, wholesale and retail,VC,2013
+IND,India,7,Logistics, wholesale and retail,VC,2014
+IND,India,15,Logistics, wholesale and retail,VC,2015
+IND,India,25,Logistics, wholesale and retail,VC,2016
+IND,India,13,Logistics, wholesale and retail,VC,2017
+IND,India,18,Logistics, wholesale and retail,VC,2018
+IND,India,36,Logistics, wholesale and retail,VC,2019
+IND,India,29,Logistics, wholesale and retail,VC,2020
+IND,India,59,Logistics, wholesale and retail,VC,2021
+IND,India,29,Logistics, wholesale and retail,VC,2022
+IND,India,22,Logistics, wholesale and retail,VC,2023
+IND,India,32,Logistics, wholesale and retail,VC,2024
+IND,India,14,Logistics, wholesale and retail,VC,2025
+EU27,EU27,1,Logistics, wholesale and retail,VC,2013
+EU27,EU27,5,Logistics, wholesale and retail,VC,2015
+EU27,EU27,9,Logistics, wholesale and retail,VC,2016
+EU27,EU27,4,Logistics, wholesale and retail,VC,2017
+EU27,EU27,12,Logistics, wholesale and retail,VC,2018
+EU27,EU27,14,Logistics, wholesale and retail,VC,2019
+EU27,EU27,17,Logistics, wholesale and retail,VC,2020
+EU27,EU27,21,Logistics, wholesale and retail,VC,2021
+EU27,EU27,26,Logistics, wholesale and retail,VC,2022
+EU27,EU27,21,Logistics, wholesale and retail,VC,2023
+EU27,EU27,19,Logistics, wholesale and retail,VC,2024
+EU27,EU27,18,Logistics, wholesale and retail,VC,2025
+KOR,Korea,1,Logistics, wholesale and retail,VC,2012
+KOR,Korea,2,Logistics, wholesale and retail,VC,2014
+KOR,Korea,1,Logistics, wholesale and retail,VC,2015
+KOR,Korea,1,Logistics, wholesale and retail,VC,2016
+KOR,Korea,3,Logistics, wholesale and retail,VC,2017
+KOR,Korea,8,Logistics, wholesale and retail,VC,2018
+KOR,Korea,8,Logistics, wholesale and retail,VC,2019
+KOR,Korea,14,Logistics, wholesale and retail,VC,2020
+KOR,Korea,23,Logistics, wholesale and retail,VC,2021
+KOR,Korea,33,Logistics, wholesale and retail,VC,2022
+KOR,Korea,17,Logistics, wholesale and retail,VC,2023
+KOR,Korea,24,Logistics, wholesale and retail,VC,2024
+KOR,Korea,7,Logistics, wholesale and retail,VC,2025
+GBR,United Kingdom,2,Logistics, wholesale and retail,VC,2013
+GBR,United Kingdom,2,Logistics, wholesale and retail,VC,2014
+GBR,United Kingdom,3,Logistics, wholesale and retail,VC,2015
+GBR,United Kingdom,3,Logistics, wholesale and retail,VC,2016
+GBR,United Kingdom,6,Logistics, wholesale and retail,VC,2017
+GBR,United Kingdom,5,Logistics, wholesale and retail,VC,2018
+GBR,United Kingdom,5,Logistics, wholesale and retail,VC,2019
+GBR,United Kingdom,5,Logistics, wholesale and retail,VC,2020
+GBR,United Kingdom,13,Logistics, wholesale and retail,VC,2021
+GBR,United Kingdom,10,Logistics, wholesale and retail,VC,2022
+GBR,United Kingdom,10,Logistics, wholesale and retail,VC,2023
+GBR,United Kingdom,15,Logistics, wholesale and retail,VC,2024
+GBR,United Kingdom,9,Logistics, wholesale and retail,VC,2025
+SGP,Singapore,2,Logistics, wholesale and retail,VC,2015
+SGP,Singapore,2,Logistics, wholesale and retail,VC,2016
+SGP,Singapore,1,Logistics, wholesale and retail,VC,2017
+SGP,Singapore,5,Logistics, wholesale and retail,VC,2018
+SGP,Singapore,6,Logistics, wholesale and retail,VC,2019
+SGP,Singapore,6,Logistics, wholesale and retail,VC,2020
+SGP,Singapore,19,Logistics, wholesale and retail,VC,2021
+SGP,Singapore,16,Logistics, wholesale and retail,VC,2022
+SGP,Singapore,5,Logistics, wholesale and retail,VC,2023
+SGP,Singapore,5,Logistics, wholesale and retail,VC,2024
+SGP,Singapore,2,Logistics, wholesale and retail,VC,2025
+JPN,Japan,1,Logistics, wholesale and retail,VC,2012
+JPN,Japan,1,Logistics, wholesale and retail,VC,2013
+JPN,Japan,2,Logistics, wholesale and retail,VC,2016
+JPN,Japan,3,Logistics, wholesale and retail,VC,2017
+JPN,Japan,4,Logistics, wholesale and retail,VC,2018
+JPN,Japan,1,Logistics, wholesale and retail,VC,2019
+JPN,Japan,2,Logistics, wholesale and retail,VC,2020
+JPN,Japan,7,Logistics, wholesale and retail,VC,2021
+JPN,Japan,9,Logistics, wholesale and retail,VC,2022
+JPN,Japan,12,Logistics, wholesale and retail,VC,2023
+JPN,Japan,7,Logistics, wholesale and retail,VC,2024
+JPN,Japan,6,Logistics, wholesale and retail,VC,2025

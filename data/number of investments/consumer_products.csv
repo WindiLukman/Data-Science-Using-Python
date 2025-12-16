@@ -1,0 +1,125 @@
+Country,Country_label,Deals,INDUSTRY,STAGE,Year
+GPAI,GPAI countries,13,Consumer products,VC,2012
+GPAI,GPAI countries,24,Consumer products,VC,2013
+GPAI,GPAI countries,27,Consumer products,VC,2014
+GPAI,GPAI countries,41,Consumer products,VC,2015
+GPAI,GPAI countries,50,Consumer products,VC,2016
+GPAI,GPAI countries,38,Consumer products,VC,2017
+GPAI,GPAI countries,59,Consumer products,VC,2018
+GPAI,GPAI countries,75,Consumer products,VC,2019
+GPAI,GPAI countries,56,Consumer products,VC,2020
+GPAI,GPAI countries,105,Consumer products,VC,2021
+GPAI,GPAI countries,111,Consumer products,VC,2022
+GPAI,GPAI countries,61,Consumer products,VC,2023
+GPAI,GPAI countries,69,Consumer products,VC,2024
+GPAI,GPAI countries,48,Consumer products,VC,2025
+OECD,OECD countries,13,Consumer products,VC,2012
+OECD,OECD countries,22,Consumer products,VC,2013
+OECD,OECD countries,23,Consumer products,VC,2014
+OECD,OECD countries,35,Consumer products,VC,2015
+OECD,OECD countries,43,Consumer products,VC,2016
+OECD,OECD countries,32,Consumer products,VC,2017
+OECD,OECD countries,47,Consumer products,VC,2018
+OECD,OECD countries,58,Consumer products,VC,2019
+OECD,OECD countries,44,Consumer products,VC,2020
+OECD,OECD countries,89,Consumer products,VC,2021
+OECD,OECD countries,98,Consumer products,VC,2022
+OECD,OECD countries,55,Consumer products,VC,2023
+OECD,OECD countries,63,Consumer products,VC,2024
+OECD,OECD countries,40,Consumer products,VC,2025
+CHN,China (People's Republic of),2,Consumer products,VC,2012
+CHN,China (People's Republic of),4,Consumer products,VC,2013
+CHN,China (People's Republic of),9,Consumer products,VC,2014
+CHN,China (People's Republic of),34,Consumer products,VC,2015
+CHN,China (People's Republic of),28,Consumer products,VC,2016
+CHN,China (People's Republic of),20,Consumer products,VC,2017
+CHN,China (People's Republic of),30,Consumer products,VC,2018
+CHN,China (People's Republic of),28,Consumer products,VC,2019
+CHN,China (People's Republic of),24,Consumer products,VC,2020
+CHN,China (People's Republic of),49,Consumer products,VC,2021
+CHN,China (People's Republic of),69,Consumer products,VC,2022
+CHN,China (People's Republic of),52,Consumer products,VC,2023
+CHN,China (People's Republic of),48,Consumer products,VC,2024
+CHN,China (People's Republic of),42,Consumer products,VC,2025
+USA,United States,11,Consumer products,VC,2012
+USA,United States,18,Consumer products,VC,2013
+USA,United States,19,Consumer products,VC,2014
+USA,United States,24,Consumer products,VC,2015
+USA,United States,25,Consumer products,VC,2016
+USA,United States,16,Consumer products,VC,2017
+USA,United States,25,Consumer products,VC,2018
+USA,United States,27,Consumer products,VC,2019
+USA,United States,18,Consumer products,VC,2020
+USA,United States,28,Consumer products,VC,2021
+USA,United States,20,Consumer products,VC,2022
+USA,United States,10,Consumer products,VC,2023
+USA,United States,20,Consumer products,VC,2024
+USA,United States,18,Consumer products,VC,2025
+KOR,Korea,1,Consumer products,VC,2014
+KOR,Korea,3,Consumer products,VC,2015
+KOR,Korea,3,Consumer products,VC,2016
+KOR,Korea,7,Consumer products,VC,2017
+KOR,Korea,4,Consumer products,VC,2018
+KOR,Korea,17,Consumer products,VC,2019
+KOR,Korea,10,Consumer products,VC,2020
+KOR,Korea,36,Consumer products,VC,2021
+KOR,Korea,41,Consumer products,VC,2022
+KOR,Korea,19,Consumer products,VC,2023
+KOR,Korea,13,Consumer products,VC,2024
+KOR,Korea,6,Consumer products,VC,2025
+IND,India,2,Consumer products,VC,2013
+IND,India,1,Consumer products,VC,2014
+IND,India,6,Consumer products,VC,2015
+IND,India,5,Consumer products,VC,2016
+IND,India,5,Consumer products,VC,2017
+IND,India,8,Consumer products,VC,2018
+IND,India,9,Consumer products,VC,2019
+IND,India,7,Consumer products,VC,2020
+IND,India,12,Consumer products,VC,2021
+IND,India,10,Consumer products,VC,2022
+IND,India,6,Consumer products,VC,2023
+IND,India,3,Consumer products,VC,2024
+IND,India,7,Consumer products,VC,2025
+JPN,Japan,1,Consumer products,VC,2015
+JPN,Japan,6,Consumer products,VC,2016
+JPN,Japan,4,Consumer products,VC,2017
+JPN,Japan,6,Consumer products,VC,2018
+JPN,Japan,2,Consumer products,VC,2019
+JPN,Japan,9,Consumer products,VC,2020
+JPN,Japan,9,Consumer products,VC,2021
+JPN,Japan,15,Consumer products,VC,2022
+JPN,Japan,6,Consumer products,VC,2023
+JPN,Japan,12,Consumer products,VC,2024
+JPN,Japan,7,Consumer products,VC,2025
+EU27,EU27,1,Consumer products,VC,2012
+EU27,EU27,1,Consumer products,VC,2014
+EU27,EU27,2,Consumer products,VC,2015
+EU27,EU27,7,Consumer products,VC,2016
+EU27,EU27,1,Consumer products,VC,2017
+EU27,EU27,5,Consumer products,VC,2018
+EU27,EU27,4,Consumer products,VC,2019
+EU27,EU27,2,Consumer products,VC,2020
+EU27,EU27,3,Consumer products,VC,2021
+EU27,EU27,7,Consumer products,VC,2022
+EU27,EU27,9,Consumer products,VC,2023
+EU27,EU27,4,Consumer products,VC,2024
+EU27,EU27,1,Consumer products,VC,2025
+GBR,United Kingdom,1,Consumer products,VC,2013
+GBR,United Kingdom,1,Consumer products,VC,2018
+GBR,United Kingdom,1,Consumer products,VC,2019
+GBR,United Kingdom,4,Consumer products,VC,2021
+GBR,United Kingdom,4,Consumer products,VC,2022
+GBR,United Kingdom,5,Consumer products,VC,2023
+GBR,United Kingdom,9,Consumer products,VC,2024
+GBR,United Kingdom,4,Consumer products,VC,2025
+CHE,Switzerland,1,Consumer products,VC,2014
+CHE,Switzerland,3,Consumer products,VC,2015
+CHE,Switzerland,1,Consumer products,VC,2017
+CHE,Switzerland,2,Consumer products,VC,2018
+CHE,Switzerland,2,Consumer products,VC,2019
+CHE,Switzerland,3,Consumer products,VC,2020
+CHE,Switzerland,3,Consumer products,VC,2021
+CHE,Switzerland,3,Consumer products,VC,2022
+CHE,Switzerland,2,Consumer products,VC,2023
+CHE,Switzerland,2,Consumer products,VC,2024
+CHE,Switzerland,1,Consumer products,VC,2025

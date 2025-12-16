@@ -1,0 +1,96 @@
+Average_deal,Country,Country_label,INDUSTRY,STAGE,Year
+6.3217870000000005,USA,United States,Environmental services,VC,2012
+24.39371525,USA,United States,Environmental services,VC,2013
+3.3425000000000002,USA,United States,Environmental services,VC,2014
+6.597142857142857,USA,United States,Environmental services,VC,2015
+7.151999999999999,USA,United States,Environmental services,VC,2016
+14.201999999999998,USA,United States,Environmental services,VC,2017
+31.463333333333335,USA,United States,Environmental services,VC,2018
+23.622857142857146,USA,United States,Environmental services,VC,2019
+15.541428571428572,USA,United States,Environmental services,VC,2020
+18.205000000000002,USA,United States,Environmental services,VC,2021
+18.5940212,USA,United States,Environmental services,VC,2022
+13.964993384615385,USA,United States,Environmental services,VC,2023
+18.072727,USA,United States,Environmental services,VC,2024
+10.427653249999999,USA,United States,Environmental services,VC,2025
+1.25,CHN,China (People's Republic of),Environmental services,VC,2014
+,CHN,China (People's Republic of),Environmental services,VC,2015
+19.701103,CHN,China (People's Republic of),Environmental services,VC,2016
+69.46709866666667,CHN,China (People's Republic of),Environmental services,VC,2017
+9,CHN,China (People's Republic of),Environmental services,VC,2018
+8.602953666666666,CHN,China (People's Republic of),Environmental services,VC,2019
+4.888152750000001,CHN,China (People's Republic of),Environmental services,VC,2020
+15.3636344,CHN,China (People's Republic of),Environmental services,VC,2021
+8.548369375,CHN,China (People's Republic of),Environmental services,VC,2022
+51.29475033333333,CHN,China (People's Republic of),Environmental services,VC,2023
+2.807932,CHN,China (People's Republic of),Environmental services,VC,2024
+15.55171,CHN,China (People's Republic of),Environmental services,VC,2025
+7.94395875,OECD,OECD countries,Environmental services,VC,2012
+24.39371525,OECD,OECD countries,Environmental services,VC,2013
+3.3425000000000002,OECD,OECD countries,Environmental services,VC,2014
+4.561652181818181,OECD,OECD countries,Environmental services,VC,2015
+6.189562666666667,OECD,OECD countries,Environmental services,VC,2016
+11.836666666666666,OECD,OECD countries,Environmental services,VC,2017
+22.356933333333334,OECD,OECD countries,Environmental services,VC,2018
+13.240662461538461,OECD,OECD countries,Environmental services,VC,2019
+7.406674175000001,OECD,OECD countries,Environmental services,VC,2020
+9.577824716666667,OECD,OECD countries,Environmental services,VC,2021
+10.579071528301887,OECD,OECD countries,Environmental services,VC,2022
+7.296955053191489,OECD,OECD countries,Environmental services,VC,2023
+8.022217784090909,OECD,OECD countries,Environmental services,VC,2024
+4.759674423076923,OECD,OECD countries,Environmental services,VC,2025
+7.94395875,GPAI,GPAI countries,Environmental services,VC,2012
+19.8349722,GPAI,GPAI countries,Environmental services,VC,2013
+2.7562132,GPAI,GPAI countries,Environmental services,VC,2014
+4.561652181818181,GPAI,GPAI countries,Environmental services,VC,2015
+5.3818278571428575,GPAI,GPAI countries,Environmental services,VC,2016
+7.879,GPAI,GPAI countries,Environmental services,VC,2017
+22.356933333333334,GPAI,GPAI countries,Environmental services,VC,2018
+10.950235875,GPAI,GPAI countries,Environmental services,VC,2019
+6.593879369565217,GPAI,GPAI countries,Environmental services,VC,2020
+8.621968897058824,GPAI,GPAI countries,Environmental services,VC,2021
+9.391540968253969,GPAI,GPAI countries,Environmental services,VC,2022
+6.620922745283019,GPAI,GPAI countries,Environmental services,VC,2023
+7.266090375,GPAI,GPAI countries,Environmental services,VC,2024
+4.439708103448275,GPAI,GPAI countries,Environmental services,VC,2025
+8.711719,FRA,France,Environmental services,VC,2012
+0.79484,FRA,France,Environmental services,VC,2015
+2.222071,FRA,France,Environmental services,VC,2016
+2.1628485,FRA,France,Environmental services,VC,2021
+33.02567966666667,FRA,France,Environmental services,VC,2022
+2.085346,FRA,France,Environmental services,VC,2023
+2.6037368,FRA,France,Environmental services,VC,2024
+1.829585,FRA,France,Environmental services,VC,2025
+12.810474,EU27,EU27,Environmental services,VC,2012
+1.6601925,EU27,EU27,Environmental services,VC,2015
+1.377376,EU27,EU27,Environmental services,VC,2016
+0.8621432499999999,EU27,EU27,Environmental services,VC,2019
+1.407973,EU27,EU27,Environmental services,VC,2021
+7.466042470588235,EU27,EU27,Environmental services,VC,2022
+2.2508991176470587,EU27,EU27,Environmental services,VC,2023
+5.558713,EU27,EU27,Environmental services,VC,2024
+2.490018555555556,EU27,EU27,Environmental services,VC,2025
+0.01,GBR,United Kingdom,Environmental services,VC,2017
+0.605063,GBR,United Kingdom,Environmental services,VC,2018
+1.37204675,GBR,United Kingdom,Environmental services,VC,2019
+3.882822666666667,GBR,United Kingdom,Environmental services,VC,2020
+8.15080875,GBR,United Kingdom,Environmental services,VC,2021
+3.903139857142857,GBR,United Kingdom,Environmental services,VC,2022
+6.720348863636364,GBR,United Kingdom,Environmental services,VC,2023
+6.386594583333333,GBR,United Kingdom,Environmental services,VC,2024
+1.8257035,GBR,United Kingdom,Environmental services,VC,2025
+10,ISR,Israel,Environmental services,VC,2018
+6,ISR,Israel,Environmental services,VC,2021
+5.75,ISR,Israel,Environmental services,VC,2023
+4.833333333333333,ISR,Israel,Environmental services,VC,2024
+5,ISR,Israel,Environmental services,VC,2025
+2.6,DEU,Germany,Environmental services,VC,2021
+1.6969557000000002,DEU,Germany,Environmental services,VC,2022
+3.0923406666666664,DEU,Germany,Environmental services,VC,2023
+14.601322,DEU,Germany,Environmental services,VC,2024
+2.585476,DEU,Germany,Environmental services,VC,2025
+16.909229,FIN,Finland,Environmental services,VC,2012
+2.525545,FIN,Finland,Environmental services,VC,2015
+,FIN,Finland,Environmental services,VC,2016
+0.698218,FIN,Finland,Environmental services,VC,2021
+4.296644,FIN,Finland,Environmental services,VC,2025

@@ -1,0 +1,138 @@
+Country,Country_label,Deals,INDUSTRY,STAGE,Year
+GPAI,GPAI countries,50,Financial and insurance services,VC,2012
+GPAI,GPAI countries,58,Financial and insurance services,VC,2013
+GPAI,GPAI countries,99,Financial and insurance services,VC,2014
+GPAI,GPAI countries,134,Financial and insurance services,VC,2015
+GPAI,GPAI countries,154,Financial and insurance services,VC,2016
+GPAI,GPAI countries,202,Financial and insurance services,VC,2017
+GPAI,GPAI countries,230,Financial and insurance services,VC,2018
+GPAI,GPAI countries,302,Financial and insurance services,VC,2019
+GPAI,GPAI countries,337,Financial and insurance services,VC,2020
+GPAI,GPAI countries,587,Financial and insurance services,VC,2021
+GPAI,GPAI countries,547,Financial and insurance services,VC,2022
+GPAI,GPAI countries,363,Financial and insurance services,VC,2023
+GPAI,GPAI countries,378,Financial and insurance services,VC,2024
+GPAI,GPAI countries,330,Financial and insurance services,VC,2025
+OECD,OECD countries,46,Financial and insurance services,VC,2012
+OECD,OECD countries,52,Financial and insurance services,VC,2013
+OECD,OECD countries,91,Financial and insurance services,VC,2014
+OECD,OECD countries,117,Financial and insurance services,VC,2015
+OECD,OECD countries,131,Financial and insurance services,VC,2016
+OECD,OECD countries,162,Financial and insurance services,VC,2017
+OECD,OECD countries,186,Financial and insurance services,VC,2018
+OECD,OECD countries,233,Financial and insurance services,VC,2019
+OECD,OECD countries,253,Financial and insurance services,VC,2020
+OECD,OECD countries,459,Financial and insurance services,VC,2021
+OECD,OECD countries,423,Financial and insurance services,VC,2022
+OECD,OECD countries,289,Financial and insurance services,VC,2023
+OECD,OECD countries,302,Financial and insurance services,VC,2024
+OECD,OECD countries,286,Financial and insurance services,VC,2025
+USA,United States,33,Financial and insurance services,VC,2012
+USA,United States,38,Financial and insurance services,VC,2013
+USA,United States,57,Financial and insurance services,VC,2014
+USA,United States,66,Financial and insurance services,VC,2015
+USA,United States,66,Financial and insurance services,VC,2016
+USA,United States,82,Financial and insurance services,VC,2017
+USA,United States,108,Financial and insurance services,VC,2018
+USA,United States,131,Financial and insurance services,VC,2019
+USA,United States,118,Financial and insurance services,VC,2020
+USA,United States,233,Financial and insurance services,VC,2021
+USA,United States,212,Financial and insurance services,VC,2022
+USA,United States,139,Financial and insurance services,VC,2023
+USA,United States,164,Financial and insurance services,VC,2024
+USA,United States,151,Financial and insurance services,VC,2025
+IND,India,2,Financial and insurance services,VC,2012
+IND,India,5,Financial and insurance services,VC,2013
+IND,India,6,Financial and insurance services,VC,2014
+IND,India,13,Financial and insurance services,VC,2015
+IND,India,16,Financial and insurance services,VC,2016
+IND,India,28,Financial and insurance services,VC,2017
+IND,India,29,Financial and insurance services,VC,2018
+IND,India,48,Financial and insurance services,VC,2019
+IND,India,48,Financial and insurance services,VC,2020
+IND,India,76,Financial and insurance services,VC,2021
+IND,India,76,Financial and insurance services,VC,2022
+IND,India,40,Financial and insurance services,VC,2023
+IND,India,34,Financial and insurance services,VC,2024
+IND,India,21,Financial and insurance services,VC,2025
+EU27,EU27,5,Financial and insurance services,VC,2012
+EU27,EU27,7,Financial and insurance services,VC,2013
+EU27,EU27,12,Financial and insurance services,VC,2014
+EU27,EU27,19,Financial and insurance services,VC,2015
+EU27,EU27,21,Financial and insurance services,VC,2016
+EU27,EU27,18,Financial and insurance services,VC,2017
+EU27,EU27,13,Financial and insurance services,VC,2018
+EU27,EU27,23,Financial and insurance services,VC,2019
+EU27,EU27,40,Financial and insurance services,VC,2020
+EU27,EU27,78,Financial and insurance services,VC,2021
+EU27,EU27,65,Financial and insurance services,VC,2022
+EU27,EU27,52,Financial and insurance services,VC,2023
+EU27,EU27,40,Financial and insurance services,VC,2024
+EU27,EU27,44,Financial and insurance services,VC,2025
+CHN,China (People's Republic of),3,Financial and insurance services,VC,2013
+CHN,China (People's Republic of),10,Financial and insurance services,VC,2014
+CHN,China (People's Republic of),37,Financial and insurance services,VC,2015
+CHN,China (People's Republic of),27,Financial and insurance services,VC,2016
+CHN,China (People's Republic of),46,Financial and insurance services,VC,2017
+CHN,China (People's Republic of),32,Financial and insurance services,VC,2018
+CHN,China (People's Republic of),32,Financial and insurance services,VC,2019
+CHN,China (People's Republic of),25,Financial and insurance services,VC,2020
+CHN,China (People's Republic of),51,Financial and insurance services,VC,2021
+CHN,China (People's Republic of),18,Financial and insurance services,VC,2022
+CHN,China (People's Republic of),11,Financial and insurance services,VC,2023
+CHN,China (People's Republic of),15,Financial and insurance services,VC,2024
+CHN,China (People's Republic of),11,Financial and insurance services,VC,2025
+GBR,United Kingdom,4,Financial and insurance services,VC,2012
+GBR,United Kingdom,3,Financial and insurance services,VC,2013
+GBR,United Kingdom,8,Financial and insurance services,VC,2014
+GBR,United Kingdom,8,Financial and insurance services,VC,2015
+GBR,United Kingdom,13,Financial and insurance services,VC,2016
+GBR,United Kingdom,16,Financial and insurance services,VC,2017
+GBR,United Kingdom,18,Financial and insurance services,VC,2018
+GBR,United Kingdom,24,Financial and insurance services,VC,2019
+GBR,United Kingdom,23,Financial and insurance services,VC,2020
+GBR,United Kingdom,44,Financial and insurance services,VC,2021
+GBR,United Kingdom,36,Financial and insurance services,VC,2022
+GBR,United Kingdom,25,Financial and insurance services,VC,2023
+GBR,United Kingdom,26,Financial and insurance services,VC,2024
+GBR,United Kingdom,39,Financial and insurance services,VC,2025
+KOR,Korea,1,Financial and insurance services,VC,2013
+KOR,Korea,4,Financial and insurance services,VC,2014
+KOR,Korea,7,Financial and insurance services,VC,2015
+KOR,Korea,12,Financial and insurance services,VC,2016
+KOR,Korea,10,Financial and insurance services,VC,2017
+KOR,Korea,13,Financial and insurance services,VC,2018
+KOR,Korea,11,Financial and insurance services,VC,2019
+KOR,Korea,19,Financial and insurance services,VC,2020
+KOR,Korea,36,Financial and insurance services,VC,2021
+KOR,Korea,36,Financial and insurance services,VC,2022
+KOR,Korea,22,Financial and insurance services,VC,2023
+KOR,Korea,22,Financial and insurance services,VC,2024
+KOR,Korea,9,Financial and insurance services,VC,2025
+SGP,Singapore,2,Financial and insurance services,VC,2012
+SGP,Singapore,1,Financial and insurance services,VC,2013
+SGP,Singapore,2,Financial and insurance services,VC,2014
+SGP,Singapore,3,Financial and insurance services,VC,2015
+SGP,Singapore,7,Financial and insurance services,VC,2016
+SGP,Singapore,10,Financial and insurance services,VC,2017
+SGP,Singapore,9,Financial and insurance services,VC,2018
+SGP,Singapore,11,Financial and insurance services,VC,2019
+SGP,Singapore,22,Financial and insurance services,VC,2020
+SGP,Singapore,33,Financial and insurance services,VC,2021
+SGP,Singapore,32,Financial and insurance services,VC,2022
+SGP,Singapore,23,Financial and insurance services,VC,2023
+SGP,Singapore,29,Financial and insurance services,VC,2024
+SGP,Singapore,15,Financial and insurance services,VC,2025
+JPN,Japan,1,Financial and insurance services,VC,2013
+JPN,Japan,2,Financial and insurance services,VC,2014
+JPN,Japan,5,Financial and insurance services,VC,2015
+JPN,Japan,4,Financial and insurance services,VC,2016
+JPN,Japan,16,Financial and insurance services,VC,2017
+JPN,Japan,12,Financial and insurance services,VC,2018
+JPN,Japan,11,Financial and insurance services,VC,2019
+JPN,Japan,9,Financial and insurance services,VC,2020
+JPN,Japan,10,Financial and insurance services,VC,2021
+JPN,Japan,13,Financial and insurance services,VC,2022
+JPN,Japan,21,Financial and insurance services,VC,2023
+JPN,Japan,17,Financial and insurance services,VC,2024
+JPN,Japan,12,Financial and insurance services,VC,2025

@@ -1,0 +1,141 @@
+Country,Country_label,INDUSTRY,STAGE,Sum_of_deals,Year
+GPAI,GPAI countries,Media, social platforms and marketing,VC,912.3797465,2012
+GPAI,GPAI countries,Media, social platforms and marketing,VC,1227.7057915,2013
+GPAI,GPAI countries,Media, social platforms and marketing,VC,2838.108235,2014
+GPAI,GPAI countries,Media, social platforms and marketing,VC,3394.377096,2015
+GPAI,GPAI countries,Media, social platforms and marketing,VC,2581.194862,2016
+GPAI,GPAI countries,Media, social platforms and marketing,VC,2813.397185,2017
+GPAI,GPAI countries,Media, social platforms and marketing,VC,5157.8288655,2018
+GPAI,GPAI countries,Media, social platforms and marketing,VC,6648.9922865,2019
+GPAI,GPAI countries,Media, social platforms and marketing,VC,5856.588507,2020
+GPAI,GPAI countries,Media, social platforms and marketing,VC,18802.486883,2021
+GPAI,GPAI countries,Media, social platforms and marketing,VC,12191.375773,2022
+GPAI,GPAI countries,Media, social platforms and marketing,VC,15293.066871500001,2023
+GPAI,GPAI countries,Media, social platforms and marketing,VC,14739.35931,2024
+GPAI,GPAI countries,Media, social platforms and marketing,VC,27420.527429,2025
+OECD,OECD countries,Media, social platforms and marketing,VC,807.8312695,2012
+OECD,OECD countries,Media, social platforms and marketing,VC,1188.1045685,2013
+OECD,OECD countries,Media, social platforms and marketing,VC,2726.827631,2014
+OECD,OECD countries,Media, social platforms and marketing,VC,3212.903697,2015
+OECD,OECD countries,Media, social platforms and marketing,VC,2427.3683,2016
+OECD,OECD countries,Media, social platforms and marketing,VC,2651.2310665,2017
+OECD,OECD countries,Media, social platforms and marketing,VC,4763.7877575,2018
+OECD,OECD countries,Media, social platforms and marketing,VC,6097.738299,2019
+OECD,OECD countries,Media, social platforms and marketing,VC,5183.8530445,2020
+OECD,OECD countries,Media, social platforms and marketing,VC,16270.1098815,2021
+OECD,OECD countries,Media, social platforms and marketing,VC,10262.2754555,2022
+OECD,OECD countries,Media, social platforms and marketing,VC,14850.681845500001,2023
+OECD,OECD countries,Media, social platforms and marketing,VC,13978.177249999999,2024
+OECD,OECD countries,Media, social platforms and marketing,VC,27181.751615999998,2025
+USA,United States,Media, social platforms and marketing,VC,686.384658,2012
+USA,United States,Media, social platforms and marketing,VC,1046.853123,2013
+USA,United States,Media, social platforms and marketing,VC,2339.28191,2014
+USA,United States,Media, social platforms and marketing,VC,2643.309245,2015
+USA,United States,Media, social platforms and marketing,VC,1653.40278,2016
+USA,United States,Media, social platforms and marketing,VC,2038.074431,2017
+USA,United States,Media, social platforms and marketing,VC,3540.848506,2018
+USA,United States,Media, social platforms and marketing,VC,4215.580924,2019
+USA,United States,Media, social platforms and marketing,VC,3740.89263,2020
+USA,United States,Media, social platforms and marketing,VC,12408.248368999999,2021
+USA,United States,Media, social platforms and marketing,VC,5700.504251,2022
+USA,United States,Media, social platforms and marketing,VC,13101.0213105,2023
+USA,United States,Media, social platforms and marketing,VC,12058.0560035,2024
+USA,United States,Media, social platforms and marketing,VC,25845.347149,2025
+CHN,China (People's Republic of),Media, social platforms and marketing,VC,36.330947,2012
+CHN,China (People's Republic of),Media, social platforms and marketing,VC,40.792016000000004,2013
+CHN,China (People's Republic of),Media, social platforms and marketing,VC,704.3913355,2014
+CHN,China (People's Republic of),Media, social platforms and marketing,VC,1008.46358,2015
+CHN,China (People's Republic of),Media, social platforms and marketing,VC,596.827661,2016
+CHN,China (People's Republic of),Media, social platforms and marketing,VC,5351.329231,2017
+CHN,China (People's Republic of),Media, social platforms and marketing,VC,5387.848977,2018
+CHN,China (People's Republic of),Media, social platforms and marketing,VC,1876.08877,2019
+CHN,China (People's Republic of),Media, social platforms and marketing,VC,1042.494898,2020
+CHN,China (People's Republic of),Media, social platforms and marketing,VC,1004.865909,2021
+CHN,China (People's Republic of),Media, social platforms and marketing,VC,986.063823,2022
+CHN,China (People's Republic of),Media, social platforms and marketing,VC,586.9477965,2023
+CHN,China (People's Republic of),Media, social platforms and marketing,VC,1061.806288,2024
+CHN,China (People's Republic of),Media, social platforms and marketing,VC,633.810682,2025
+EU27,EU27,Media, social platforms and marketing,VC,20.029746,2012
+EU27,EU27,Media, social platforms and marketing,VC,46.85194,2013
+EU27,EU27,Media, social platforms and marketing,VC,138.0294415,2014
+EU27,EU27,Media, social platforms and marketing,VC,162.629995,2015
+EU27,EU27,Media, social platforms and marketing,VC,192.6162125,2016
+EU27,EU27,Media, social platforms and marketing,VC,198.341822,2017
+EU27,EU27,Media, social platforms and marketing,VC,394.0953895,2018
+EU27,EU27,Media, social platforms and marketing,VC,792.164132,2019
+EU27,EU27,Media, social platforms and marketing,VC,425.1404115,2020
+EU27,EU27,Media, social platforms and marketing,VC,852.273948,2021
+EU27,EU27,Media, social platforms and marketing,VC,1458.980791,2022
+EU27,EU27,Media, social platforms and marketing,VC,778.618134,2023
+EU27,EU27,Media, social platforms and marketing,VC,897.307955,2024
+EU27,EU27,Media, social platforms and marketing,VC,602.168405,2025
+IND,India,Media, social platforms and marketing,VC,101.348477,2012
+IND,India,Media, social platforms and marketing,VC,29.972687999999998,2013
+IND,India,Media, social platforms and marketing,VC,39.57824,2014
+IND,India,Media, social platforms and marketing,VC,175.061438,2015
+IND,India,Media, social platforms and marketing,VC,91.469237,2016
+IND,India,Media, social platforms and marketing,VC,20.872544,2017
+IND,India,Media, social platforms and marketing,VC,132.225202,2018
+IND,India,Media, social platforms and marketing,VC,188.938199,2019
+IND,India,Media, social platforms and marketing,VC,434.9101085,2020
+IND,India,Media, social platforms and marketing,VC,1163.5337055,2021
+IND,India,Media, social platforms and marketing,VC,1632.452174,2022
+IND,India,Media, social platforms and marketing,VC,147.0570465,2023
+IND,India,Media, social platforms and marketing,VC,119.070956,2024
+IND,India,Media, social platforms and marketing,VC,111.723291,2025
+GBR,United Kingdom,Media, social platforms and marketing,VC,32.9309505,2012
+GBR,United Kingdom,Media, social platforms and marketing,VC,25.9436525,2013
+GBR,United Kingdom,Media, social platforms and marketing,VC,74.761823,2014
+GBR,United Kingdom,Media, social platforms and marketing,VC,135.701253,2015
+GBR,United Kingdom,Media, social platforms and marketing,VC,175.536628,2016
+GBR,United Kingdom,Media, social platforms and marketing,VC,92.330587,2017
+GBR,United Kingdom,Media, social platforms and marketing,VC,257.0386715,2018
+GBR,United Kingdom,Media, social platforms and marketing,VC,224.983829,2019
+GBR,United Kingdom,Media, social platforms and marketing,VC,268.753901,2020
+GBR,United Kingdom,Media, social platforms and marketing,VC,544.795333,2021
+GBR,United Kingdom,Media, social platforms and marketing,VC,801.632966,2022
+GBR,United Kingdom,Media, social platforms and marketing,VC,291.891489,2023
+GBR,United Kingdom,Media, social platforms and marketing,VC,284.821677,2024
+GBR,United Kingdom,Media, social platforms and marketing,VC,129.115647,2025
+SGP,Singapore,Media, social platforms and marketing,VC,2.7,2012
+SGP,Singapore,Media, social platforms and marketing,VC,9.299999999999999,2013
+SGP,Singapore,Media, social platforms and marketing,VC,34.489999999999995,2014
+SGP,Singapore,Media, social platforms and marketing,VC,3.632634,2015
+SGP,Singapore,Media, social platforms and marketing,VC,57.83,2016
+SGP,Singapore,Media, social platforms and marketing,VC,92.06209150000001,2017
+SGP,Singapore,Media, social platforms and marketing,VC,257.216803,2018
+SGP,Singapore,Media, social platforms and marketing,VC,216.18456700000002,2019
+SGP,Singapore,Media, social platforms and marketing,VC,62.822931,2020
+SGP,Singapore,Media, social platforms and marketing,VC,1202.723045,2021
+SGP,Singapore,Media, social platforms and marketing,VC,209.615,2022
+SGP,Singapore,Media, social platforms and marketing,VC,291.796089,2023
+SGP,Singapore,Media, social platforms and marketing,VC,533.275,2024
+SGP,Singapore,Media, social platforms and marketing,VC,100.538522,2025
+CAN,Canada,Media, social platforms and marketing,VC,37,2012
+CAN,Canada,Media, social platforms and marketing,VC,13.332453000000001,2013
+CAN,Canada,Media, social platforms and marketing,VC,33.36139,2014
+CAN,Canada,Media, social platforms and marketing,VC,80.694029,2015
+CAN,Canada,Media, social platforms and marketing,VC,229.303253,2016
+CAN,Canada,Media, social platforms and marketing,VC,58.350448,2017
+CAN,Canada,Media, social platforms and marketing,VC,283.0712795,2018
+CAN,Canada,Media, social platforms and marketing,VC,263.883101,2019
+CAN,Canada,Media, social platforms and marketing,VC,175.5551625,2020
+CAN,Canada,Media, social platforms and marketing,VC,482.978942,2021
+CAN,Canada,Media, social platforms and marketing,VC,620.696493,2022
+CAN,Canada,Media, social platforms and marketing,VC,94.81889,2023
+CAN,Canada,Media, social platforms and marketing,VC,192.832555,2024
+CAN,Canada,Media, social platforms and marketing,VC,102.948313,2025
+KOR,Korea,Media, social platforms and marketing,VC,2.657645,2012
+KOR,Korea,Media, social platforms and marketing,VC,2.737718,2013
+KOR,Korea,Media, social platforms and marketing,VC,17.766196,2014
+KOR,Korea,Media, social platforms and marketing,VC,23.441578,2015
+KOR,Korea,Media, social platforms and marketing,VC,22.936962,2016
+KOR,Korea,Media, social platforms and marketing,VC,28.144876999999997,2017
+KOR,Korea,Media, social platforms and marketing,VC,53.048016,2018
+KOR,Korea,Media, social platforms and marketing,VC,117.8301535,2019
+KOR,Korea,Media, social platforms and marketing,VC,118.836642,2020
+KOR,Korea,Media, social platforms and marketing,VC,501.264119,2021
+KOR,Korea,Media, social platforms and marketing,VC,786.3122065,2022
+KOR,Korea,Media, social platforms and marketing,VC,244.986538,2023
+KOR,Korea,Media, social platforms and marketing,VC,221.6602625,2024
+KOR,Korea,Media, social platforms and marketing,VC,176.771626,2025

@@ -1,0 +1,132 @@
+Country,Country_label,Deals,INDUSTRY,STAGE,Year
+CHN,China (People's Republic of),14,Robots, sensors and IT hardware,VC,2012
+CHN,China (People's Republic of),15,Robots, sensors and IT hardware,VC,2013
+CHN,China (People's Republic of),32,Robots, sensors and IT hardware,VC,2014
+CHN,China (People's Republic of),89,Robots, sensors and IT hardware,VC,2015
+CHN,China (People's Republic of),95,Robots, sensors and IT hardware,VC,2016
+CHN,China (People's Republic of),121,Robots, sensors and IT hardware,VC,2017
+CHN,China (People's Republic of),174,Robots, sensors and IT hardware,VC,2018
+CHN,China (People's Republic of),181,Robots, sensors and IT hardware,VC,2019
+CHN,China (People's Republic of),206,Robots, sensors and IT hardware,VC,2020
+CHN,China (People's Republic of),399,Robots, sensors and IT hardware,VC,2021
+CHN,China (People's Republic of),372,Robots, sensors and IT hardware,VC,2022
+CHN,China (People's Republic of),374,Robots, sensors and IT hardware,VC,2023
+CHN,China (People's Republic of),360,Robots, sensors and IT hardware,VC,2024
+CHN,China (People's Republic of),436,Robots, sensors and IT hardware,VC,2025
+GPAI,GPAI countries,31,Robots, sensors and IT hardware,VC,2012
+GPAI,GPAI countries,27,Robots, sensors and IT hardware,VC,2013
+GPAI,GPAI countries,59,Robots, sensors and IT hardware,VC,2014
+GPAI,GPAI countries,80,Robots, sensors and IT hardware,VC,2015
+GPAI,GPAI countries,92,Robots, sensors and IT hardware,VC,2016
+GPAI,GPAI countries,120,Robots, sensors and IT hardware,VC,2017
+GPAI,GPAI countries,185,Robots, sensors and IT hardware,VC,2018
+GPAI,GPAI countries,178,Robots, sensors and IT hardware,VC,2019
+GPAI,GPAI countries,215,Robots, sensors and IT hardware,VC,2020
+GPAI,GPAI countries,285,Robots, sensors and IT hardware,VC,2021
+GPAI,GPAI countries,264,Robots, sensors and IT hardware,VC,2022
+GPAI,GPAI countries,304,Robots, sensors and IT hardware,VC,2023
+GPAI,GPAI countries,414,Robots, sensors and IT hardware,VC,2024
+GPAI,GPAI countries,203,Robots, sensors and IT hardware,VC,2025
+OECD,OECD countries,29,Robots, sensors and IT hardware,VC,2012
+OECD,OECD countries,26,Robots, sensors and IT hardware,VC,2013
+OECD,OECD countries,57,Robots, sensors and IT hardware,VC,2014
+OECD,OECD countries,78,Robots, sensors and IT hardware,VC,2015
+OECD,OECD countries,86,Robots, sensors and IT hardware,VC,2016
+OECD,OECD countries,112,Robots, sensors and IT hardware,VC,2017
+OECD,OECD countries,169,Robots, sensors and IT hardware,VC,2018
+OECD,OECD countries,163,Robots, sensors and IT hardware,VC,2019
+OECD,OECD countries,192,Robots, sensors and IT hardware,VC,2020
+OECD,OECD countries,258,Robots, sensors and IT hardware,VC,2021
+OECD,OECD countries,235,Robots, sensors and IT hardware,VC,2022
+OECD,OECD countries,281,Robots, sensors and IT hardware,VC,2023
+OECD,OECD countries,383,Robots, sensors and IT hardware,VC,2024
+OECD,OECD countries,188,Robots, sensors and IT hardware,VC,2025
+USA,United States,22,Robots, sensors and IT hardware,VC,2012
+USA,United States,18,Robots, sensors and IT hardware,VC,2013
+USA,United States,41,Robots, sensors and IT hardware,VC,2014
+USA,United States,49,Robots, sensors and IT hardware,VC,2015
+USA,United States,40,Robots, sensors and IT hardware,VC,2016
+USA,United States,52,Robots, sensors and IT hardware,VC,2017
+USA,United States,71,Robots, sensors and IT hardware,VC,2018
+USA,United States,62,Robots, sensors and IT hardware,VC,2019
+USA,United States,61,Robots, sensors and IT hardware,VC,2020
+USA,United States,93,Robots, sensors and IT hardware,VC,2021
+USA,United States,88,Robots, sensors and IT hardware,VC,2022
+USA,United States,83,Robots, sensors and IT hardware,VC,2023
+USA,United States,158,Robots, sensors and IT hardware,VC,2024
+USA,United States,78,Robots, sensors and IT hardware,VC,2025
+KOR,Korea,2,Robots, sensors and IT hardware,VC,2013
+KOR,Korea,2,Robots, sensors and IT hardware,VC,2014
+KOR,Korea,5,Robots, sensors and IT hardware,VC,2015
+KOR,Korea,10,Robots, sensors and IT hardware,VC,2016
+KOR,Korea,15,Robots, sensors and IT hardware,VC,2017
+KOR,Korea,34,Robots, sensors and IT hardware,VC,2018
+KOR,Korea,26,Robots, sensors and IT hardware,VC,2019
+KOR,Korea,45,Robots, sensors and IT hardware,VC,2020
+KOR,Korea,56,Robots, sensors and IT hardware,VC,2021
+KOR,Korea,49,Robots, sensors and IT hardware,VC,2022
+KOR,Korea,51,Robots, sensors and IT hardware,VC,2023
+KOR,Korea,68,Robots, sensors and IT hardware,VC,2024
+KOR,Korea,34,Robots, sensors and IT hardware,VC,2025
+EU27,EU27,2,Robots, sensors and IT hardware,VC,2012
+EU27,EU27,4,Robots, sensors and IT hardware,VC,2013
+EU27,EU27,3,Robots, sensors and IT hardware,VC,2014
+EU27,EU27,5,Robots, sensors and IT hardware,VC,2015
+EU27,EU27,10,Robots, sensors and IT hardware,VC,2016
+EU27,EU27,13,Robots, sensors and IT hardware,VC,2017
+EU27,EU27,18,Robots, sensors and IT hardware,VC,2018
+EU27,EU27,20,Robots, sensors and IT hardware,VC,2019
+EU27,EU27,24,Robots, sensors and IT hardware,VC,2020
+EU27,EU27,52,Robots, sensors and IT hardware,VC,2021
+EU27,EU27,31,Robots, sensors and IT hardware,VC,2022
+EU27,EU27,51,Robots, sensors and IT hardware,VC,2023
+EU27,EU27,60,Robots, sensors and IT hardware,VC,2024
+EU27,EU27,21,Robots, sensors and IT hardware,VC,2025
+JPN,Japan,3,Robots, sensors and IT hardware,VC,2014
+JPN,Japan,8,Robots, sensors and IT hardware,VC,2015
+JPN,Japan,7,Robots, sensors and IT hardware,VC,2016
+JPN,Japan,5,Robots, sensors and IT hardware,VC,2017
+JPN,Japan,18,Robots, sensors and IT hardware,VC,2018
+JPN,Japan,22,Robots, sensors and IT hardware,VC,2019
+JPN,Japan,18,Robots, sensors and IT hardware,VC,2020
+JPN,Japan,11,Robots, sensors and IT hardware,VC,2021
+JPN,Japan,22,Robots, sensors and IT hardware,VC,2022
+JPN,Japan,28,Robots, sensors and IT hardware,VC,2023
+JPN,Japan,35,Robots, sensors and IT hardware,VC,2024
+JPN,Japan,16,Robots, sensors and IT hardware,VC,2025
+GBR,United Kingdom,4,Robots, sensors and IT hardware,VC,2014
+GBR,United Kingdom,3,Robots, sensors and IT hardware,VC,2015
+GBR,United Kingdom,6,Robots, sensors and IT hardware,VC,2016
+GBR,United Kingdom,4,Robots, sensors and IT hardware,VC,2017
+GBR,United Kingdom,5,Robots, sensors and IT hardware,VC,2018
+GBR,United Kingdom,7,Robots, sensors and IT hardware,VC,2019
+GBR,United Kingdom,9,Robots, sensors and IT hardware,VC,2020
+GBR,United Kingdom,8,Robots, sensors and IT hardware,VC,2021
+GBR,United Kingdom,14,Robots, sensors and IT hardware,VC,2022
+GBR,United Kingdom,14,Robots, sensors and IT hardware,VC,2023
+GBR,United Kingdom,23,Robots, sensors and IT hardware,VC,2024
+GBR,United Kingdom,13,Robots, sensors and IT hardware,VC,2025
+IND,India,1,Robots, sensors and IT hardware,VC,2012
+IND,India,5,Robots, sensors and IT hardware,VC,2016
+IND,India,5,Robots, sensors and IT hardware,VC,2017
+IND,India,10,Robots, sensors and IT hardware,VC,2018
+IND,India,9,Robots, sensors and IT hardware,VC,2019
+IND,India,10,Robots, sensors and IT hardware,VC,2020
+IND,India,14,Robots, sensors and IT hardware,VC,2021
+IND,India,14,Robots, sensors and IT hardware,VC,2022
+IND,India,11,Robots, sensors and IT hardware,VC,2023
+IND,India,21,Robots, sensors and IT hardware,VC,2024
+IND,India,9,Robots, sensors and IT hardware,VC,2025
+CAN,Canada,1,Robots, sensors and IT hardware,VC,2013
+CAN,Canada,3,Robots, sensors and IT hardware,VC,2014
+CAN,Canada,1,Robots, sensors and IT hardware,VC,2015
+CAN,Canada,1,Robots, sensors and IT hardware,VC,2016
+CAN,Canada,7,Robots, sensors and IT hardware,VC,2017
+CAN,Canada,8,Robots, sensors and IT hardware,VC,2018
+CAN,Canada,5,Robots, sensors and IT hardware,VC,2019
+CAN,Canada,7,Robots, sensors and IT hardware,VC,2020
+CAN,Canada,13,Robots, sensors and IT hardware,VC,2021
+CAN,Canada,6,Robots, sensors and IT hardware,VC,2022
+CAN,Canada,15,Robots, sensors and IT hardware,VC,2023
+CAN,Canada,13,Robots, sensors and IT hardware,VC,2024
+CAN,Canada,12,Robots, sensors and IT hardware,VC,2025

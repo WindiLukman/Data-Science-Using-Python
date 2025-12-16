@@ -1,0 +1,90 @@
+Average_deal,Country,Country_label,INDUSTRY,STAGE,Year
+0.099372,IND,India,Real estate,VC,2015
+426,IND,India,Real estate,VC,2018
+0.710749,IND,India,Real estate,VC,2019
+5.32155075,IND,India,Real estate,VC,2020
+3.247031,IND,India,Real estate,VC,2021
+0.7896246,IND,India,Real estate,VC,2022
+0.941001,IND,India,Real estate,VC,2023
+6.7582155,IND,India,Real estate,VC,2024
+,CHN,China (People's Republic of),Real estate,VC,2014
+1,CHN,China (People's Republic of),Real estate,VC,2015
+5,CHN,China (People's Republic of),Real estate,VC,2016
+102.61562633333334,CHN,China (People's Republic of),Real estate,VC,2017
+54.687760499999996,CHN,China (People's Republic of),Real estate,VC,2018
+276,CHN,China (People's Republic of),Real estate,VC,2022
+47,SGP,Singapore,Real estate,VC,2012
+25.01,SGP,Singapore,Real estate,VC,2015
+0.39,SGP,Singapore,Real estate,VC,2016
+3.855,SGP,Singapore,Real estate,VC,2017
+69.625,SGP,Singapore,Real estate,VC,2018
+21.563268666666662,SGP,Singapore,Real estate,VC,2020
+146.95,SGP,Singapore,Real estate,VC,2021
+12,SGP,Singapore,Real estate,VC,2022
+47,GPAI,GPAI countries,Real estate,VC,2012
+0.51,GPAI,GPAI countries,Real estate,VC,2013
+5.06582725,GPAI,GPAI countries,Real estate,VC,2014
+5.003473333333333,GPAI,GPAI countries,Real estate,VC,2015
+3.8967855555555553,GPAI,GPAI countries,Real estate,VC,2016
+14.157221625,GPAI,GPAI countries,Real estate,VC,2017
+48.20520446666667,GPAI,GPAI countries,Real estate,VC,2018
+20.38592824137931,GPAI,GPAI countries,Real estate,VC,2019
+16.08997338235294,GPAI,GPAI countries,Real estate,VC,2020
+27.60535289189189,GPAI,GPAI countries,Real estate,VC,2021
+7.81119593902439,GPAI,GPAI countries,Real estate,VC,2022
+8.491168029411764,GPAI,GPAI countries,Real estate,VC,2023
+15.556089374999999,GPAI,GPAI countries,Real estate,VC,2024
+5.137588653846153,GPAI,GPAI countries,Real estate,VC,2025
+1,USA,United States,Real estate,VC,2013
+8.35,USA,United States,Real estate,VC,2014
+2.125,USA,United States,Real estate,VC,2015
+8.01,USA,United States,Real estate,VC,2016
+21.75,USA,United States,Real estate,VC,2017
+18.59375,USA,United States,Real estate,VC,2018
+35.69632115384615,USA,United States,Real estate,VC,2019
+32.38333333333333,USA,United States,Real estate,VC,2020
+32.925271,USA,United States,Real estate,VC,2021
+16.69625,USA,United States,Real estate,VC,2022
+9.208333333333334,USA,United States,Real estate,VC,2023
+17.483343400000003,USA,United States,Real estate,VC,2024
+4.669164333333334,USA,United States,Real estate,VC,2025
+1,OECD,OECD countries,Real estate,VC,2013
+6.0279913333333335,OECD,OECD countries,Real estate,VC,2014
+1.6040320000000001,OECD,OECD countries,Real estate,VC,2015
+4.668724285714285,OECD,OECD countries,Real estate,VC,2016
+17.5912955,OECD,OECD countries,Real estate,VC,2017
+13.893460636363637,OECD,OECD countries,Real estate,VC,2018
+21.794338814814814,OECD,OECD countries,Real estate,VC,2019
+17.077151333333333,OECD,OECD countries,Real estate,VC,2020
+26.278418303030303,OECD,OECD countries,Real estate,VC,2021
+9.313552015625,OECD,OECD countries,Real estate,VC,2022
+8.96305346875,OECD,OECD countries,Real estate,VC,2023
+16.8129285,OECD,OECD countries,Real estate,VC,2024
+5.0240543749999995,OECD,OECD countries,Real estate,VC,2025
+,DEU,Germany,Real estate,VC,2015
+5.218888,DEU,Germany,Real estate,VC,2016
+9.2738865,DEU,Germany,Real estate,VC,2017
+31.477040166666665,DEU,Germany,Real estate,VC,2019
+46.757717,DEU,Germany,Real estate,VC,2020
+15.1525887,DEU,Germany,Real estate,VC,2022
+16.18063975,DEU,Germany,Real estate,VC,2023
+7.4427785,DEU,Germany,Real estate,VC,2024
+0.11702,FRA,France,Real estate,VC,2019
+1.6610874999999998,FRA,France,Real estate,VC,2020
+0.8189065,FRA,France,Real estate,VC,2021
+6.604646,FRA,France,Real estate,VC,2022
+2.8365251666666667,FRA,France,Real estate,VC,2023
+108.283704,FRA,France,Real estate,VC,2024
+,EU27,EU27,Real estate,VC,2015
+5.218888,EU27,EU27,Real estate,VC,2016
+9.2738865,EU27,EU27,Real estate,VC,2017
+23.637035125,EU27,EU27,Real estate,VC,2019
+10.6804134,EU27,EU27,Real estate,VC,2020
+0.8189065,EU27,EU27,Real estate,VC,2021
+9.939451681818182,EU27,EU27,Real estate,VC,2022
+10.4617335,EU27,EU27,Real estate,VC,2023
+31.06268425,EU27,EU27,Real estate,VC,2024
+9.70936075,EU27,EU27,Real estate,VC,2025
+0.975,EGY,Egypt,Real estate,VC,2021
+5,EGY,Egypt,Real estate,VC,2022
+52,EGY,Egypt,Real estate,VC,2025

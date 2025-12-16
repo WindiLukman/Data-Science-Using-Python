@@ -1,0 +1,137 @@
+Average_deal,Country,Country_label,INDUSTRY,STAGE,Year
+5.003749999999999,CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,2012
+8.1996215,CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,2013
+22.507970541666666,CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,2014
+34.59371985,CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,2015
+44.18536820370371,CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,2016
+27.6373011,CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,2017
+53.629423238095235,CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,2018
+41.35679220833333,CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,2019
+58.74040843103449,CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,2020
+40.32298285263158,CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,2021
+22.92180603205128,CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,2022
+19.196765227272728,CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,2023
+24.651149646341462,CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,2024
+25.531122306451614,CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,2025
+6.277734375,USA,United States,Healthcare, drugs and biotechnology,VC,2012
+6.285714285714286,USA,United States,Healthcare, drugs and biotechnology,VC,2013
+12.39542627131783,USA,United States,Healthcare, drugs and biotechnology,VC,2014
+14.16663424516129,USA,United States,Healthcare, drugs and biotechnology,VC,2015
+10.181724915151516,USA,United States,Healthcare, drugs and biotechnology,VC,2016
+36.48356485964912,USA,United States,Healthcare, drugs and biotechnology,VC,2017
+21.476859009433962,USA,United States,Healthcare, drugs and biotechnology,VC,2018
+20.199710860869565,USA,United States,Healthcare, drugs and biotechnology,VC,2019
+32.699168363934426,USA,United States,Healthcare, drugs and biotechnology,VC,2020
+32.078354895074945,USA,United States,Healthcare, drugs and biotechnology,VC,2021
+28.627473495844878,USA,United States,Healthcare, drugs and biotechnology,VC,2022
+21.703164600660067,USA,United States,Healthcare, drugs and biotechnology,VC,2023
+22.69471524264706,USA,United States,Healthcare, drugs and biotechnology,VC,2024
+26.288713045977012,USA,United States,Healthcare, drugs and biotechnology,VC,2025
+5.85705124,OECD,OECD countries,Healthcare, drugs and biotechnology,VC,2012
+6.1685875470085465,OECD,OECD countries,Healthcare, drugs and biotechnology,VC,2013
+10.350103041666667,OECD,OECD countries,Healthcare, drugs and biotechnology,VC,2014
+12.060390297619048,OECD,OECD countries,Healthcare, drugs and biotechnology,VC,2015
+8.367617313207548,OECD,OECD countries,Healthcare, drugs and biotechnology,VC,2016
+25.40016139591078,OECD,OECD countries,Healthcare, drugs and biotechnology,VC,2017
+14.874878630890052,OECD,OECD countries,Healthcare, drugs and biotechnology,VC,2018
+15.370001668965518,OECD,OECD countries,Healthcare, drugs and biotechnology,VC,2019
+21.14802147818499,OECD,OECD countries,Healthcare, drugs and biotechnology,VC,2020
+23.344948956804732,OECD,OECD countries,Healthcare, drugs and biotechnology,VC,2021
+17.739093773376624,OECD,OECD countries,Healthcare, drugs and biotechnology,VC,2022
+15.93624433464567,OECD,OECD countries,Healthcare, drugs and biotechnology,VC,2023
+15.354068300582242,OECD,OECD countries,Healthcare, drugs and biotechnology,VC,2024
+19.679407910852714,OECD,OECD countries,Healthcare, drugs and biotechnology,VC,2025
+6.035011189873417,GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,2012
+6.103509529411765,GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,2013
+10.030690206896551,GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,2014
+11.571944463800904,GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,2015
+7.946171344642858,GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,2016
+22.399035194174758,GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,2017
+13.610267298349058,GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,2018
+14.085437603061225,GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,2019
+19.314568920970267,GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,2020
+21.843097817046687,GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,2021
+16.923473942193088,GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,2022
+15.106223225108225,GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,2023
+14.85305036707989,GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,2024
+18.987047992779782,GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,2025
+1.70289625,GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,2012
+1.2735818888888888,GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,2013
+2.960929,GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,2014
+9.878300272727273,GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,2015
+4.156688333333333,GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,2016
+8.8304619,GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,2017
+11.310858,GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,2018
+34.95269046296296,GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,2019
+10.978875200000001,GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,2020
+34.086862058823534,GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,2021
+8.636203814814815,GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,2022
+10.102562226415094,GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,2023
+9.389161081081081,GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,2024
+27.734524048780486,GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,2025
+7.65,ISR,Israel,Healthcare, drugs and biotechnology,VC,2013
+5.2,ISR,Israel,Healthcare, drugs and biotechnology,VC,2014
+8.916666666666666,ISR,Israel,Healthcare, drugs and biotechnology,VC,2015
+18.48125,ISR,Israel,Healthcare, drugs and biotechnology,VC,2016
+8.5125,ISR,Israel,Healthcare, drugs and biotechnology,VC,2017
+16.896685444444444,ISR,Israel,Healthcare, drugs and biotechnology,VC,2018
+9.899230769230769,ISR,Israel,Healthcare, drugs and biotechnology,VC,2019
+15.266666666666667,ISR,Israel,Healthcare, drugs and biotechnology,VC,2020
+11.53844109090909,ISR,Israel,Healthcare, drugs and biotechnology,VC,2021
+19.754316161290323,ISR,Israel,Healthcare, drugs and biotechnology,VC,2022
+9.146666666666667,ISR,Israel,Healthcare, drugs and biotechnology,VC,2023
+12.654545454545454,ISR,Israel,Healthcare, drugs and biotechnology,VC,2024
+30.028643428571428,ISR,Israel,Healthcare, drugs and biotechnology,VC,2025
+0.235508,FIN,Finland,Healthcare, drugs and biotechnology,VC,2013
+0.467243,FIN,Finland,Healthcare, drugs and biotechnology,VC,2014
+0.65,FIN,Finland,Healthcare, drugs and biotechnology,VC,2015
+2.5864651000000003,FIN,Finland,Healthcare, drugs and biotechnology,VC,2016
+0.622971,FIN,Finland,Healthcare, drugs and biotechnology,VC,2017
+5.377806333333333,FIN,Finland,Healthcare, drugs and biotechnology,VC,2018
+7.1287036666666665,FIN,Finland,Healthcare, drugs and biotechnology,VC,2019
+14.3325125,FIN,Finland,Healthcare, drugs and biotechnology,VC,2020
+34.91709933333333,FIN,Finland,Healthcare, drugs and biotechnology,VC,2021
+3.6828385,FIN,Finland,Healthcare, drugs and biotechnology,VC,2022
+2,FIN,Finland,Healthcare, drugs and biotechnology,VC,2023
+100,FIN,Finland,Healthcare, drugs and biotechnology,VC,2024
+39.246065,DEU,Germany,Healthcare, drugs and biotechnology,VC,2013
+6.776622,DEU,Germany,Healthcare, drugs and biotechnology,VC,2014
+16.325007,DEU,Germany,Healthcare, drugs and biotechnology,VC,2015
+1.9274995,DEU,Germany,Healthcare, drugs and biotechnology,VC,2016
+18.323876666666667,DEU,Germany,Healthcare, drugs and biotechnology,VC,2017
+7.240780799999999,DEU,Germany,Healthcare, drugs and biotechnology,VC,2018
+11.943664499999999,DEU,Germany,Healthcare, drugs and biotechnology,VC,2019
+25.08758827272727,DEU,Germany,Healthcare, drugs and biotechnology,VC,2020
+15.998987074999999,DEU,Germany,Healthcare, drugs and biotechnology,VC,2021
+6.694240285714286,DEU,Germany,Healthcare, drugs and biotechnology,VC,2022
+4.6186744,DEU,Germany,Healthcare, drugs and biotechnology,VC,2023
+6.87705438,DEU,Germany,Healthcare, drugs and biotechnology,VC,2024
+5.945979,DEU,Germany,Healthcare, drugs and biotechnology,VC,2025
+0.252452,CAN,Canada,Healthcare, drugs and biotechnology,VC,2012
+45.21,CAN,Canada,Healthcare, drugs and biotechnology,VC,2013
+3.0048105714285716,CAN,Canada,Healthcare, drugs and biotechnology,VC,2014
+5.674,CAN,Canada,Healthcare, drugs and biotechnology,VC,2015
+6.9369002222222225,CAN,Canada,Healthcare, drugs and biotechnology,VC,2016
+4.386367375,CAN,Canada,Healthcare, drugs and biotechnology,VC,2017
+6.329903766666667,CAN,Canada,Healthcare, drugs and biotechnology,VC,2018
+4.7844753846153845,CAN,Canada,Healthcare, drugs and biotechnology,VC,2019
+28.258862705882354,CAN,Canada,Healthcare, drugs and biotechnology,VC,2020
+10.20718555,CAN,Canada,Healthcare, drugs and biotechnology,VC,2021
+16.00549251851852,CAN,Canada,Healthcare, drugs and biotechnology,VC,2022
+4.13939376923077,CAN,Canada,Healthcare, drugs and biotechnology,VC,2023
+9.267042789473685,CAN,Canada,Healthcare, drugs and biotechnology,VC,2024
+16.4724180625,CAN,Canada,Healthcare, drugs and biotechnology,VC,2025
+10.974112,CHE,Switzerland,Healthcare, drugs and biotechnology,VC,2012
+5.739087,CHE,Switzerland,Healthcare, drugs and biotechnology,VC,2013
+7.87385225,CHE,Switzerland,Healthcare, drugs and biotechnology,VC,2014
+6.654609714285714,CHE,Switzerland,Healthcare, drugs and biotechnology,VC,2015
+20.707107214285713,CHE,Switzerland,Healthcare, drugs and biotechnology,VC,2016
+9.098082857142858,CHE,Switzerland,Healthcare, drugs and biotechnology,VC,2017
+7.6883965625,CHE,Switzerland,Healthcare, drugs and biotechnology,VC,2018
+11.386239954545454,CHE,Switzerland,Healthcare, drugs and biotechnology,VC,2019
+8.634653675,CHE,Switzerland,Healthcare, drugs and biotechnology,VC,2020
+9.143184795454546,CHE,Switzerland,Healthcare, drugs and biotechnology,VC,2021
+12.732859277777779,CHE,Switzerland,Healthcare, drugs and biotechnology,VC,2022
+2.01079635,CHE,Switzerland,Healthcare, drugs and biotechnology,VC,2023
+11.3432175625,CHE,Switzerland,Healthcare, drugs and biotechnology,VC,2024
+9.100306,CHE,Switzerland,Healthcare, drugs and biotechnology,VC,2025

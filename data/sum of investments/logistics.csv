@@ -1,0 +1,128 @@
+Country,Country_label,INDUSTRY,STAGE,Sum_of_deals,Year
+GPAI,GPAI countries,Logistics, wholesale and retail,VC,33.204083,2012
+GPAI,GPAI countries,Logistics, wholesale and retail,VC,31.0965615,2013
+GPAI,GPAI countries,Logistics, wholesale and retail,VC,449.656547,2014
+GPAI,GPAI countries,Logistics, wholesale and retail,VC,736.856901,2015
+GPAI,GPAI countries,Logistics, wholesale and retail,VC,1032.449144,2016
+GPAI,GPAI countries,Logistics, wholesale and retail,VC,804.2008125,2017
+GPAI,GPAI countries,Logistics, wholesale and retail,VC,2013.3307195,2018
+GPAI,GPAI countries,Logistics, wholesale and retail,VC,2828.578506,2019
+GPAI,GPAI countries,Logistics, wholesale and retail,VC,2300.0949775,2020
+GPAI,GPAI countries,Logistics, wholesale and retail,VC,5471.286894,2021
+GPAI,GPAI countries,Logistics, wholesale and retail,VC,4322.2690325,2022
+GPAI,GPAI countries,Logistics, wholesale and retail,VC,2848.2513695000002,2023
+GPAI,GPAI countries,Logistics, wholesale and retail,VC,1253.0482405,2024
+GPAI,GPAI countries,Logistics, wholesale and retail,VC,1380.113375,2025
+OECD,OECD countries,Logistics, wholesale and retail,VC,33.204083,2012
+OECD,OECD countries,Logistics, wholesale and retail,VC,29.6208845,2013
+OECD,OECD countries,Logistics, wholesale and retail,VC,441.78468,2014
+OECD,OECD countries,Logistics, wholesale and retail,VC,692.3797735,2015
+OECD,OECD countries,Logistics, wholesale and retail,VC,924.0356105,2016
+OECD,OECD countries,Logistics, wholesale and retail,VC,674.295917,2017
+OECD,OECD countries,Logistics, wholesale and retail,VC,1734.3930834999999,2018
+OECD,OECD countries,Logistics, wholesale and retail,VC,2419.3007145,2019
+OECD,OECD countries,Logistics, wholesale and retail,VC,1759.278302,2020
+OECD,OECD countries,Logistics, wholesale and retail,VC,3187.9414785,2021
+OECD,OECD countries,Logistics, wholesale and retail,VC,3647.149863,2022
+OECD,OECD countries,Logistics, wholesale and retail,VC,1996.674009,2023
+OECD,OECD countries,Logistics, wholesale and retail,VC,1041.699278,2024
+OECD,OECD countries,Logistics, wholesale and retail,VC,1138.899551,2025
+CHN,China (People's Republic of),Logistics, wholesale and retail,VC,5,2012
+CHN,China (People's Republic of),Logistics, wholesale and retail,VC,30,2013
+CHN,China (People's Republic of),Logistics, wholesale and retail,VC,321.152661,2014
+CHN,China (People's Republic of),Logistics, wholesale and retail,VC,316.728441,2015
+CHN,China (People's Republic of),Logistics, wholesale and retail,VC,1887.4223105,2016
+CHN,China (People's Republic of),Logistics, wholesale and retail,VC,1795.154297,2017
+CHN,China (People's Republic of),Logistics, wholesale and retail,VC,3491.97481,2018
+CHN,China (People's Republic of),Logistics, wholesale and retail,VC,4013.563482,2019
+CHN,China (People's Republic of),Logistics, wholesale and retail,VC,1377.7641919999999,2020
+CHN,China (People's Republic of),Logistics, wholesale and retail,VC,1741.731452,2021
+CHN,China (People's Republic of),Logistics, wholesale and retail,VC,825.507353,2022
+CHN,China (People's Republic of),Logistics, wholesale and retail,VC,252.280837,2023
+CHN,China (People's Republic of),Logistics, wholesale and retail,VC,149.444728,2024
+CHN,China (People's Republic of),Logistics, wholesale and retail,VC,147.9194145,2025
+USA,United States,Logistics, wholesale and retail,VC,29.44,2012
+USA,United States,Logistics, wholesale and retail,VC,26.571531,2013
+USA,United States,Logistics, wholesale and retail,VC,375.867944,2014
+USA,United States,Logistics, wholesale and retail,VC,623.05115,2015
+USA,United States,Logistics, wholesale and retail,VC,745.58,2016
+USA,United States,Logistics, wholesale and retail,VC,566.920379,2017
+USA,United States,Logistics, wholesale and retail,VC,1288.093417,2018
+USA,United States,Logistics, wholesale and retail,VC,2157.97,2019
+USA,United States,Logistics, wholesale and retail,VC,1289.731246,2020
+USA,United States,Logistics, wholesale and retail,VC,2084.489977,2021
+USA,United States,Logistics, wholesale and retail,VC,1518.892449,2022
+USA,United States,Logistics, wholesale and retail,VC,1526.9253415,2023
+USA,United States,Logistics, wholesale and retail,VC,649.731726,2024
+USA,United States,Logistics, wholesale and retail,VC,728.087035,2025
+IND,India,Logistics, wholesale and retail,VC,1.475677,2013
+IND,India,Logistics, wholesale and retail,VC,6.871867,2014
+IND,India,Logistics, wholesale and retail,VC,43.3606605,2015
+IND,India,Logistics, wholesale and retail,VC,90.1235335,2016
+IND,India,Logistics, wholesale and retail,VC,99.6701775,2017
+IND,India,Logistics, wholesale and retail,VC,176.91654,2018
+IND,India,Logistics, wholesale and retail,VC,348.807478,2019
+IND,India,Logistics, wholesale and retail,VC,397.5058065,2020
+IND,India,Logistics, wholesale and retail,VC,1866.7198105,2021
+IND,India,Logistics, wholesale and retail,VC,583.82857,2022
+IND,India,Logistics, wholesale and retail,VC,325.170935,2023
+IND,India,Logistics, wholesale and retail,VC,190.8497515,2024
+IND,India,Logistics, wholesale and retail,VC,178.264989,2025
+EU27,EU27,Logistics, wholesale and retail,VC,0,2013
+EU27,EU27,Logistics, wholesale and retail,VC,41.597811,2015
+EU27,EU27,Logistics, wholesale and retail,VC,54.5542175,2016
+EU27,EU27,Logistics, wholesale and retail,VC,24.154924,2017
+EU27,EU27,Logistics, wholesale and retail,VC,42.0337575,2018
+EU27,EU27,Logistics, wholesale and retail,VC,85.040418,2019
+EU27,EU27,Logistics, wholesale and retail,VC,243.4887685,2020
+EU27,EU27,Logistics, wholesale and retail,VC,471.89784349999996,2021
+EU27,EU27,Logistics, wholesale and retail,VC,1364.472736,2022
+EU27,EU27,Logistics, wholesale and retail,VC,123.1628325,2023
+EU27,EU27,Logistics, wholesale and retail,VC,96.123254,2024
+EU27,EU27,Logistics, wholesale and retail,VC,113.75088650000001,2025
+KOR,Korea,Logistics, wholesale and retail,VC,1.859433,2012
+KOR,Korea,Logistics, wholesale and retail,VC,49.266736,2014
+KOR,Korea,Logistics, wholesale and retail,VC,0.1,2015
+KOR,Korea,Logistics, wholesale and retail,VC,50.366121,2016
+KOR,Korea,Logistics, wholesale and retail,VC,31.007407,2017
+KOR,Korea,Logistics, wholesale and retail,VC,329.645291,2018
+KOR,Korea,Logistics, wholesale and retail,VC,13.2838215,2019
+KOR,Korea,Logistics, wholesale and retail,VC,23.585584,2020
+KOR,Korea,Logistics, wholesale and retail,VC,100.820671,2021
+KOR,Korea,Logistics, wholesale and retail,VC,178.051416,2022
+KOR,Korea,Logistics, wholesale and retail,VC,46.152362000000004,2023
+KOR,Korea,Logistics, wholesale and retail,VC,104.883656,2024
+KOR,Korea,Logistics, wholesale and retail,VC,11.314466,2025
+DEU,Germany,Logistics, wholesale and retail,VC,0,2013
+DEU,Germany,Logistics, wholesale and retail,VC,34.561381,2015
+DEU,Germany,Logistics, wholesale and retail,VC,21.9211275,2016
+DEU,Germany,Logistics, wholesale and retail,VC,20,2017
+DEU,Germany,Logistics, wholesale and retail,VC,8.208650500000001,2018
+DEU,Germany,Logistics, wholesale and retail,VC,30,2019
+DEU,Germany,Logistics, wholesale and retail,VC,132.725686,2020
+DEU,Germany,Logistics, wholesale and retail,VC,253.59669000000002,2021
+DEU,Germany,Logistics, wholesale and retail,VC,266.758437,2022
+DEU,Germany,Logistics, wholesale and retail,VC,72.575814,2023
+DEU,Germany,Logistics, wholesale and retail,VC,41.468987999999996,2024
+DEU,Germany,Logistics, wholesale and retail,VC,29.048767,2025
+SGP,Singapore,Logistics, wholesale and retail,VC,1.116467,2015
+SGP,Singapore,Logistics, wholesale and retail,VC,4.29,2016
+SGP,Singapore,Logistics, wholesale and retail,VC,9.5,2017
+SGP,Singapore,Logistics, wholesale and retail,VC,33.2,2018
+SGP,Singapore,Logistics, wholesale and retail,VC,34.94,2019
+SGP,Singapore,Logistics, wholesale and retail,VC,40.282197,2020
+SGP,Singapore,Logistics, wholesale and retail,VC,95.2695,2021
+SGP,Singapore,Logistics, wholesale and retail,VC,65.20689,2022
+SGP,Singapore,Logistics, wholesale and retail,VC,478.36,2023
+SGP,Singapore,Logistics, wholesale and retail,VC,18.48,2024
+SGP,Singapore,Logistics, wholesale and retail,VC,62.948835,2025
+FRA,France,Logistics, wholesale and retail,VC,5.627986,2015
+FRA,France,Logistics, wholesale and retail,VC,32.59978,2016
+FRA,France,Logistics, wholesale and retail,VC,25.705230999999998,2018
+FRA,France,Logistics, wholesale and retail,VC,5.272432,2019
+FRA,France,Logistics, wholesale and retail,VC,96.30101799999998,2020
+FRA,France,Logistics, wholesale and retail,VC,34.653211999999996,2021
+FRA,France,Logistics, wholesale and retail,VC,506.267916,2022
+FRA,France,Logistics, wholesale and retail,VC,29.917943,2023
+FRA,France,Logistics, wholesale and retail,VC,11.341887,2024
+FRA,France,Logistics, wholesale and retail,VC,38.6885495,2025

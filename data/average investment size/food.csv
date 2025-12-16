@@ -1,0 +1,88 @@
+Average_deal,Country,Country_label,INDUSTRY,STAGE,Year
+1.4100000000000001,USA,United States,Food and beverages,VC,2013
+8.4825,USA,United States,Food and beverages,VC,2014
+51,USA,United States,Food and beverages,VC,2015
+8.935,USA,United States,Food and beverages,VC,2016
+4.85,USA,United States,Food and beverages,VC,2017
+36.435,USA,United States,Food and beverages,VC,2018
+3,USA,United States,Food and beverages,VC,2019
+3.05,USA,United States,Food and beverages,VC,2020
+21.666666666666668,USA,United States,Food and beverages,VC,2021
+6.978571428571429,USA,United States,Food and beverages,VC,2022
+19.31,USA,United States,Food and beverages,VC,2023
+1.9,USA,United States,Food and beverages,VC,2024
+3.824993,USA,United States,Food and beverages,VC,2025
+0.3,CHL,Chile,Food and beverages,VC,2017
+3,CHL,Chile,Food and beverages,VC,2018
+27.499998,CHL,Chile,Food and beverages,VC,2019
+18.121010000000002,CHL,Chile,Food and beverages,VC,2020
+84.26657633333333,CHL,Chile,Food and beverages,VC,2021
+36.545656666666666,CHL,Chile,Food and beverages,VC,2022
+0.057839,OECD,OECD countries,Food and beverages,VC,2012
+1.4100000000000001,OECD,OECD countries,Food and beverages,VC,2013
+8.4825,OECD,OECD countries,Food and beverages,VC,2014
+51,OECD,OECD countries,Food and beverages,VC,2015
+7.685828142857143,OECD,OECD countries,Food and beverages,VC,2016
+4.44814075,OECD,OECD countries,Food and beverages,VC,2017
+24.179378571428572,OECD,OECD countries,Food and beverages,VC,2018
+4.411533888888889,OECD,OECD countries,Food and beverages,VC,2019
+4.639056474999999,OECD,OECD countries,Food and beverages,VC,2020
+17.248338604166666,OECD,OECD countries,Food and beverages,VC,2021
+11.028890111111112,OECD,OECD countries,Food and beverages,VC,2022
+6.566391176470588,OECD,OECD countries,Food and beverages,VC,2023
+4.35813855882353,OECD,OECD countries,Food and beverages,VC,2024
+3.1590551666666666,OECD,OECD countries,Food and beverages,VC,2025
+0.057839,GPAI,GPAI countries,Food and beverages,VC,2012
+1.4100000000000001,GPAI,GPAI countries,Food and beverages,VC,2013
+6.8805594,GPAI,GPAI countries,Food and beverages,VC,2014
+17.128137833333334,GPAI,GPAI countries,Food and beverages,VC,2015
+7.685828142857143,GPAI,GPAI countries,Food and beverages,VC,2016
+3.5992916,GPAI,GPAI countries,Food and beverages,VC,2017
+21.20447275,GPAI,GPAI countries,Food and beverages,VC,2018
+3.4699221666666666,GPAI,GPAI countries,Food and beverages,VC,2019
+3.86407986,GPAI,GPAI countries,Food and beverages,VC,2020
+13.695068983870968,GPAI,GPAI countries,Food and beverages,VC,2021
+9.4602835,GPAI,GPAI countries,Food and beverages,VC,2022
+5.993370368421052,GPAI,GPAI countries,Food and beverages,VC,2023
+5.13766297368421,GPAI,GPAI countries,Food and beverages,VC,2024
+3.09374495,GPAI,GPAI countries,Food and beverages,VC,2025
+1.425,SAU,Saudi Arabia,Food and beverages,VC,2019
+1.35,SAU,Saudi Arabia,Food and beverages,VC,2020
+13.5,SAU,Saudi Arabia,Food and beverages,VC,2021
+13,SAU,Saudi Arabia,Food and beverages,VC,2022
+25,SAU,Saudi Arabia,Food and beverages,VC,2024
+39,SAU,Saudi Arabia,Food and beverages,VC,2025
+0.190797,GBR,United Kingdom,Food and beverages,VC,2016
+7.792563,GBR,United Kingdom,Food and beverages,VC,2017
+19.602957,GBR,United Kingdom,Food and beverages,VC,2018
+0.8542365000000001,GBR,United Kingdom,Food and beverages,VC,2019
+4.103756000000001,GBR,United Kingdom,Food and beverages,VC,2020
+12.8233975,GBR,United Kingdom,Food and beverages,VC,2021
+17.772935,GBR,United Kingdom,Food and beverages,VC,2022
+2.41951,GBR,United Kingdom,Food and beverages,VC,2023
+15,GBR,United Kingdom,Food and beverages,VC,2024
+0.969916,CHN,China (People's Republic of),Food and beverages,VC,2015
+1.0214875,CHN,China (People's Republic of),Food and beverages,VC,2016
+,CHN,China (People's Republic of),Food and beverages,VC,2019
+2.2756215,CHN,China (People's Republic of),Food and beverages,VC,2020
+11.89969175,CHN,China (People's Republic of),Food and beverages,VC,2021
+,CHN,China (People's Republic of),Food and beverages,VC,2022
+14.149631,CHN,China (People's Republic of),Food and beverages,VC,2023
+3.5423600000000004,CHN,China (People's Republic of),Food and beverages,VC,2024
+6.242751,CHN,China (People's Republic of),Food and beverages,VC,2025
+6,ISR,Israel,Food and beverages,VC,2021
+7,ISR,Israel,Food and beverages,VC,2022
+5.1,ISR,Israel,Food and beverages,VC,2023
+8.833333333333334,ISR,Israel,Food and beverages,VC,2024
+2.4,ISR,Israel,Food and beverages,VC,2025
+,DEU,Germany,Food and beverages,VC,2019
+23,DEU,Germany,Food and beverages,VC,2023
+5.3,DEU,Germany,Food and beverages,VC,2025
+0.912693,KOR,Korea,Food and beverages,VC,2018
+2.067584,KOR,Korea,Food and beverages,VC,2019
+2.2030495,KOR,Korea,Food and beverages,VC,2020
+4.481302625,KOR,Korea,Food and beverages,VC,2021
+7.872450000000001,KOR,Korea,Food and beverages,VC,2022
+1.752943,KOR,Korea,Food and beverages,VC,2023
+3.007770666666667,KOR,Korea,Food and beverages,VC,2024
+2.696227,KOR,Korea,Food and beverages,VC,2025

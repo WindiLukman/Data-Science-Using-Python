@@ -1,0 +1,140 @@
+Country,Country_label,Deals,INDUSTRY,STAGE,Year
+GPAI,GPAI countries,124,Business processes and support services,VC,2012
+GPAI,GPAI countries,179,Business processes and support services,VC,2013
+GPAI,GPAI countries,237,Business processes and support services,VC,2014
+GPAI,GPAI countries,304,Business processes and support services,VC,2015
+GPAI,GPAI countries,313,Business processes and support services,VC,2016
+GPAI,GPAI countries,384,Business processes and support services,VC,2017
+GPAI,GPAI countries,484,Business processes and support services,VC,2018
+GPAI,GPAI countries,480,Business processes and support services,VC,2019
+GPAI,GPAI countries,543,Business processes and support services,VC,2020
+GPAI,GPAI countries,994,Business processes and support services,VC,2021
+GPAI,GPAI countries,990,Business processes and support services,VC,2022
+GPAI,GPAI countries,869,Business processes and support services,VC,2023
+GPAI,GPAI countries,1062,Business processes and support services,VC,2024
+GPAI,GPAI countries,861,Business processes and support services,VC,2025
+OECD,OECD countries,112,Business processes and support services,VC,2012
+OECD,OECD countries,161,Business processes and support services,VC,2013
+OECD,OECD countries,222,Business processes and support services,VC,2014
+OECD,OECD countries,267,Business processes and support services,VC,2015
+OECD,OECD countries,277,Business processes and support services,VC,2016
+OECD,OECD countries,335,Business processes and support services,VC,2017
+OECD,OECD countries,423,Business processes and support services,VC,2018
+OECD,OECD countries,397,Business processes and support services,VC,2019
+OECD,OECD countries,449,Business processes and support services,VC,2020
+OECD,OECD countries,883,Business processes and support services,VC,2021
+OECD,OECD countries,859,Business processes and support services,VC,2022
+OECD,OECD countries,786,Business processes and support services,VC,2023
+OECD,OECD countries,945,Business processes and support services,VC,2024
+OECD,OECD countries,790,Business processes and support services,VC,2025
+USA,United States,84,Business processes and support services,VC,2012
+USA,United States,106,Business processes and support services,VC,2013
+USA,United States,144,Business processes and support services,VC,2014
+USA,United States,163,Business processes and support services,VC,2015
+USA,United States,151,Business processes and support services,VC,2016
+USA,United States,168,Business processes and support services,VC,2017
+USA,United States,195,Business processes and support services,VC,2018
+USA,United States,186,Business processes and support services,VC,2019
+USA,United States,202,Business processes and support services,VC,2020
+USA,United States,431,Business processes and support services,VC,2021
+USA,United States,358,Business processes and support services,VC,2022
+USA,United States,296,Business processes and support services,VC,2023
+USA,United States,426,Business processes and support services,VC,2024
+USA,United States,374,Business processes and support services,VC,2025
+EU27,EU27,12,Business processes and support services,VC,2012
+EU27,EU27,31,Business processes and support services,VC,2013
+EU27,EU27,29,Business processes and support services,VC,2014
+EU27,EU27,35,Business processes and support services,VC,2015
+EU27,EU27,45,Business processes and support services,VC,2016
+EU27,EU27,62,Business processes and support services,VC,2017
+EU27,EU27,77,Business processes and support services,VC,2018
+EU27,EU27,51,Business processes and support services,VC,2019
+EU27,EU27,80,Business processes and support services,VC,2020
+EU27,EU27,144,Business processes and support services,VC,2021
+EU27,EU27,143,Business processes and support services,VC,2022
+EU27,EU27,151,Business processes and support services,VC,2023
+EU27,EU27,167,Business processes and support services,VC,2024
+EU27,EU27,123,Business processes and support services,VC,2025
+CHN,China (People's Republic of),4,Business processes and support services,VC,2012
+CHN,China (People's Republic of),14,Business processes and support services,VC,2013
+CHN,China (People's Republic of),36,Business processes and support services,VC,2014
+CHN,China (People's Republic of),75,Business processes and support services,VC,2015
+CHN,China (People's Republic of),71,Business processes and support services,VC,2016
+CHN,China (People's Republic of),74,Business processes and support services,VC,2017
+CHN,China (People's Republic of),80,Business processes and support services,VC,2018
+CHN,China (People's Republic of),78,Business processes and support services,VC,2019
+CHN,China (People's Republic of),104,Business processes and support services,VC,2020
+CHN,China (People's Republic of),167,Business processes and support services,VC,2021
+CHN,China (People's Republic of),138,Business processes and support services,VC,2022
+CHN,China (People's Republic of),96,Business processes and support services,VC,2023
+CHN,China (People's Republic of),92,Business processes and support services,VC,2024
+CHN,China (People's Republic of),56,Business processes and support services,VC,2025
+JPN,Japan,2,Business processes and support services,VC,2012
+JPN,Japan,2,Business processes and support services,VC,2013
+JPN,Japan,9,Business processes and support services,VC,2014
+JPN,Japan,15,Business processes and support services,VC,2015
+JPN,Japan,26,Business processes and support services,VC,2016
+JPN,Japan,23,Business processes and support services,VC,2017
+JPN,Japan,42,Business processes and support services,VC,2018
+JPN,Japan,44,Business processes and support services,VC,2019
+JPN,Japan,51,Business processes and support services,VC,2020
+JPN,Japan,78,Business processes and support services,VC,2021
+JPN,Japan,114,Business processes and support services,VC,2022
+JPN,Japan,130,Business processes and support services,VC,2023
+JPN,Japan,142,Business processes and support services,VC,2024
+JPN,Japan,114,Business processes and support services,VC,2025
+GBR,United Kingdom,7,Business processes and support services,VC,2012
+GBR,United Kingdom,8,Business processes and support services,VC,2013
+GBR,United Kingdom,19,Business processes and support services,VC,2014
+GBR,United Kingdom,21,Business processes and support services,VC,2015
+GBR,United Kingdom,22,Business processes and support services,VC,2016
+GBR,United Kingdom,31,Business processes and support services,VC,2017
+GBR,United Kingdom,32,Business processes and support services,VC,2018
+GBR,United Kingdom,29,Business processes and support services,VC,2019
+GBR,United Kingdom,38,Business processes and support services,VC,2020
+GBR,United Kingdom,57,Business processes and support services,VC,2021
+GBR,United Kingdom,69,Business processes and support services,VC,2022
+GBR,United Kingdom,57,Business processes and support services,VC,2023
+GBR,United Kingdom,62,Business processes and support services,VC,2024
+GBR,United Kingdom,76,Business processes and support services,VC,2025
+IND,India,9,Business processes and support services,VC,2012
+IND,India,10,Business processes and support services,VC,2013
+IND,India,8,Business processes and support services,VC,2014
+IND,India,27,Business processes and support services,VC,2015
+IND,India,29,Business processes and support services,VC,2016
+IND,India,33,Business processes and support services,VC,2017
+IND,India,28,Business processes and support services,VC,2018
+IND,India,33,Business processes and support services,VC,2019
+IND,India,49,Business processes and support services,VC,2020
+IND,India,62,Business processes and support services,VC,2021
+IND,India,77,Business processes and support services,VC,2022
+IND,India,51,Business processes and support services,VC,2023
+IND,India,68,Business processes and support services,VC,2024
+IND,India,38,Business processes and support services,VC,2025
+KOR,Korea,1,Business processes and support services,VC,2012
+KOR,Korea,2,Business processes and support services,VC,2014
+KOR,Korea,11,Business processes and support services,VC,2015
+KOR,Korea,8,Business processes and support services,VC,2016
+KOR,Korea,10,Business processes and support services,VC,2017
+KOR,Korea,23,Business processes and support services,VC,2018
+KOR,Korea,33,Business processes and support services,VC,2019
+KOR,Korea,27,Business processes and support services,VC,2020
+KOR,Korea,57,Business processes and support services,VC,2021
+KOR,Korea,73,Business processes and support services,VC,2022
+KOR,Korea,60,Business processes and support services,VC,2023
+KOR,Korea,65,Business processes and support services,VC,2024
+KOR,Korea,35,Business processes and support services,VC,2025
+DEU,Germany,2,Business processes and support services,VC,2012
+DEU,Germany,9,Business processes and support services,VC,2013
+DEU,Germany,6,Business processes and support services,VC,2014
+DEU,Germany,11,Business processes and support services,VC,2015
+DEU,Germany,10,Business processes and support services,VC,2016
+DEU,Germany,15,Business processes and support services,VC,2017
+DEU,Germany,15,Business processes and support services,VC,2018
+DEU,Germany,15,Business processes and support services,VC,2019
+DEU,Germany,22,Business processes and support services,VC,2020
+DEU,Germany,29,Business processes and support services,VC,2021
+DEU,Germany,31,Business processes and support services,VC,2022
+DEU,Germany,35,Business processes and support services,VC,2023
+DEU,Germany,45,Business processes and support services,VC,2024
+DEU,Germany,25,Business processes and support services,VC,2025

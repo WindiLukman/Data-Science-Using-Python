@@ -1,0 +1,81 @@
+Average_deal,Country,Country_label,INDUSTRY,STAGE,Year
+16.392500000000002,USA,United States,Construction and air conditioning,VC,2012
+38.768,USA,United States,Construction and air conditioning,VC,2013
+11.02,USA,United States,Construction and air conditioning,VC,2014
+150,USA,United States,Construction and air conditioning,VC,2015
+29.884999999999998,USA,United States,Construction and air conditioning,VC,2016
+66.96666666666667,USA,United States,Construction and air conditioning,VC,2017
+279.18666666666667,USA,United States,Construction and air conditioning,VC,2018
+11.705,USA,United States,Construction and air conditioning,VC,2019
+78.77062475,USA,United States,Construction and air conditioning,VC,2020
+45.13333333333333,USA,United States,Construction and air conditioning,VC,2021
+14.31625,USA,United States,Construction and air conditioning,VC,2022
+13.366499571428573,USA,United States,Construction and air conditioning,VC,2023
+16.264285714285716,USA,United States,Construction and air conditioning,VC,2024
+25.126771333333334,USA,United States,Construction and air conditioning,VC,2025
+13.164000000000001,OECD,OECD countries,Construction and air conditioning,VC,2012
+38.768,OECD,OECD countries,Construction and air conditioning,VC,2013
+8.8193002,OECD,OECD countries,Construction and air conditioning,VC,2014
+150,OECD,OECD countries,Construction and air conditioning,VC,2015
+20.482457333333333,OECD,OECD countries,Construction and air conditioning,VC,2016
+40.791602,OECD,OECD countries,Construction and air conditioning,VC,2017
+279.18666666666667,OECD,OECD countries,Construction and air conditioning,VC,2018
+6.1049531,OECD,OECD countries,Construction and air conditioning,VC,2019
+41.855199250000005,OECD,OECD countries,Construction and air conditioning,VC,2020
+17.78152727777778,OECD,OECD countries,Construction and air conditioning,VC,2021
+9.178339176470589,OECD,OECD countries,Construction and air conditioning,VC,2022
+6.314554642857143,OECD,OECD countries,Construction and air conditioning,VC,2023
+13.425152538461539,OECD,OECD countries,Construction and air conditioning,VC,2024
+17.75497252631579,OECD,OECD countries,Construction and air conditioning,VC,2025
+13.164000000000001,GPAI,GPAI countries,Construction and air conditioning,VC,2012
+38.768,GPAI,GPAI countries,Construction and air conditioning,VC,2013
+8.8193002,GPAI,GPAI countries,Construction and air conditioning,VC,2014
+150,GPAI,GPAI countries,Construction and air conditioning,VC,2015
+20.482457333333333,GPAI,GPAI countries,Construction and air conditioning,VC,2016
+40.791602,GPAI,GPAI countries,Construction and air conditioning,VC,2017
+209.4939185,GPAI,GPAI countries,Construction and air conditioning,VC,2018
+5.256970416666666,GPAI,GPAI countries,Construction and air conditioning,VC,2019
+30.78864972727273,GPAI,GPAI countries,Construction and air conditioning,VC,2020
+17.78152727777778,GPAI,GPAI countries,Construction and air conditioning,VC,2021
+7.922416409090909,GPAI,GPAI countries,Construction and air conditioning,VC,2022
+6.258984386363636,GPAI,GPAI countries,Construction and air conditioning,VC,2023
+12.687641642857143,GPAI,GPAI countries,Construction and air conditioning,VC,2024
+16.9422239,GPAI,GPAI countries,Construction and air conditioning,VC,2025
+1.604757,CHN,China (People's Republic of),Construction and air conditioning,VC,2015
+3.69584,CHN,China (People's Republic of),Construction and air conditioning,VC,2016
+13.6073205,CHN,China (People's Republic of),Construction and air conditioning,VC,2017
+,CHN,China (People's Republic of),Construction and air conditioning,VC,2019
+20.296194,CHN,China (People's Republic of),Construction and air conditioning,VC,2020
+1.054959,CHN,China (People's Republic of),Construction and air conditioning,VC,2021
+,CHN,China (People's Republic of),Construction and air conditioning,VC,2022
+20.619625666666668,CHN,China (People's Republic of),Construction and air conditioning,VC,2023
+2.780762,CHN,China (People's Republic of),Construction and air conditioning,VC,2024
+3,CHN,China (People's Republic of),Construction and air conditioning,VC,2025
+0.25,GBR,United Kingdom,Construction and air conditioning,VC,2012
+0.016501,GBR,United Kingdom,Construction and air conditioning,VC,2014
+21.045876,GBR,United Kingdom,Construction and air conditioning,VC,2022
+6.787566,GBR,United Kingdom,Construction and air conditioning,VC,2023
+20.834496,GBR,United Kingdom,Construction and air conditioning,VC,2025
+9.5,ISR,Israel,Construction and air conditioning,VC,2020
+10,ISR,Israel,Construction and air conditioning,VC,2021
+5.5,ISR,Israel,Construction and air conditioning,VC,2022
+8,ISR,Israel,Construction and air conditioning,VC,2023
+7.85,ISR,Israel,Construction and air conditioning,VC,2024
+1.677372,CAN,Canada,Construction and air conditioning,VC,2016
+1.529005,CAN,Canada,Construction and air conditioning,VC,2017
+2.99288225,CAN,Canada,Construction and air conditioning,VC,2019
+6.996453,CAN,Canada,Construction and air conditioning,VC,2020
+10.5101625,CAN,Canada,Construction and air conditioning,VC,2021
+0.454668,CAN,Canada,Construction and air conditioning,VC,2022
+6.0450435,CAN,Canada,Construction and air conditioning,VC,2023
+1,CAN,Canada,Construction and air conditioning,VC,2025
+25,NLD,Netherlands,Construction and air conditioning,VC,2024
+1.2107136666666667,EU27,EU27,Construction and air conditioning,VC,2021
+3.631222,EU27,EU27,Construction and air conditioning,VC,2022
+1.0851951666666666,EU27,EU27,Construction and air conditioning,VC,2023
+12.956832499999999,EU27,EU27,Construction and air conditioning,VC,2024
+5.370183,EU27,EU27,Construction and air conditioning,VC,2025
+1.74201,DEU,Germany,Construction and air conditioning,VC,2021
+1.8279065,DEU,Germany,Construction and air conditioning,VC,2023
+13.305318,DEU,Germany,Construction and air conditioning,VC,2024
+5.370183,DEU,Germany,Construction and air conditioning,VC,2025

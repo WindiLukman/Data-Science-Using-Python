@@ -1,0 +1,138 @@
+Country,Country_label,INDUSTRY,STAGE,Sum_of_deals,Year
+GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,476.76588399999997,2012
+GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,726.317634,2013
+GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,1745.340096,2014
+GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,2557.3997265,2015
+GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,2224.9279765,2016
+GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,6921.301875,2017
+GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,5770.7533345,2018
+GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,6901.8644255,2019
+GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,12342.0095405,2020
+GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,20117.4930895,2021
+GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,14198.7946375,2022
+GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,10468.612695,2023
+GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,10783.3145665,2024
+GPAI,GPAI countries,Healthcare, drugs and biotechnology,VC,10518.824588,2025
+OECD,OECD countries,Healthcare, drugs and biotechnology,VC,439.278843,2012
+OECD,OECD countries,Healthcare, drugs and biotechnology,VC,721.724743,2013
+OECD,OECD countries,Healthcare, drugs and biotechnology,VC,1738.817311,2014
+OECD,OECD countries,Healthcare, drugs and biotechnology,VC,2532.6819625,2015
+OECD,OECD countries,Healthcare, drugs and biotechnology,VC,2217.418588,2016
+OECD,OECD countries,Healthcare, drugs and biotechnology,VC,6832.6434155,2017
+OECD,OECD countries,Healthcare, drugs and biotechnology,VC,5682.203637,2018
+OECD,OECD countries,Healthcare, drugs and biotechnology,VC,6685.950726,2019
+OECD,OECD countries,Healthcare, drugs and biotechnology,VC,12117.816307,2020
+OECD,OECD countries,Healthcare, drugs and biotechnology,VC,19726.4818685,2021
+OECD,OECD countries,Healthcare, drugs and biotechnology,VC,13659.1022055,2022
+OECD,OECD countries,Healthcare, drugs and biotechnology,VC,10119.5151525,2023
+OECD,OECD countries,Healthcare, drugs and biotechnology,VC,10548.2449225,2024
+OECD,OECD countries,Healthcare, drugs and biotechnology,VC,10154.574482,2025
+USA,United States,Healthcare, drugs and biotechnology,VC,401.775,2012
+USA,United States,Healthcare, drugs and biotechnology,VC,572,2013
+USA,United States,Healthcare, drugs and biotechnology,VC,1599.009989,2014
+USA,United States,Healthcare, drugs and biotechnology,VC,2195.828308,2015
+USA,United States,Healthcare, drugs and biotechnology,VC,1679.984611,2016
+USA,United States,Healthcare, drugs and biotechnology,VC,6238.689591,2017
+USA,United States,Healthcare, drugs and biotechnology,VC,4553.09411,2018
+USA,United States,Healthcare, drugs and biotechnology,VC,4645.933498,2019
+USA,United States,Healthcare, drugs and biotechnology,VC,9973.246351,2020
+USA,United States,Healthcare, drugs and biotechnology,VC,14980.591736,2021
+USA,United States,Healthcare, drugs and biotechnology,VC,10334.517932,2022
+USA,United States,Healthcare, drugs and biotechnology,VC,6576.058874,2023
+USA,United States,Healthcare, drugs and biotechnology,VC,7716.2031825,2024
+USA,United States,Healthcare, drugs and biotechnology,VC,6861.354105,2025
+CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,15.011249999999999,2012
+CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,32.798486,2013
+CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,270.0956465,2014
+CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,691.874397,2015
+CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,1193.0049415,2016
+CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,829.119033,2017
+CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,2252.435776,2018
+CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,992.563013,2019
+CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,3406.943689,2020
+CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,3830.683371,2021
+CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,1787.9008704999999,2022
+CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,1266.986505,2023
+CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,1010.6971355,2024
+CHN,China (People's Republic of),Healthcare, drugs and biotechnology,VC,791.4647915,2025
+GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,6.811585,2012
+GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,11.462237,2013
+GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,29.60929,2014
+GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,108.661303,2015
+GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,87.290455,2016
+GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,176.609238,2017
+GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,339.32574,2018
+GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,943.7226425,2019
+GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,329.366256,2020
+GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,2317.90662,2021
+GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,699.532509,2022
+GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,535.435798,2023
+GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,694.79792,2024
+GBR,United Kingdom,Healthcare, drugs and biotechnology,VC,1137.115486,2025
+EU27,EU27,Healthcare, drugs and biotechnology,VC,7.6015,2012
+EU27,EU27,Healthcare, drugs and biotechnology,VC,50.974332000000004,2013
+EU27,EU27,Healthcare, drugs and biotechnology,VC,42.1262365,2014
+EU27,EU27,Healthcare, drugs and biotechnology,VC,72.035415,2015
+EU27,EU27,Healthcare, drugs and biotechnology,VC,61.268808,2016
+EU27,EU27,Healthcare, drugs and biotechnology,VC,153.072865,2017
+EU27,EU27,Healthcare, drugs and biotechnology,VC,175.96465,2018
+EU27,EU27,Healthcare, drugs and biotechnology,VC,319.9837365,2019
+EU27,EU27,Healthcare, drugs and biotechnology,VC,468.2257955,2020
+EU27,EU27,Healthcare, drugs and biotechnology,VC,629.414239,2021
+EU27,EU27,Healthcare, drugs and biotechnology,VC,674.7838605000001,2022
+EU27,EU27,Healthcare, drugs and biotechnology,VC,701.5167964999999,2023
+EU27,EU27,Healthcare, drugs and biotechnology,VC,921.2723665,2024
+EU27,EU27,Healthcare, drugs and biotechnology,VC,1107.609975,2025
+KOR,Korea,Healthcare, drugs and biotechnology,VC,0.890082,2012
+KOR,Korea,Healthcare, drugs and biotechnology,VC,4.95657,2014
+KOR,Korea,Healthcare, drugs and biotechnology,VC,20.453656,2015
+KOR,Korea,Healthcare, drugs and biotechnology,VC,28.2789935,2016
+KOR,Korea,Healthcare, drugs and biotechnology,VC,52.897189,2017
+KOR,Korea,Healthcare, drugs and biotechnology,VC,162.596343,2018
+KOR,Korea,Healthcare, drugs and biotechnology,VC,359.0320815,2019
+KOR,Korea,Healthcare, drugs and biotechnology,VC,315.946886,2020
+KOR,Korea,Healthcare, drugs and biotechnology,VC,800.122981,2021
+KOR,Korea,Healthcare, drugs and biotechnology,VC,491.51715,2022
+KOR,Korea,Healthcare, drugs and biotechnology,VC,1737.529573,2023
+KOR,Korea,Healthcare, drugs and biotechnology,VC,340.075147,2024
+KOR,Korea,Healthcare, drugs and biotechnology,VC,171.889533,2025
+ISR,Israel,Healthcare, drugs and biotechnology,VC,30.6,2013
+ISR,Israel,Healthcare, drugs and biotechnology,VC,26,2014
+ISR,Israel,Healthcare, drugs and biotechnology,VC,53.5,2015
+ISR,Israel,Healthcare, drugs and biotechnology,VC,147.85,2016
+ISR,Israel,Healthcare, drugs and biotechnology,VC,34.05,2017
+ISR,Israel,Healthcare, drugs and biotechnology,VC,152.070169,2018
+ISR,Israel,Healthcare, drugs and biotechnology,VC,128.69,2019
+ISR,Israel,Healthcare, drugs and biotechnology,VC,229,2020
+ISR,Israel,Healthcare, drugs and biotechnology,VC,253.845704,2021
+ISR,Israel,Healthcare, drugs and biotechnology,VC,612.383801,2022
+ISR,Israel,Healthcare, drugs and biotechnology,VC,164.64,2023
+ISR,Israel,Healthcare, drugs and biotechnology,VC,139.2,2024
+ISR,Israel,Healthcare, drugs and biotechnology,VC,210.200504,2025
+CAN,Canada,Healthcare, drugs and biotechnology,VC,0.252452,2012
+CAN,Canada,Healthcare, drugs and biotechnology,VC,45.21,2013
+CAN,Canada,Healthcare, drugs and biotechnology,VC,21.033674,2014
+CAN,Canada,Healthcare, drugs and biotechnology,VC,28.37,2015
+CAN,Canada,Healthcare, drugs and biotechnology,VC,62.432102,2016
+CAN,Canada,Healthcare, drugs and biotechnology,VC,52.6364085,2017
+CAN,Canada,Healthcare, drugs and biotechnology,VC,94.94855650000001,2018
+CAN,Canada,Healthcare, drugs and biotechnology,VC,62.19818,2019
+CAN,Canada,Healthcare, drugs and biotechnology,VC,480.400666,2020
+CAN,Canada,Healthcare, drugs and biotechnology,VC,204.143711,2021
+CAN,Canada,Healthcare, drugs and biotechnology,VC,432.148298,2022
+CAN,Canada,Healthcare, drugs and biotechnology,VC,107.624238,2023
+CAN,Canada,Healthcare, drugs and biotechnology,VC,176.073813,2024
+CAN,Canada,Healthcare, drugs and biotechnology,VC,263.558689,2025
+DEU,Germany,Healthcare, drugs and biotechnology,VC,39.246065,2013
+DEU,Germany,Healthcare, drugs and biotechnology,VC,6.776622,2014
+DEU,Germany,Healthcare, drugs and biotechnology,VC,32.650014,2015
+DEU,Germany,Healthcare, drugs and biotechnology,VC,7.709998,2016
+DEU,Germany,Healthcare, drugs and biotechnology,VC,109.94326,2017
+DEU,Germany,Healthcare, drugs and biotechnology,VC,36.203903999999994,2018
+DEU,Germany,Healthcare, drugs and biotechnology,VC,143.323974,2019
+DEU,Germany,Healthcare, drugs and biotechnology,VC,275.96347099999997,2020
+DEU,Germany,Healthcare, drugs and biotechnology,VC,319.9797415,2021
+DEU,Germany,Healthcare, drugs and biotechnology,VC,140.579046,2022
+DEU,Germany,Healthcare, drugs and biotechnology,VC,92.373488,2023
+DEU,Germany,Healthcare, drugs and biotechnology,VC,171.9263595,2024
+DEU,Germany,Healthcare, drugs and biotechnology,VC,101.081643,2025

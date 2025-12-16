@@ -1,0 +1,134 @@
+Average_deal,Country,Country_label,INDUSTRY,STAGE,Year
+3.9490945454545456,CHN,China (People's Republic of),IT infrastructure and hosting,VC,2012
+19.709886125,CHN,China (People's Republic of),IT infrastructure and hosting,VC,2013
+22.6845687,CHN,China (People's Republic of),IT infrastructure and hosting,VC,2014
+12.81468606060606,CHN,China (People's Republic of),IT infrastructure and hosting,VC,2015
+40.284707015625,CHN,China (People's Republic of),IT infrastructure and hosting,VC,2016
+42.61217886111111,CHN,China (People's Republic of),IT infrastructure and hosting,VC,2017
+96.37615097058823,CHN,China (People's Republic of),IT infrastructure and hosting,VC,2018
+44.93939448275862,CHN,China (People's Republic of),IT infrastructure and hosting,VC,2019
+50.59116321212121,CHN,China (People's Republic of),IT infrastructure and hosting,VC,2020
+48.557129117647065,CHN,China (People's Republic of),IT infrastructure and hosting,VC,2021
+29.555438576923077,CHN,China (People's Republic of),IT infrastructure and hosting,VC,2022
+40.80662088333334,CHN,China (People's Republic of),IT infrastructure and hosting,VC,2023
+51.537713430000004,CHN,China (People's Republic of),IT infrastructure and hosting,VC,2024
+17.149146576086956,CHN,China (People's Republic of),IT infrastructure and hosting,VC,2025
+9.752085083333334,USA,United States,IT infrastructure and hosting,VC,2012
+13.670702,USA,United States,IT infrastructure and hosting,VC,2013
+17.855141929824562,USA,United States,IT infrastructure and hosting,VC,2014
+17.593284850515463,USA,United States,IT infrastructure and hosting,VC,2015
+11.539158231250001,USA,United States,IT infrastructure and hosting,VC,2016
+12.315223732954546,USA,United States,IT infrastructure and hosting,VC,2017
+21.039271950000003,USA,United States,IT infrastructure and hosting,VC,2018
+17.666310082524273,USA,United States,IT infrastructure and hosting,VC,2019
+17.297954870848706,USA,United States,IT infrastructure and hosting,VC,2020
+26.186399881856538,USA,United States,IT infrastructure and hosting,VC,2021
+18.8575893318872,USA,United States,IT infrastructure and hosting,VC,2022
+28.884293121651787,USA,United States,IT infrastructure and hosting,VC,2023
+64.2483209964476,USA,United States,IT infrastructure and hosting,VC,2024
+95.89467149504951,USA,United States,IT infrastructure and hosting,VC,2025
+8.48318760763889,OECD,OECD countries,IT infrastructure and hosting,VC,2012
+10.781133901960786,OECD,OECD countries,IT infrastructure and hosting,VC,2013
+13.917780489270386,OECD,OECD countries,IT infrastructure and hosting,VC,2014
+14.408652431906614,OECD,OECD countries,IT infrastructure and hosting,VC,2015
+8.963871233050847,OECD,OECD countries,IT infrastructure and hosting,VC,2016
+9.36427141318328,OECD,OECD countries,IT infrastructure and hosting,VC,2017
+13.821038132231404,OECD,OECD countries,IT infrastructure and hosting,VC,2018
+11.477844132425743,OECD,OECD countries,IT infrastructure and hosting,VC,2019
+11.01272587352941,OECD,OECD countries,IT infrastructure and hosting,VC,2020
+17.858315210946408,OECD,OECD countries,IT infrastructure and hosting,VC,2021
+14.413343656181016,OECD,OECD countries,IT infrastructure and hosting,VC,2022
+19.166020364749084,OECD,OECD countries,IT infrastructure and hosting,VC,2023
+41.902836208835346,OECD,OECD countries,IT infrastructure and hosting,VC,2024
+67.56010899443758,OECD,OECD countries,IT infrastructure and hosting,VC,2025
+8.264682739864865,GPAI,GPAI countries,IT infrastructure and hosting,VC,2012
+10.113648352941176,GPAI,GPAI countries,IT infrastructure and hosting,VC,2013
+13.536534954166665,GPAI,GPAI countries,IT infrastructure and hosting,VC,2014
+13.352845846289753,GPAI,GPAI countries,IT infrastructure and hosting,VC,2015
+7.908451335144928,GPAI,GPAI countries,IT infrastructure and hosting,VC,2016
+8.339674963276837,GPAI,GPAI countries,IT infrastructure and hosting,VC,2017
+12.531831960591132,GPAI,GPAI countries,IT infrastructure and hosting,VC,2018
+10.252156860934184,GPAI,GPAI countries,IT infrastructure and hosting,VC,2019
+10.088997989112228,GPAI,GPAI countries,IT infrastructure and hosting,VC,2020
+16.0778031195,GPAI,GPAI countries,IT infrastructure and hosting,VC,2021
+13.458846902173912,GPAI,GPAI countries,IT infrastructure and hosting,VC,2022
+17.659632557395145,GPAI,GPAI countries,IT infrastructure and hosting,VC,2023
+38.96666128571428,GPAI,GPAI countries,IT infrastructure and hosting,VC,2024
+61.64442844810268,GPAI,GPAI countries,IT infrastructure and hosting,VC,2025
+63.649153,AUT,Austria,IT infrastructure and hosting,VC,2015
+28.17642066666667,AUT,Austria,IT infrastructure and hosting,VC,2017
+8.353333333333333,AUT,Austria,IT infrastructure and hosting,VC,2019
+1.328054,AUT,Austria,IT infrastructure and hosting,VC,2020
+73.69517225,AUT,Austria,IT infrastructure and hosting,VC,2022
+8.710341999999999,AUT,Austria,IT infrastructure and hosting,VC,2023
+7.050545,AUT,Austria,IT infrastructure and hosting,VC,2024
+9.166717666666667,AUT,Austria,IT infrastructure and hosting,VC,2025
+4.5035014,CAN,Canada,IT infrastructure and hosting,VC,2012
+5.482913375,CAN,Canada,IT infrastructure and hosting,VC,2013
+5.482265000000001,CAN,Canada,IT infrastructure and hosting,VC,2014
+3.298067,CAN,Canada,IT infrastructure and hosting,VC,2015
+2.0012585,CAN,Canada,IT infrastructure and hosting,VC,2016
+11.536713863636363,CAN,Canada,IT infrastructure and hosting,VC,2017
+4.548738866666667,CAN,Canada,IT infrastructure and hosting,VC,2018
+13.709151566666668,CAN,Canada,IT infrastructure and hosting,VC,2019
+1.232631277777778,CAN,Canada,IT infrastructure and hosting,VC,2020
+5.7533217125,CAN,Canada,IT infrastructure and hosting,VC,2021
+11.329550060606062,CAN,Canada,IT infrastructure and hosting,VC,2022
+12.37477186111111,CAN,Canada,IT infrastructure and hosting,VC,2023
+56.14029204347826,CAN,Canada,IT infrastructure and hosting,VC,2024
+59.06195433333333,CAN,Canada,IT infrastructure and hosting,VC,2025
+4.013128399999999,FRA,France,IT infrastructure and hosting,VC,2012
+1.3150345714285714,FRA,France,IT infrastructure and hosting,VC,2013
+2.040944571428571,FRA,France,IT infrastructure and hosting,VC,2014
+3.8350823333333337,FRA,France,IT infrastructure and hosting,VC,2015
+1.197929,FRA,France,IT infrastructure and hosting,VC,2016
+0.6152258333333332,FRA,France,IT infrastructure and hosting,VC,2017
+2.495408846153846,FRA,France,IT infrastructure and hosting,VC,2018
+1.4967212105263157,FRA,France,IT infrastructure and hosting,VC,2019
+0.8705573863636363,FRA,France,IT infrastructure and hosting,VC,2020
+2.7315342222222223,FRA,France,IT infrastructure and hosting,VC,2021
+7.951396923076923,FRA,France,IT infrastructure and hosting,VC,2022
+15.728810571428571,FRA,France,IT infrastructure and hosting,VC,2023
+26.077594625000003,FRA,France,IT infrastructure and hosting,VC,2024
+96.3436069090909,FRA,France,IT infrastructure and hosting,VC,2025
+3.94,ISR,Israel,IT infrastructure and hosting,VC,2012
+2.1325000000000003,ISR,Israel,IT infrastructure and hosting,VC,2013
+7.909999999999999,ISR,Israel,IT infrastructure and hosting,VC,2014
+4.684615384615385,ISR,Israel,IT infrastructure and hosting,VC,2015
+8.235714285714286,ISR,Israel,IT infrastructure and hosting,VC,2016
+6.634615384615385,ISR,Israel,IT infrastructure and hosting,VC,2017
+8.200000000000001,ISR,Israel,IT infrastructure and hosting,VC,2018
+20.320833333333333,ISR,Israel,IT infrastructure and hosting,VC,2019
+7.3875,ISR,Israel,IT infrastructure and hosting,VC,2020
+23.32604733333333,ISR,Israel,IT infrastructure and hosting,VC,2021
+22.53939393939394,ISR,Israel,IT infrastructure and hosting,VC,2022
+11.826666666666666,ISR,Israel,IT infrastructure and hosting,VC,2023
+14.285714285714286,ISR,Israel,IT infrastructure and hosting,VC,2024
+13.688461538461537,ISR,Israel,IT infrastructure and hosting,VC,2025
+0.6476235,ESP,Spain,IT infrastructure and hosting,VC,2013
+0.268448,ESP,Spain,IT infrastructure and hosting,VC,2014
+0.80683275,ESP,Spain,IT infrastructure and hosting,VC,2015
+2.54125725,ESP,Spain,IT infrastructure and hosting,VC,2016
+2.08973075,ESP,Spain,IT infrastructure and hosting,VC,2017
+19.3129485,ESP,Spain,IT infrastructure and hosting,VC,2018
+23.804285333333336,ESP,Spain,IT infrastructure and hosting,VC,2019
+0.9773885,ESP,Spain,IT infrastructure and hosting,VC,2020
+2.1306093846153846,ESP,Spain,IT infrastructure and hosting,VC,2021
+7.896163529411765,ESP,Spain,IT infrastructure and hosting,VC,2022
+3.342144764705882,ESP,Spain,IT infrastructure and hosting,VC,2023
+11.3848095,ESP,Spain,IT infrastructure and hosting,VC,2024
+62.368503875,ESP,Spain,IT infrastructure and hosting,VC,2025
+3.5,CHE,Switzerland,IT infrastructure and hosting,VC,2012
+5.5,CHE,Switzerland,IT infrastructure and hosting,VC,2013
+8.75,CHE,Switzerland,IT infrastructure and hosting,VC,2014
+0.4519995,CHE,Switzerland,IT infrastructure and hosting,VC,2015
+21.641134,CHE,Switzerland,IT infrastructure and hosting,VC,2016
+7.1810485,CHE,Switzerland,IT infrastructure and hosting,VC,2017
+16.73207025,CHE,Switzerland,IT infrastructure and hosting,VC,2018
+3.251943184210526,CHE,Switzerland,IT infrastructure and hosting,VC,2019
+7.3612245,CHE,Switzerland,IT infrastructure and hosting,VC,2020
+14.615828340909092,CHE,Switzerland,IT infrastructure and hosting,VC,2021
+8.499711695652174,CHE,Switzerland,IT infrastructure and hosting,VC,2022
+3.3810409230769234,CHE,Switzerland,IT infrastructure and hosting,VC,2023
+5.920406107142858,CHE,Switzerland,IT infrastructure and hosting,VC,2024
+25.27923330769231,CHE,Switzerland,IT infrastructure and hosting,VC,2025

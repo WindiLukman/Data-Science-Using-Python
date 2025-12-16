@@ -1,0 +1,107 @@
+Average_deal,Country,Country_label,INDUSTRY,STAGE,Year
+1.18065675,CHN,China (People's Republic of),Consumer services,VC,2014
+4.646741666666667,CHN,China (People's Republic of),Consumer services,VC,2015
+16.8189647,CHN,China (People's Republic of),Consumer services,VC,2016
+22.261284500000002,CHN,China (People's Republic of),Consumer services,VC,2017
+85.7837298,CHN,China (People's Republic of),Consumer services,VC,2018
+285.3888745,CHN,China (People's Republic of),Consumer services,VC,2019
+,CHN,China (People's Republic of),Consumer services,VC,2020
+126.8929647,CHN,China (People's Republic of),Consumer services,VC,2021
+9.7051155,CHN,China (People's Republic of),Consumer services,VC,2022
+25.107754800000002,CHN,China (People's Republic of),Consumer services,VC,2023
+19.997505,CHN,China (People's Republic of),Consumer services,VC,2024
+17.149352999999998,CHN,China (People's Republic of),Consumer services,VC,2025
+0.236268,IND,India,Consumer services,VC,2014
+2.47488925,IND,India,Consumer services,VC,2015
+2.68976975,IND,India,Consumer services,VC,2016
+0.2927595,IND,India,Consumer services,VC,2017
+10.5697635,IND,India,Consumer services,VC,2018
+26.782648,IND,India,Consumer services,VC,2019
+0.357056,IND,India,Consumer services,VC,2020
+1.2777175,IND,India,Consumer services,VC,2021
+5.6739182,IND,India,Consumer services,VC,2022
+100,IND,India,Consumer services,VC,2024
+27.036576,IND,India,Consumer services,VC,2025
+0.79,USA,United States,Consumer services,VC,2012
+0.2,USA,United States,Consumer services,VC,2013
+1.475,USA,United States,Consumer services,VC,2014
+4.25,USA,United States,Consumer services,VC,2015
+3,USA,United States,Consumer services,VC,2016
+3.4124999999999996,USA,United States,Consumer services,VC,2017
+7.92,USA,United States,Consumer services,VC,2018
+6.3,USA,United States,Consumer services,VC,2019
+8.6924995,USA,United States,Consumer services,VC,2020
+7.172222222222222,USA,United States,Consumer services,VC,2021
+7.81923076923077,USA,United States,Consumer services,VC,2022
+31,USA,United States,Consumer services,VC,2023
+11.708332833333335,USA,United States,Consumer services,VC,2024
+8.1599994,USA,United States,Consumer services,VC,2025
+0.672667,GPAI,GPAI countries,Consumer services,VC,2012
+0.235745,GPAI,GPAI countries,Consumer services,VC,2013
+1.0620893333333334,GPAI,GPAI countries,Consumer services,VC,2014
+3.2012664615384616,GPAI,GPAI countries,Consumer services,VC,2015
+2.5460363750000004,GPAI,GPAI countries,Consumer services,VC,2016
+1.716042090909091,GPAI,GPAI countries,Consumer services,VC,2017
+6.904724555555556,GPAI,GPAI countries,Consumer services,VC,2018
+7.161322433333334,GPAI,GPAI countries,Consumer services,VC,2019
+3.490930676470588,GPAI,GPAI countries,Consumer services,VC,2020
+2.974081825,GPAI,GPAI countries,Consumer services,VC,2021
+5.189838025,GPAI,GPAI countries,Consumer services,VC,2022
+9.850283500000002,GPAI,GPAI countries,Consumer services,VC,2023
+13.2705602,GPAI,GPAI countries,Consumer services,VC,2024
+9.22033709090909,GPAI,GPAI countries,Consumer services,VC,2025
+0.672667,OECD,OECD countries,Consumer services,VC,2012
+0.235745,OECD,OECD countries,Consumer services,VC,2013
+1.475,OECD,OECD countries,Consumer services,VC,2014
+3.524100777777778,OECD,OECD countries,Consumer services,VC,2015
+2.4741696875000003,OECD,OECD countries,Consumer services,VC,2016
+2.032327111111111,OECD,OECD countries,Consumer services,VC,2017
+5.857570571428572,OECD,OECD countries,Consumer services,VC,2018
+4.142656961538462,OECD,OECD countries,Consumer services,VC,2019
+4.137019392857143,OECD,OECD countries,Consumer services,VC,2020
+3.16256675,OECD,OECD countries,Consumer services,VC,2021
+5.194453176470589,OECD,OECD countries,Consumer services,VC,2022
+9.850283500000002,OECD,OECD countries,Consumer services,VC,2023
+8.705852842105264,OECD,OECD countries,Consumer services,VC,2024
+5.261172888888889,OECD,OECD countries,Consumer services,VC,2025
+3.15,ISR,Israel,Consumer services,VC,2016
+0.15,ISR,Israel,Consumer services,VC,2019
+3.5,ISR,Israel,Consumer services,VC,2021
+14,ISR,Israel,Consumer services,VC,2022
+31,ISR,Israel,Consumer services,VC,2024
+0.438001,KOR,Korea,Consumer services,VC,2012
+0.27149,KOR,Korea,Consumer services,VC,2013
+3.316907,KOR,Korea,Consumer services,VC,2015
+7.739385,KOR,Korea,Consumer services,VC,2016
+0.6679360000000001,KOR,Korea,Consumer services,VC,2017
+0.82155,KOR,Korea,Consumer services,VC,2018
+1.96440375,KOR,Korea,Consumer services,VC,2019
+1.6994265,KOR,Korea,Consumer services,VC,2020
+2.466451423076923,KOR,Korea,Consumer services,VC,2021
+4.888960772727272,KOR,Korea,Consumer services,VC,2022
+1.11371575,KOR,Korea,Consumer services,VC,2023
+5.749642333333333,KOR,Korea,Consumer services,VC,2024
+1.823251,KOR,Korea,Consumer services,VC,2025
+0.5267781666666667,EU27,EU27,Consumer services,VC,2016
+1.637136,EU27,EU27,Consumer services,VC,2017
+0.581444,EU27,EU27,Consumer services,VC,2018
+6.970864,EU27,EU27,Consumer services,VC,2019
+1.2898633,EU27,EU27,Consumer services,VC,2020
+1.2683426111111111,EU27,EU27,Consumer services,VC,2021
+0.755219125,EU27,EU27,Consumer services,VC,2022
+1.5579906,EU27,EU27,Consumer services,VC,2023
+1.3817715,EU27,EU27,Consumer services,VC,2024
+1.8857635,EU27,EU27,Consumer services,VC,2025
+,EGY,Egypt,Consumer services,VC,2012
+1.5,EGY,Egypt,Consumer services,VC,2017
+0.3,EGY,Egypt,Consumer services,VC,2019
+8,EGY,Egypt,Consumer services,VC,2020
+1.4165335,EGY,Egypt,Consumer services,VC,2021
+5.55,EGY,Egypt,Consumer services,VC,2022
+1.823638,GBR,United Kingdom,Consumer services,VC,2016
+1.7524345000000001,GBR,United Kingdom,Consumer services,VC,2019
+4.433368000000001,GBR,United Kingdom,Consumer services,VC,2020
+0.58086275,GBR,United Kingdom,Consumer services,VC,2021
+0.6086986666666666,GBR,United Kingdom,Consumer services,VC,2022
+5.71434,GBR,United Kingdom,Consumer services,VC,2024
+0.955781,GBR,United Kingdom,Consumer services,VC,2025

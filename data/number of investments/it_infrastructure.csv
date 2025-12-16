@@ -1,0 +1,141 @@
+Country,Country_label,Deals,INDUSTRY,STAGE,Year
+GPAI,GPAI countries,151,IT infrastructure and hosting,VC,2012
+GPAI,GPAI countries,224,IT infrastructure and hosting,VC,2013
+GPAI,GPAI countries,245,IT infrastructure and hosting,VC,2014
+GPAI,GPAI countries,288,IT infrastructure and hosting,VC,2015
+GPAI,GPAI countries,281,IT infrastructure and hosting,VC,2016
+GPAI,GPAI countries,367,IT infrastructure and hosting,VC,2017
+GPAI,GPAI countries,422,IT infrastructure and hosting,VC,2018
+GPAI,GPAI countries,495,IT infrastructure and hosting,VC,2019
+GPAI,GPAI countries,618,IT infrastructure and hosting,VC,2020
+GPAI,GPAI countries,1030,IT infrastructure and hosting,VC,2021
+GPAI,GPAI countries,1031,IT infrastructure and hosting,VC,2022
+GPAI,GPAI countries,940,IT infrastructure and hosting,VC,2023
+GPAI,GPAI countries,1136,IT infrastructure and hosting,VC,2024
+GPAI,GPAI countries,941,IT infrastructure and hosting,VC,2025
+OECD,OECD countries,147,IT infrastructure and hosting,VC,2012
+OECD,OECD countries,207,IT infrastructure and hosting,VC,2013
+OECD,OECD countries,237,IT infrastructure and hosting,VC,2014
+OECD,OECD countries,262,IT infrastructure and hosting,VC,2015
+OECD,OECD countries,241,IT infrastructure and hosting,VC,2016
+OECD,OECD countries,324,IT infrastructure and hosting,VC,2017
+OECD,OECD countries,378,IT infrastructure and hosting,VC,2018
+OECD,OECD countries,428,IT infrastructure and hosting,VC,2019
+OECD,OECD countries,531,IT infrastructure and hosting,VC,2020
+OECD,OECD countries,906,IT infrastructure and hosting,VC,2021
+OECD,OECD countries,923,IT infrastructure and hosting,VC,2022
+OECD,OECD countries,850,IT infrastructure and hosting,VC,2023
+OECD,OECD countries,1047,IT infrastructure and hosting,VC,2024
+OECD,OECD countries,853,IT infrastructure and hosting,VC,2025
+USA,United States,108,IT infrastructure and hosting,VC,2012
+USA,United States,149,IT infrastructure and hosting,VC,2013
+USA,United States,171,IT infrastructure and hosting,VC,2014
+USA,United States,194,IT infrastructure and hosting,VC,2015
+USA,United States,160,IT infrastructure and hosting,VC,2016
+USA,United States,176,IT infrastructure and hosting,VC,2017
+USA,United States,200,IT infrastructure and hosting,VC,2018
+USA,United States,206,IT infrastructure and hosting,VC,2019
+USA,United States,272,IT infrastructure and hosting,VC,2020
+USA,United States,474,IT infrastructure and hosting,VC,2021
+USA,United States,461,IT infrastructure and hosting,VC,2022
+USA,United States,448,IT infrastructure and hosting,VC,2023
+USA,United States,563,IT infrastructure and hosting,VC,2024
+USA,United States,517,IT infrastructure and hosting,VC,2025
+EU27,EU27,18,IT infrastructure and hosting,VC,2012
+EU27,EU27,28,IT infrastructure and hosting,VC,2013
+EU27,EU27,28,IT infrastructure and hosting,VC,2014
+EU27,EU27,20,IT infrastructure and hosting,VC,2015
+EU27,EU27,32,IT infrastructure and hosting,VC,2016
+EU27,EU27,47,IT infrastructure and hosting,VC,2017
+EU27,EU27,48,IT infrastructure and hosting,VC,2018
+EU27,EU27,61,IT infrastructure and hosting,VC,2019
+EU27,EU27,82,IT infrastructure and hosting,VC,2020
+EU27,EU27,163,IT infrastructure and hosting,VC,2021
+EU27,EU27,148,IT infrastructure and hosting,VC,2022
+EU27,EU27,161,IT infrastructure and hosting,VC,2023
+EU27,EU27,187,IT infrastructure and hosting,VC,2024
+EU27,EU27,147,IT infrastructure and hosting,VC,2025
+CHN,China (People's Republic of),13,IT infrastructure and hosting,VC,2012
+CHN,China (People's Republic of),12,IT infrastructure and hosting,VC,2013
+CHN,China (People's Republic of),33,IT infrastructure and hosting,VC,2014
+CHN,China (People's Republic of),56,IT infrastructure and hosting,VC,2015
+CHN,China (People's Republic of),59,IT infrastructure and hosting,VC,2016
+CHN,China (People's Republic of),62,IT infrastructure and hosting,VC,2017
+CHN,China (People's Republic of),71,IT infrastructure and hosting,VC,2018
+CHN,China (People's Republic of),60,IT infrastructure and hosting,VC,2019
+CHN,China (People's Republic of),64,IT infrastructure and hosting,VC,2020
+CHN,China (People's Republic of),129,IT infrastructure and hosting,VC,2021
+CHN,China (People's Republic of),119,IT infrastructure and hosting,VC,2022
+CHN,China (People's Republic of),144,IT infrastructure and hosting,VC,2023
+CHN,China (People's Republic of),127,IT infrastructure and hosting,VC,2024
+CHN,China (People's Republic of),195,IT infrastructure and hosting,VC,2025
+KOR,Korea,1,IT infrastructure and hosting,VC,2012
+KOR,Korea,3,IT infrastructure and hosting,VC,2013
+KOR,Korea,7,IT infrastructure and hosting,VC,2014
+KOR,Korea,6,IT infrastructure and hosting,VC,2015
+KOR,Korea,5,IT infrastructure and hosting,VC,2016
+KOR,Korea,23,IT infrastructure and hosting,VC,2017
+KOR,Korea,43,IT infrastructure and hosting,VC,2018
+KOR,Korea,41,IT infrastructure and hosting,VC,2019
+KOR,Korea,58,IT infrastructure and hosting,VC,2020
+KOR,Korea,60,IT infrastructure and hosting,VC,2021
+KOR,Korea,83,IT infrastructure and hosting,VC,2022
+KOR,Korea,77,IT infrastructure and hosting,VC,2023
+KOR,Korea,78,IT infrastructure and hosting,VC,2024
+KOR,Korea,38,IT infrastructure and hosting,VC,2025
+IND,India,3,IT infrastructure and hosting,VC,2012
+IND,India,13,IT infrastructure and hosting,VC,2013
+IND,India,6,IT infrastructure and hosting,VC,2014
+IND,India,22,IT infrastructure and hosting,VC,2015
+IND,India,28,IT infrastructure and hosting,VC,2016
+IND,India,27,IT infrastructure and hosting,VC,2017
+IND,India,28,IT infrastructure and hosting,VC,2018
+IND,India,31,IT infrastructure and hosting,VC,2019
+IND,India,46,IT infrastructure and hosting,VC,2020
+IND,India,65,IT infrastructure and hosting,VC,2021
+IND,India,61,IT infrastructure and hosting,VC,2022
+IND,India,52,IT infrastructure and hosting,VC,2023
+IND,India,50,IT infrastructure and hosting,VC,2024
+IND,India,56,IT infrastructure and hosting,VC,2025
+GBR,United Kingdom,7,IT infrastructure and hosting,VC,2012
+GBR,United Kingdom,12,IT infrastructure and hosting,VC,2013
+GBR,United Kingdom,9,IT infrastructure and hosting,VC,2014
+GBR,United Kingdom,10,IT infrastructure and hosting,VC,2015
+GBR,United Kingdom,10,IT infrastructure and hosting,VC,2016
+GBR,United Kingdom,14,IT infrastructure and hosting,VC,2017
+GBR,United Kingdom,20,IT infrastructure and hosting,VC,2018
+GBR,United Kingdom,25,IT infrastructure and hosting,VC,2019
+GBR,United Kingdom,30,IT infrastructure and hosting,VC,2020
+GBR,United Kingdom,63,IT infrastructure and hosting,VC,2021
+GBR,United Kingdom,64,IT infrastructure and hosting,VC,2022
+GBR,United Kingdom,49,IT infrastructure and hosting,VC,2023
+GBR,United Kingdom,73,IT infrastructure and hosting,VC,2024
+GBR,United Kingdom,62,IT infrastructure and hosting,VC,2025
+DEU,Germany,4,IT infrastructure and hosting,VC,2012
+DEU,Germany,5,IT infrastructure and hosting,VC,2013
+DEU,Germany,7,IT infrastructure and hosting,VC,2014
+DEU,Germany,6,IT infrastructure and hosting,VC,2015
+DEU,Germany,4,IT infrastructure and hosting,VC,2016
+DEU,Germany,4,IT infrastructure and hosting,VC,2017
+DEU,Germany,12,IT infrastructure and hosting,VC,2018
+DEU,Germany,6,IT infrastructure and hosting,VC,2019
+DEU,Germany,14,IT infrastructure and hosting,VC,2020
+DEU,Germany,38,IT infrastructure and hosting,VC,2021
+DEU,Germany,42,IT infrastructure and hosting,VC,2022
+DEU,Germany,43,IT infrastructure and hosting,VC,2023
+DEU,Germany,50,IT infrastructure and hosting,VC,2024
+DEU,Germany,30,IT infrastructure and hosting,VC,2025
+FRA,France,5,IT infrastructure and hosting,VC,2012
+FRA,France,7,IT infrastructure and hosting,VC,2013
+FRA,France,7,IT infrastructure and hosting,VC,2014
+FRA,France,4,IT infrastructure and hosting,VC,2015
+FRA,France,8,IT infrastructure and hosting,VC,2016
+FRA,France,16,IT infrastructure and hosting,VC,2017
+FRA,France,13,IT infrastructure and hosting,VC,2018
+FRA,France,19,IT infrastructure and hosting,VC,2019
+FRA,France,22,IT infrastructure and hosting,VC,2020
+FRA,France,36,IT infrastructure and hosting,VC,2021
+FRA,France,26,IT infrastructure and hosting,VC,2022
+FRA,France,42,IT infrastructure and hosting,VC,2023
+FRA,France,36,IT infrastructure and hosting,VC,2024
+FRA,France,22,IT infrastructure and hosting,VC,2025

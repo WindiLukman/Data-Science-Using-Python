@@ -1,0 +1,124 @@
+Country,Country_label,Deals,INDUSTRY,STAGE,Year
+GPAI,GPAI countries,11,Travel, leisure and hospitality,VC,2012
+GPAI,GPAI countries,12,Travel, leisure and hospitality,VC,2013
+GPAI,GPAI countries,13,Travel, leisure and hospitality,VC,2014
+GPAI,GPAI countries,23,Travel, leisure and hospitality,VC,2015
+GPAI,GPAI countries,27,Travel, leisure and hospitality,VC,2016
+GPAI,GPAI countries,22,Travel, leisure and hospitality,VC,2017
+GPAI,GPAI countries,33,Travel, leisure and hospitality,VC,2018
+GPAI,GPAI countries,35,Travel, leisure and hospitality,VC,2019
+GPAI,GPAI countries,38,Travel, leisure and hospitality,VC,2020
+GPAI,GPAI countries,59,Travel, leisure and hospitality,VC,2021
+GPAI,GPAI countries,76,Travel, leisure and hospitality,VC,2022
+GPAI,GPAI countries,67,Travel, leisure and hospitality,VC,2023
+GPAI,GPAI countries,46,Travel, leisure and hospitality,VC,2024
+GPAI,GPAI countries,47,Travel, leisure and hospitality,VC,2025
+OECD,OECD countries,9,Travel, leisure and hospitality,VC,2012
+OECD,OECD countries,10,Travel, leisure and hospitality,VC,2013
+OECD,OECD countries,13,Travel, leisure and hospitality,VC,2014
+OECD,OECD countries,17,Travel, leisure and hospitality,VC,2015
+OECD,OECD countries,21,Travel, leisure and hospitality,VC,2016
+OECD,OECD countries,15,Travel, leisure and hospitality,VC,2017
+OECD,OECD countries,26,Travel, leisure and hospitality,VC,2018
+OECD,OECD countries,29,Travel, leisure and hospitality,VC,2019
+OECD,OECD countries,34,Travel, leisure and hospitality,VC,2020
+OECD,OECD countries,49,Travel, leisure and hospitality,VC,2021
+OECD,OECD countries,64,Travel, leisure and hospitality,VC,2022
+OECD,OECD countries,57,Travel, leisure and hospitality,VC,2023
+OECD,OECD countries,35,Travel, leisure and hospitality,VC,2024
+OECD,OECD countries,41,Travel, leisure and hospitality,VC,2025
+USA,United States,6,Travel, leisure and hospitality,VC,2012
+USA,United States,5,Travel, leisure and hospitality,VC,2013
+USA,United States,6,Travel, leisure and hospitality,VC,2014
+USA,United States,11,Travel, leisure and hospitality,VC,2015
+USA,United States,8,Travel, leisure and hospitality,VC,2016
+USA,United States,6,Travel, leisure and hospitality,VC,2017
+USA,United States,11,Travel, leisure and hospitality,VC,2018
+USA,United States,13,Travel, leisure and hospitality,VC,2019
+USA,United States,10,Travel, leisure and hospitality,VC,2020
+USA,United States,16,Travel, leisure and hospitality,VC,2021
+USA,United States,27,Travel, leisure and hospitality,VC,2022
+USA,United States,20,Travel, leisure and hospitality,VC,2023
+USA,United States,14,Travel, leisure and hospitality,VC,2024
+USA,United States,20,Travel, leisure and hospitality,VC,2025
+CHN,China (People's Republic of),4,Travel, leisure and hospitality,VC,2013
+CHN,China (People's Republic of),5,Travel, leisure and hospitality,VC,2014
+CHN,China (People's Republic of),15,Travel, leisure and hospitality,VC,2015
+CHN,China (People's Republic of),19,Travel, leisure and hospitality,VC,2016
+CHN,China (People's Republic of),14,Travel, leisure and hospitality,VC,2017
+CHN,China (People's Republic of),13,Travel, leisure and hospitality,VC,2018
+CHN,China (People's Republic of),11,Travel, leisure and hospitality,VC,2019
+CHN,China (People's Republic of),8,Travel, leisure and hospitality,VC,2020
+CHN,China (People's Republic of),15,Travel, leisure and hospitality,VC,2021
+CHN,China (People's Republic of),12,Travel, leisure and hospitality,VC,2022
+CHN,China (People's Republic of),10,Travel, leisure and hospitality,VC,2023
+CHN,China (People's Republic of),7,Travel, leisure and hospitality,VC,2024
+CHN,China (People's Republic of),9,Travel, leisure and hospitality,VC,2025
+EU27,EU27,1,Travel, leisure and hospitality,VC,2012
+EU27,EU27,3,Travel, leisure and hospitality,VC,2013
+EU27,EU27,5,Travel, leisure and hospitality,VC,2014
+EU27,EU27,6,Travel, leisure and hospitality,VC,2015
+EU27,EU27,6,Travel, leisure and hospitality,VC,2016
+EU27,EU27,5,Travel, leisure and hospitality,VC,2017
+EU27,EU27,9,Travel, leisure and hospitality,VC,2018
+EU27,EU27,5,Travel, leisure and hospitality,VC,2019
+EU27,EU27,5,Travel, leisure and hospitality,VC,2020
+EU27,EU27,10,Travel, leisure and hospitality,VC,2021
+EU27,EU27,14,Travel, leisure and hospitality,VC,2022
+EU27,EU27,10,Travel, leisure and hospitality,VC,2023
+EU27,EU27,8,Travel, leisure and hospitality,VC,2024
+EU27,EU27,6,Travel, leisure and hospitality,VC,2025
+IND,India,2,Travel, leisure and hospitality,VC,2012
+IND,India,6,Travel, leisure and hospitality,VC,2015
+IND,India,4,Travel, leisure and hospitality,VC,2016
+IND,India,6,Travel, leisure and hospitality,VC,2017
+IND,India,4,Travel, leisure and hospitality,VC,2018
+IND,India,5,Travel, leisure and hospitality,VC,2019
+IND,India,3,Travel, leisure and hospitality,VC,2020
+IND,India,9,Travel, leisure and hospitality,VC,2021
+IND,India,8,Travel, leisure and hospitality,VC,2022
+IND,India,9,Travel, leisure and hospitality,VC,2023
+IND,India,7,Travel, leisure and hospitality,VC,2024
+IND,India,6,Travel, leisure and hospitality,VC,2025
+KOR,Korea,1,Travel, leisure and hospitality,VC,2016
+KOR,Korea,1,Travel, leisure and hospitality,VC,2017
+KOR,Korea,2,Travel, leisure and hospitality,VC,2019
+KOR,Korea,2,Travel, leisure and hospitality,VC,2020
+KOR,Korea,5,Travel, leisure and hospitality,VC,2021
+KOR,Korea,7,Travel, leisure and hospitality,VC,2022
+KOR,Korea,14,Travel, leisure and hospitality,VC,2023
+KOR,Korea,3,Travel, leisure and hospitality,VC,2024
+KOR,Korea,3,Travel, leisure and hospitality,VC,2025
+GBR,United Kingdom,1,Travel, leisure and hospitality,VC,2014
+GBR,United Kingdom,3,Travel, leisure and hospitality,VC,2016
+GBR,United Kingdom,1,Travel, leisure and hospitality,VC,2017
+GBR,United Kingdom,1,Travel, leisure and hospitality,VC,2018
+GBR,United Kingdom,3,Travel, leisure and hospitality,VC,2019
+GBR,United Kingdom,3,Travel, leisure and hospitality,VC,2020
+GBR,United Kingdom,5,Travel, leisure and hospitality,VC,2021
+GBR,United Kingdom,4,Travel, leisure and hospitality,VC,2022
+GBR,United Kingdom,3,Travel, leisure and hospitality,VC,2023
+GBR,United Kingdom,4,Travel, leisure and hospitality,VC,2024
+GBR,United Kingdom,9,Travel, leisure and hospitality,VC,2025
+ESP,Spain,1,Travel, leisure and hospitality,VC,2012
+ESP,Spain,1,Travel, leisure and hospitality,VC,2013
+ESP,Spain,1,Travel, leisure and hospitality,VC,2014
+ESP,Spain,2,Travel, leisure and hospitality,VC,2015
+JPN,Japan,1,Travel, leisure and hospitality,VC,2016
+ESP,Spain,2,Travel, leisure and hospitality,VC,2016
+ESP,Spain,1,Travel, leisure and hospitality,VC,2017
+JPN,Japan,2,Travel, leisure and hospitality,VC,2018
+ESP,Spain,1,Travel, leisure and hospitality,VC,2018
+JPN,Japan,3,Travel, leisure and hospitality,VC,2019
+JPN,Japan,5,Travel, leisure and hospitality,VC,2020
+ESP,Spain,1,Travel, leisure and hospitality,VC,2020
+JPN,Japan,3,Travel, leisure and hospitality,VC,2021
+ESP,Spain,3,Travel, leisure and hospitality,VC,2021
+JPN,Japan,4,Travel, leisure and hospitality,VC,2022
+ESP,Spain,6,Travel, leisure and hospitality,VC,2022
+JPN,Japan,2,Travel, leisure and hospitality,VC,2023
+ESP,Spain,4,Travel, leisure and hospitality,VC,2023
+JPN,Japan,3,Travel, leisure and hospitality,VC,2024
+ESP,Spain,1,Travel, leisure and hospitality,VC,2024
+ESP,Spain,1,Travel, leisure and hospitality,VC,2025
+JPN,Japan,2,Travel, leisure and hospitality,VC,2025

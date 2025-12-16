@@ -1,0 +1,122 @@
+Country,Country_label,Deals,INDUSTRY,STAGE,Year
+GPAI,GPAI countries,6,Agriculture,VC,2012
+GPAI,GPAI countries,13,Agriculture,VC,2013
+GPAI,GPAI countries,10,Agriculture,VC,2014
+GPAI,GPAI countries,20,Agriculture,VC,2015
+GPAI,GPAI countries,25,Agriculture,VC,2016
+GPAI,GPAI countries,37,Agriculture,VC,2017
+GPAI,GPAI countries,49,Agriculture,VC,2018
+GPAI,GPAI countries,65,Agriculture,VC,2019
+GPAI,GPAI countries,67,Agriculture,VC,2020
+GPAI,GPAI countries,105,Agriculture,VC,2021
+GPAI,GPAI countries,94,Agriculture,VC,2022
+GPAI,GPAI countries,81,Agriculture,VC,2023
+GPAI,GPAI countries,74,Agriculture,VC,2024
+GPAI,GPAI countries,45,Agriculture,VC,2025
+OECD,OECD countries,6,Agriculture,VC,2012
+OECD,OECD countries,13,Agriculture,VC,2013
+OECD,OECD countries,10,Agriculture,VC,2014
+OECD,OECD countries,19,Agriculture,VC,2015
+OECD,OECD countries,22,Agriculture,VC,2016
+OECD,OECD countries,33,Agriculture,VC,2017
+OECD,OECD countries,39,Agriculture,VC,2018
+OECD,OECD countries,54,Agriculture,VC,2019
+OECD,OECD countries,56,Agriculture,VC,2020
+OECD,OECD countries,82,Agriculture,VC,2021
+OECD,OECD countries,78,Agriculture,VC,2022
+OECD,OECD countries,72,Agriculture,VC,2023
+OECD,OECD countries,61,Agriculture,VC,2024
+OECD,OECD countries,39,Agriculture,VC,2025
+USA,United States,3,Agriculture,VC,2012
+USA,United States,8,Agriculture,VC,2013
+USA,United States,8,Agriculture,VC,2014
+USA,United States,11,Agriculture,VC,2015
+USA,United States,11,Agriculture,VC,2016
+USA,United States,20,Agriculture,VC,2017
+USA,United States,20,Agriculture,VC,2018
+USA,United States,21,Agriculture,VC,2019
+USA,United States,24,Agriculture,VC,2020
+USA,United States,30,Agriculture,VC,2021
+USA,United States,25,Agriculture,VC,2022
+USA,United States,19,Agriculture,VC,2023
+USA,United States,14,Agriculture,VC,2024
+USA,United States,12,Agriculture,VC,2025
+EU27,EU27,1,Agriculture,VC,2012
+EU27,EU27,2,Agriculture,VC,2013
+EU27,EU27,2,Agriculture,VC,2016
+EU27,EU27,3,Agriculture,VC,2017
+EU27,EU27,6,Agriculture,VC,2018
+EU27,EU27,5,Agriculture,VC,2019
+EU27,EU27,5,Agriculture,VC,2020
+EU27,EU27,10,Agriculture,VC,2021
+EU27,EU27,11,Agriculture,VC,2022
+EU27,EU27,12,Agriculture,VC,2023
+EU27,EU27,16,Agriculture,VC,2024
+EU27,EU27,5,Agriculture,VC,2025
+CHN,China (People's Republic of),1,Agriculture,VC,2014
+CHN,China (People's Republic of),2,Agriculture,VC,2015
+CHN,China (People's Republic of),3,Agriculture,VC,2016
+CHN,China (People's Republic of),2,Agriculture,VC,2017
+CHN,China (People's Republic of),1,Agriculture,VC,2018
+CHN,China (People's Republic of),6,Agriculture,VC,2019
+CHN,China (People's Republic of),7,Agriculture,VC,2020
+CHN,China (People's Republic of),10,Agriculture,VC,2021
+CHN,China (People's Republic of),11,Agriculture,VC,2022
+CHN,China (People's Republic of),12,Agriculture,VC,2023
+CHN,China (People's Republic of),7,Agriculture,VC,2024
+CHN,China (People's Republic of),11,Agriculture,VC,2025
+IND,India,1,Agriculture,VC,2015
+IND,India,2,Agriculture,VC,2016
+IND,India,3,Agriculture,VC,2017
+IND,India,4,Agriculture,VC,2018
+IND,India,9,Agriculture,VC,2019
+IND,India,9,Agriculture,VC,2020
+IND,India,13,Agriculture,VC,2021
+IND,India,10,Agriculture,VC,2022
+IND,India,4,Agriculture,VC,2023
+IND,India,9,Agriculture,VC,2024
+IND,India,4,Agriculture,VC,2025
+CAN,Canada,1,Agriculture,VC,2012
+CAN,Canada,2,Agriculture,VC,2013
+CAN,Canada,1,Agriculture,VC,2015
+CAN,Canada,4,Agriculture,VC,2016
+CAN,Canada,3,Agriculture,VC,2017
+CAN,Canada,2,Agriculture,VC,2018
+CAN,Canada,6,Agriculture,VC,2019
+CAN,Canada,4,Agriculture,VC,2020
+CAN,Canada,13,Agriculture,VC,2021
+CAN,Canada,7,Agriculture,VC,2022
+CAN,Canada,12,Agriculture,VC,2023
+CAN,Canada,5,Agriculture,VC,2024
+CAN,Canada,2,Agriculture,VC,2025
+JPN,Japan,1,Agriculture,VC,2015
+JPN,Japan,2,Agriculture,VC,2017
+JPN,Japan,1,Agriculture,VC,2018
+JPN,Japan,6,Agriculture,VC,2019
+JPN,Japan,6,Agriculture,VC,2020
+JPN,Japan,3,Agriculture,VC,2021
+JPN,Japan,7,Agriculture,VC,2022
+JPN,Japan,5,Agriculture,VC,2023
+JPN,Japan,9,Agriculture,VC,2024
+JPN,Japan,6,Agriculture,VC,2025
+GBR,United Kingdom,1,Agriculture,VC,2017
+GBR,United Kingdom,3,Agriculture,VC,2018
+GBR,United Kingdom,6,Agriculture,VC,2019
+GBR,United Kingdom,7,Agriculture,VC,2020
+GBR,United Kingdom,9,Agriculture,VC,2021
+GBR,United Kingdom,6,Agriculture,VC,2022
+GBR,United Kingdom,5,Agriculture,VC,2023
+GBR,United Kingdom,4,Agriculture,VC,2024
+GBR,United Kingdom,4,Agriculture,VC,2025
+FRA,France,1,Agriculture,VC,2012
+FRA,France,1,Agriculture,VC,2013
+FRA,France,2,Agriculture,VC,2016
+FRA,France,2,Agriculture,VC,2017
+FRA,France,4,Agriculture,VC,2018
+FRA,France,3,Agriculture,VC,2019
+FRA,France,3,Agriculture,VC,2020
+FRA,France,7,Agriculture,VC,2021
+FRA,France,6,Agriculture,VC,2022
+FRA,France,3,Agriculture,VC,2023
+FRA,France,4,Agriculture,VC,2024
+FRA,France,3,Agriculture,VC,2025

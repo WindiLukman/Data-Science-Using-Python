@@ -1,0 +1,124 @@
+Country,Country_label,INDUSTRY,STAGE,Sum_of_deals,Year
+GPAI,GPAI countries,Mobility and autonomous vehicles,VC,194.280686,2012
+GPAI,GPAI countries,Mobility and autonomous vehicles,VC,394.38424050000003,2013
+GPAI,GPAI countries,Mobility and autonomous vehicles,VC,4560.0594040000005,2014
+GPAI,GPAI countries,Mobility and autonomous vehicles,VC,5008.049098,2015
+GPAI,GPAI countries,Mobility and autonomous vehicles,VC,5317.98644,2016
+GPAI,GPAI countries,Mobility and autonomous vehicles,VC,5327.72034,2017
+GPAI,GPAI countries,Mobility and autonomous vehicles,VC,9015.858504,2018
+GPAI,GPAI countries,Mobility and autonomous vehicles,VC,9698.390082,2019
+GPAI,GPAI countries,Mobility and autonomous vehicles,VC,12079.816946500001,2020
+GPAI,GPAI countries,Mobility and autonomous vehicles,VC,23819.2505385,2021
+GPAI,GPAI countries,Mobility and autonomous vehicles,VC,6026.151056,2022
+GPAI,GPAI countries,Mobility and autonomous vehicles,VC,4232.0056055000005,2023
+GPAI,GPAI countries,Mobility and autonomous vehicles,VC,8724.725202,2024
+GPAI,GPAI countries,Mobility and autonomous vehicles,VC,2748.876883,2025
+OECD,OECD countries,Mobility and autonomous vehicles,VC,187.72434800000002,2012
+OECD,OECD countries,Mobility and autonomous vehicles,VC,394.38424050000003,2013
+OECD,OECD countries,Mobility and autonomous vehicles,VC,4560.0594040000005,2014
+OECD,OECD countries,Mobility and autonomous vehicles,VC,5003.946901,2015
+OECD,OECD countries,Mobility and autonomous vehicles,VC,5304.39401,2016
+OECD,OECD countries,Mobility and autonomous vehicles,VC,5314.342932,2017
+OECD,OECD countries,Mobility and autonomous vehicles,VC,8987.7351,2018
+OECD,OECD countries,Mobility and autonomous vehicles,VC,9649.691237,2019
+OECD,OECD countries,Mobility and autonomous vehicles,VC,11992.498241,2020
+OECD,OECD countries,Mobility and autonomous vehicles,VC,23610.637439,2021
+OECD,OECD countries,Mobility and autonomous vehicles,VC,5706.3579565,2022
+OECD,OECD countries,Mobility and autonomous vehicles,VC,3939.5538525,2023
+OECD,OECD countries,Mobility and autonomous vehicles,VC,8532.958113,2024
+OECD,OECD countries,Mobility and autonomous vehicles,VC,2545.262878,2025
+USA,United States,Mobility and autonomous vehicles,VC,100.61,2012
+USA,United States,Mobility and autonomous vehicles,VC,386.26,2013
+USA,United States,Mobility and autonomous vehicles,VC,4545.7,2014
+USA,United States,Mobility and autonomous vehicles,VC,4980.770897,2015
+USA,United States,Mobility and autonomous vehicles,VC,5246.100853,2016
+USA,United States,Mobility and autonomous vehicles,VC,4753.893389,2017
+USA,United States,Mobility and autonomous vehicles,VC,8753.947212,2018
+USA,United States,Mobility and autonomous vehicles,VC,9272.38128,2019
+USA,United States,Mobility and autonomous vehicles,VC,11621.746722,2020
+USA,United States,Mobility and autonomous vehicles,VC,21125.295603,2021
+USA,United States,Mobility and autonomous vehicles,VC,4209.637014,2022
+USA,United States,Mobility and autonomous vehicles,VC,3033.065942,2023
+USA,United States,Mobility and autonomous vehicles,VC,7807.5676555,2024
+USA,United States,Mobility and autonomous vehicles,VC,2133.795139,2025
+CHN,China (People's Republic of),Mobility and autonomous vehicles,VC,10.686806,2012
+CHN,China (People's Republic of),Mobility and autonomous vehicles,VC,24.931676,2013
+CHN,China (People's Republic of),Mobility and autonomous vehicles,VC,94.536224,2014
+CHN,China (People's Republic of),Mobility and autonomous vehicles,VC,4822.653207,2015
+CHN,China (People's Republic of),Mobility and autonomous vehicles,VC,6814.3223124999995,2016
+CHN,China (People's Republic of),Mobility and autonomous vehicles,VC,13661.47387,2017
+CHN,China (People's Republic of),Mobility and autonomous vehicles,VC,3475.2859264999997,2018
+CHN,China (People's Republic of),Mobility and autonomous vehicles,VC,6116.325597,2019
+CHN,China (People's Republic of),Mobility and autonomous vehicles,VC,9928.742527,2020
+CHN,China (People's Republic of),Mobility and autonomous vehicles,VC,12966.856894999999,2021
+CHN,China (People's Republic of),Mobility and autonomous vehicles,VC,6231.287309,2022
+CHN,China (People's Republic of),Mobility and autonomous vehicles,VC,8362.1793915,2023
+CHN,China (People's Republic of),Mobility and autonomous vehicles,VC,5009.232497999999,2024
+CHN,China (People's Republic of),Mobility and autonomous vehicles,VC,1703.358522,2025
+KOR,Korea,Mobility and autonomous vehicles,VC,86.26434800000001,2012
+KOR,Korea,Mobility and autonomous vehicles,VC,5.8103235,2016
+KOR,Korea,Mobility and autonomous vehicles,VC,438.00334599999996,2017
+KOR,Korea,Mobility and autonomous vehicles,VC,57.731555,2018
+KOR,Korea,Mobility and autonomous vehicles,VC,52.1394485,2019
+KOR,Korea,Mobility and autonomous vehicles,VC,63.357538,2020
+KOR,Korea,Mobility and autonomous vehicles,VC,1302.3995165,2021
+KOR,Korea,Mobility and autonomous vehicles,VC,452.03796,2022
+KOR,Korea,Mobility and autonomous vehicles,VC,67.559088,2023
+KOR,Korea,Mobility and autonomous vehicles,VC,113.942796,2024
+KOR,Korea,Mobility and autonomous vehicles,VC,60.131028,2025
+EU27,EU27,Mobility and autonomous vehicles,VC,0.85,2012
+EU27,EU27,Mobility and autonomous vehicles,VC,3.8866009999999998,2013
+EU27,EU27,Mobility and autonomous vehicles,VC,2.3137,2014
+EU27,EU27,Mobility and autonomous vehicles,VC,14.739545,2015
+EU27,EU27,Mobility and autonomous vehicles,VC,20.976492,2016
+EU27,EU27,Mobility and autonomous vehicles,VC,49.690747,2017
+EU27,EU27,Mobility and autonomous vehicles,VC,71.39898,2018
+EU27,EU27,Mobility and autonomous vehicles,VC,25.8851085,2019
+EU27,EU27,Mobility and autonomous vehicles,VC,163.217357,2020
+EU27,EU27,Mobility and autonomous vehicles,VC,354.6630925,2021
+EU27,EU27,Mobility and autonomous vehicles,VC,417.40544950000003,2022
+EU27,EU27,Mobility and autonomous vehicles,VC,260.275718,2023
+EU27,EU27,Mobility and autonomous vehicles,VC,116.835247,2024
+EU27,EU27,Mobility and autonomous vehicles,VC,186.74156150000002,2025
+IND,India,Mobility and autonomous vehicles,VC,6.556338,2012
+IND,India,Mobility and autonomous vehicles,VC,2.5432010000000003,2015
+IND,India,Mobility and autonomous vehicles,VC,13.59243,2016
+IND,India,Mobility and autonomous vehicles,VC,6.871714,2017
+IND,India,Mobility and autonomous vehicles,VC,23.286188,2018
+IND,India,Mobility and autonomous vehicles,VC,32.319402000000004,2019
+IND,India,Mobility and autonomous vehicles,VC,47.3305515,2020
+IND,India,Mobility and autonomous vehicles,VC,113.0998465,2021
+IND,India,Mobility and autonomous vehicles,VC,310.304625,2022
+IND,India,Mobility and autonomous vehicles,VC,266.201753,2023
+IND,India,Mobility and autonomous vehicles,VC,171.267089,2024
+IND,India,Mobility and autonomous vehicles,VC,183.614005,2025
+GBR,United Kingdom,Mobility and autonomous vehicles,VC,0.5,2013
+GBR,United Kingdom,Mobility and autonomous vehicles,VC,6.343836,2014
+GBR,United Kingdom,Mobility and autonomous vehicles,VC,6.380611,2015
+GBR,United Kingdom,Mobility and autonomous vehicles,VC,0.287321,2016
+GBR,United Kingdom,Mobility and autonomous vehicles,VC,10.913655,2017
+GBR,United Kingdom,Mobility and autonomous vehicles,VC,31.242445,2018
+GBR,United Kingdom,Mobility and autonomous vehicles,VC,106.879878,2019
+GBR,United Kingdom,Mobility and autonomous vehicles,VC,40.474273000000004,2020
+GBR,United Kingdom,Mobility and autonomous vehicles,VC,37.68981,2021
+GBR,United Kingdom,Mobility and autonomous vehicles,VC,175.70121500000002,2022
+GBR,United Kingdom,Mobility and autonomous vehicles,VC,373.946759,2023
+GBR,United Kingdom,Mobility and autonomous vehicles,VC,40.218498,2024
+GBR,United Kingdom,Mobility and autonomous vehicles,VC,27.791479499999998,2025
+JPN,Japan,Mobility and autonomous vehicles,VC,2.45452,2016
+JPN,Japan,Mobility and autonomous vehicles,VC,50.769064,2017
+JPN,Japan,Mobility and autonomous vehicles,VC,19.864991,2018
+JPN,Japan,Mobility and autonomous vehicles,VC,87.74868900000001,2019
+JPN,Japan,Mobility and autonomous vehicles,VC,85.302776,2020
+JPN,Japan,Mobility and autonomous vehicles,VC,50.515282,2021
+JPN,Japan,Mobility and autonomous vehicles,VC,238.395193,2022
+JPN,Japan,Mobility and autonomous vehicles,VC,102.75047599999999,2023
+JPN,Japan,Mobility and autonomous vehicles,VC,144.14243249999998,2024
+JPN,Japan,Mobility and autonomous vehicles,VC,56.703077,2025
+TWN,Chinese Taipei,Mobility and autonomous vehicles,VC,38.4,2012
+TWN,Chinese Taipei,Mobility and autonomous vehicles,VC,0,2015
+TWN,Chinese Taipei,Mobility and autonomous vehicles,VC,60,2016
+TWN,Chinese Taipei,Mobility and autonomous vehicles,VC,102.3,2020
+TWN,Chinese Taipei,Mobility and autonomous vehicles,VC,331.68799,2021
+TWN,Chinese Taipei,Mobility and autonomous vehicles,VC,120.91339599999999,2022
+TWN,Chinese Taipei,Mobility and autonomous vehicles,VC,6,2024

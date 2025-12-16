@@ -1,0 +1,119 @@
+Country,Country_label,INDUSTRY,STAGE,Sum_of_deals,Year
+GPAI,GPAI countries,Energy, raw materials and utilities,VC,128.730989,2012
+GPAI,GPAI countries,Energy, raw materials and utilities,VC,101.31074600000001,2013
+GPAI,GPAI countries,Energy, raw materials and utilities,VC,33.789921,2014
+GPAI,GPAI countries,Energy, raw materials and utilities,VC,100.523434,2015
+GPAI,GPAI countries,Energy, raw materials and utilities,VC,61.881451,2016
+GPAI,GPAI countries,Energy, raw materials and utilities,VC,201.82733199999998,2017
+GPAI,GPAI countries,Energy, raw materials and utilities,VC,247.8329765,2018
+GPAI,GPAI countries,Energy, raw materials and utilities,VC,326.466381,2019
+GPAI,GPAI countries,Energy, raw materials and utilities,VC,320.859111,2020
+GPAI,GPAI countries,Energy, raw materials and utilities,VC,1331.21018,2021
+GPAI,GPAI countries,Energy, raw materials and utilities,VC,5618.9775625,2022
+GPAI,GPAI countries,Energy, raw materials and utilities,VC,3144.3510495,2023
+GPAI,GPAI countries,Energy, raw materials and utilities,VC,3350.0563605,2024
+GPAI,GPAI countries,Energy, raw materials and utilities,VC,891.7334549999999,2025
+OECD,OECD countries,Energy, raw materials and utilities,VC,128.730989,2012
+OECD,OECD countries,Energy, raw materials and utilities,VC,100.717855,2013
+OECD,OECD countries,Energy, raw materials and utilities,VC,33.789921,2014
+OECD,OECD countries,Energy, raw materials and utilities,VC,99.284354,2015
+OECD,OECD countries,Energy, raw materials and utilities,VC,61.857952,2016
+OECD,OECD countries,Energy, raw materials and utilities,VC,199.268683,2017
+OECD,OECD countries,Energy, raw materials and utilities,VC,246.6284305,2018
+OECD,OECD countries,Energy, raw materials and utilities,VC,321.64079,2019
+OECD,OECD countries,Energy, raw materials and utilities,VC,315.665692,2020
+OECD,OECD countries,Energy, raw materials and utilities,VC,1322.851021,2021
+OECD,OECD countries,Energy, raw materials and utilities,VC,5375.449798,2022
+OECD,OECD countries,Energy, raw materials and utilities,VC,3137.727751,2023
+OECD,OECD countries,Energy, raw materials and utilities,VC,3285.5316515,2024
+OECD,OECD countries,Energy, raw materials and utilities,VC,863.345808,2025
+EU27,EU27,Energy, raw materials and utilities,VC,10.95068,2012
+EU27,EU27,Energy, raw materials and utilities,VC,2.616002,2013
+EU27,EU27,Energy, raw materials and utilities,VC,2.2831,2014
+EU27,EU27,Energy, raw materials and utilities,VC,1.1688619999999998,2015
+EU27,EU27,Energy, raw materials and utilities,VC,3.097464,2016
+EU27,EU27,Energy, raw materials and utilities,VC,12.256753,2017
+EU27,EU27,Energy, raw materials and utilities,VC,29.8519945,2018
+EU27,EU27,Energy, raw materials and utilities,VC,20.048196,2019
+EU27,EU27,Energy, raw materials and utilities,VC,6.35049,2020
+EU27,EU27,Energy, raw materials and utilities,VC,351.8164165,2021
+EU27,EU27,Energy, raw materials and utilities,VC,4264.958908,2022
+EU27,EU27,Energy, raw materials and utilities,VC,2552.7418119999998,2023
+EU27,EU27,Energy, raw materials and utilities,VC,1980.410585,2024
+EU27,EU27,Energy, raw materials and utilities,VC,383.52018799999996,2025
+SWE,Sweden,Energy, raw materials and utilities,VC,1.18887,2016
+SWE,Sweden,Energy, raw materials and utilities,VC,1.205946,2018
+SWE,Sweden,Energy, raw materials and utilities,VC,105,2021
+SWE,Sweden,Energy, raw materials and utilities,VC,4075.2207719999997,2022
+SWE,Sweden,Energy, raw materials and utilities,VC,1595.084799,2023
+SWE,Sweden,Energy, raw materials and utilities,VC,707.689576,2024
+SWE,Sweden,Energy, raw materials and utilities,VC,5.526717,2025
+USA,United States,Energy, raw materials and utilities,VC,11.95,2012
+USA,United States,Energy, raw materials and utilities,VC,60.04,2013
+USA,United States,Energy, raw materials and utilities,VC,21.16,2014
+USA,United States,Energy, raw materials and utilities,VC,45.011265,2015
+USA,United States,Energy, raw materials and utilities,VC,28.56,2016
+USA,United States,Energy, raw materials and utilities,VC,138.26394499999998,2017
+USA,United States,Energy, raw materials and utilities,VC,158.52,2018
+USA,United States,Energy, raw materials and utilities,VC,177.825997,2019
+USA,United States,Energy, raw materials and utilities,VC,193.658519,2020
+USA,United States,Energy, raw materials and utilities,VC,653.460744,2021
+USA,United States,Energy, raw materials and utilities,VC,876.532282,2022
+USA,United States,Energy, raw materials and utilities,VC,279.3118425,2023
+USA,United States,Energy, raw materials and utilities,VC,1058.8915519999998,2024
+USA,United States,Energy, raw materials and utilities,VC,290.069374,2025
+CHN,China (People's Republic of),Energy, raw materials and utilities,VC,17.303259,2012
+CHN,China (People's Republic of),Energy, raw materials and utilities,VC,0.815067,2014
+CHN,China (People's Republic of),Energy, raw materials and utilities,VC,12.243678,2015
+CHN,China (People's Republic of),Energy, raw materials and utilities,VC,16.974909,2016
+CHN,China (People's Republic of),Energy, raw materials and utilities,VC,60.710059,2017
+CHN,China (People's Republic of),Energy, raw materials and utilities,VC,8,2018
+CHN,China (People's Republic of),Energy, raw materials and utilities,VC,64.711923,2019
+CHN,China (People's Republic of),Energy, raw materials and utilities,VC,366.077925,2020
+CHN,China (People's Republic of),Energy, raw materials and utilities,VC,1136.2997010000001,2021
+CHN,China (People's Republic of),Energy, raw materials and utilities,VC,770.1904195,2022
+CHN,China (People's Republic of),Energy, raw materials and utilities,VC,1281.1001485,2023
+CHN,China (People's Republic of),Energy, raw materials and utilities,VC,28.335652,2024
+CHN,China (People's Republic of),Energy, raw materials and utilities,VC,105.52335699999999,2025
+DEU,Germany,Energy, raw materials and utilities,VC,1.780129,2017
+DEU,Germany,Energy, raw materials and utilities,VC,1.4559795,2018
+DEU,Germany,Energy, raw materials and utilities,VC,9.9421935,2019
+DEU,Germany,Energy, raw materials and utilities,VC,0,2020
+DEU,Germany,Energy, raw materials and utilities,VC,164.801478,2021
+DEU,Germany,Energy, raw materials and utilities,VC,186.882478,2022
+DEU,Germany,Energy, raw materials and utilities,VC,726.199301,2023
+DEU,Germany,Energy, raw materials and utilities,VC,1227.186702,2024
+DEU,Germany,Energy, raw materials and utilities,VC,277.616832,2025
+CAN,Canada,Energy, raw materials and utilities,VC,8.5,2012
+CAN,Canada,Energy, raw materials and utilities,VC,16.883738,2013
+CAN,Canada,Energy, raw materials and utilities,VC,8.953279,2014
+CAN,Canada,Energy, raw materials and utilities,VC,7.828545,2015
+CAN,Canada,Energy, raw materials and utilities,VC,23.639857,2016
+CAN,Canada,Energy, raw materials and utilities,VC,16.147756,2017
+CAN,Canada,Energy, raw materials and utilities,VC,22.35,2018
+CAN,Canada,Energy, raw materials and utilities,VC,2.66,2019
+CAN,Canada,Energy, raw materials and utilities,VC,6.764945,2020
+CAN,Canada,Energy, raw materials and utilities,VC,84.66495950000001,2021
+CAN,Canada,Energy, raw materials and utilities,VC,40.832045,2022
+CAN,Canada,Energy, raw materials and utilities,VC,83.318405,2023
+CAN,Canada,Energy, raw materials and utilities,VC,56.2,2024
+CAN,Canada,Energy, raw materials and utilities,VC,135.340693,2025
+GBR,United Kingdom,Energy, raw materials and utilities,VC,6.768824,2012
+GBR,United Kingdom,Energy, raw materials and utilities,VC,35.275682,2015
+GBR,United Kingdom,Energy, raw materials and utilities,VC,1.345921,2017
+GBR,United Kingdom,Energy, raw materials and utilities,VC,3.369576,2018
+GBR,United Kingdom,Energy, raw materials and utilities,VC,23.886619,2020
+GBR,United Kingdom,Energy, raw materials and utilities,VC,48.527345,2021
+GBR,United Kingdom,Energy, raw materials and utilities,VC,11.832078,2022
+GBR,United Kingdom,Energy, raw materials and utilities,VC,73.5285515,2023
+GBR,United Kingdom,Energy, raw materials and utilities,VC,69.352619,2024
+GBR,United Kingdom,Energy, raw materials and utilities,VC,13.8782325,2025
+AUS,Australia,Energy, raw materials and utilities,VC,5.6,2012
+AUS,Australia,Energy, raw materials and utilities,VC,1.330435,2018
+AUS,Australia,Energy, raw materials and utilities,VC,1.421591,2019
+AUS,Australia,Energy, raw materials and utilities,VC,30.404457,2020
+AUS,Australia,Energy, raw materials and utilities,VC,136.5846,2021
+AUS,Australia,Energy, raw materials and utilities,VC,15.818915,2022
+AUS,Australia,Energy, raw materials and utilities,VC,11.302841,2023
+AUS,Australia,Energy, raw materials and utilities,VC,45.723408,2024
+AUS,Australia,Energy, raw materials and utilities,VC,4.885001,2025

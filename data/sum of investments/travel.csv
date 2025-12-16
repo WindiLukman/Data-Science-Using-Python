@@ -1,0 +1,117 @@
+Country,Country_label,INDUSTRY,STAGE,Sum_of_deals,Year
+GPAI,GPAI countries,Travel, leisure and hospitality,VC,25.0709035,2012
+GPAI,GPAI countries,Travel, leisure and hospitality,VC,11.7881305,2013
+GPAI,GPAI countries,Travel, leisure and hospitality,VC,66.991649,2014
+GPAI,GPAI countries,Travel, leisure and hospitality,VC,125.3493865,2015
+GPAI,GPAI countries,Travel, leisure and hospitality,VC,63.431039,2016
+GPAI,GPAI countries,Travel, leisure and hospitality,VC,67.691658,2017
+GPAI,GPAI countries,Travel, leisure and hospitality,VC,203.876194,2018
+GPAI,GPAI countries,Travel, leisure and hospitality,VC,226.893542,2019
+GPAI,GPAI countries,Travel, leisure and hospitality,VC,228.711935,2020
+GPAI,GPAI countries,Travel, leisure and hospitality,VC,597.6235185,2021
+GPAI,GPAI countries,Travel, leisure and hospitality,VC,836.714306,2022
+GPAI,GPAI countries,Travel, leisure and hospitality,VC,297.3162555,2023
+GPAI,GPAI countries,Travel, leisure and hospitality,VC,689.057655,2024
+GPAI,GPAI countries,Travel, leisure and hospitality,VC,306.6258025,2025
+OECD,OECD countries,Travel, leisure and hospitality,VC,24.6909035,2012
+OECD,OECD countries,Travel, leisure and hospitality,VC,10.808130499999999,2013
+OECD,OECD countries,Travel, leisure and hospitality,VC,66.991649,2014
+OECD,OECD countries,Travel, leisure and hospitality,VC,119.158777,2015
+OECD,OECD countries,Travel, leisure and hospitality,VC,47.008009,2016
+OECD,OECD countries,Travel, leisure and hospitality,VC,54.09102,2017
+OECD,OECD countries,Travel, leisure and hospitality,VC,183.344506,2018
+OECD,OECD countries,Travel, leisure and hospitality,VC,218.129761,2019
+OECD,OECD countries,Travel, leisure and hospitality,VC,213.783729,2020
+OECD,OECD countries,Travel, leisure and hospitality,VC,458.03515899999996,2021
+OECD,OECD countries,Travel, leisure and hospitality,VC,821.792528,2022
+OECD,OECD countries,Travel, leisure and hospitality,VC,261.4811415,2023
+OECD,OECD countries,Travel, leisure and hospitality,VC,652.0094349999999,2024
+OECD,OECD countries,Travel, leisure and hospitality,VC,295.2258025,2025
+CHN,China (People's Republic of),Travel, leisure and hospitality,VC,68.240657,2013
+CHN,China (People's Republic of),Travel, leisure and hospitality,VC,167.0893005,2014
+CHN,China (People's Republic of),Travel, leisure and hospitality,VC,654.521038,2015
+CHN,China (People's Republic of),Travel, leisure and hospitality,VC,666.315141,2016
+CHN,China (People's Republic of),Travel, leisure and hospitality,VC,136.282039,2017
+CHN,China (People's Republic of),Travel, leisure and hospitality,VC,70.57467299999999,2018
+CHN,China (People's Republic of),Travel, leisure and hospitality,VC,261.612449,2019
+CHN,China (People's Republic of),Travel, leisure and hospitality,VC,60.411863000000004,2020
+CHN,China (People's Republic of),Travel, leisure and hospitality,VC,144.03936099999999,2021
+CHN,China (People's Republic of),Travel, leisure and hospitality,VC,32.7896195,2022
+CHN,China (People's Republic of),Travel, leisure and hospitality,VC,58.719648,2023
+CHN,China (People's Republic of),Travel, leisure and hospitality,VC,22.317773000000003,2024
+CHN,China (People's Republic of),Travel, leisure and hospitality,VC,28.520822000000003,2025
+USA,United States,Travel, leisure and hospitality,VC,17.97,2012
+USA,United States,Travel, leisure and hospitality,VC,5.33,2013
+USA,United States,Travel, leisure and hospitality,VC,27.592019,2014
+USA,United States,Travel, leisure and hospitality,VC,86.72,2015
+USA,United States,Travel, leisure and hospitality,VC,34.582221000000004,2016
+USA,United States,Travel, leisure and hospitality,VC,45.94,2017
+USA,United States,Travel, leisure and hospitality,VC,121.407011,2018
+USA,United States,Travel, leisure and hospitality,VC,159.15,2019
+USA,United States,Travel, leisure and hospitality,VC,56.709226,2020
+USA,United States,Travel, leisure and hospitality,VC,108.140686,2021
+USA,United States,Travel, leisure and hospitality,VC,425.378875,2022
+USA,United States,Travel, leisure and hospitality,VC,144.6110825,2023
+USA,United States,Travel, leisure and hospitality,VC,184.306106,2024
+USA,United States,Travel, leisure and hospitality,VC,207.549986,2025
+GBR,United Kingdom,Travel, leisure and hospitality,VC,0.541314,2014
+GBR,United Kingdom,Travel, leisure and hospitality,VC,3.900516,2016
+GBR,United Kingdom,Travel, leisure and hospitality,VC,1.111516,2017
+GBR,United Kingdom,Travel, leisure and hospitality,VC,6.509091,2018
+GBR,United Kingdom,Travel, leisure and hospitality,VC,1.951533,2019
+GBR,United Kingdom,Travel, leisure and hospitality,VC,4.0053469999999995,2020
+GBR,United Kingdom,Travel, leisure and hospitality,VC,82.576621,2021
+GBR,United Kingdom,Travel, leisure and hospitality,VC,41.395613,2022
+GBR,United Kingdom,Travel, leisure and hospitality,VC,14.194759999999999,2023
+GBR,United Kingdom,Travel, leisure and hospitality,VC,375.614413,2024
+GBR,United Kingdom,Travel, leisure and hospitality,VC,62.844680000000004,2025
+EU27,EU27,Travel, leisure and hospitality,VC,0.3096105,2012
+EU27,EU27,Travel, leisure and hospitality,VC,0.4781305,2013
+EU27,EU27,Travel, leisure and hospitality,VC,8.858316,2014
+EU27,EU27,Travel, leisure and hospitality,VC,32.438777,2015
+EU27,EU27,Travel, leisure and hospitality,VC,6.161088,2016
+EU27,EU27,Travel, leisure and hospitality,VC,3.601948,2017
+EU27,EU27,Travel, leisure and hospitality,VC,49.079226,2018
+EU27,EU27,Travel, leisure and hospitality,VC,51.565484,2019
+EU27,EU27,Travel, leisure and hospitality,VC,48.091722,2020
+EU27,EU27,Travel, leisure and hospitality,VC,21.3615655,2021
+EU27,EU27,Travel, leisure and hospitality,VC,138.817969,2022
+EU27,EU27,Travel, leisure and hospitality,VC,13.990861,2023
+EU27,EU27,Travel, leisure and hospitality,VC,70.762221,2024
+EU27,EU27,Travel, leisure and hospitality,VC,8.8662655,2025
+AUS,Australia,Travel, leisure and hospitality,VC,5.211293,2012
+AUS,Australia,Travel, leisure and hospitality,VC,30,2014
+AUS,Australia,Travel, leisure and hospitality,VC,0.728359,2016
+AUS,Australia,Travel, leisure and hospitality,VC,0.150177,2018
+AUS,Australia,Travel, leisure and hospitality,VC,2.579638,2019
+AUS,Australia,Travel, leisure and hospitality,VC,75.52114900000001,2020
+AUS,Australia,Travel, leisure and hospitality,VC,163.0606305,2021
+AUS,Australia,Travel, leisure and hospitality,VC,29.073041,2022
+AUS,Australia,Travel, leisure and hospitality,VC,41.8,2023
+AUS,Australia,Travel, leisure and hospitality,VC,7.5,2024
+IND,India,Travel, leisure and hospitality,VC,0.38,2012
+IND,India,Travel, leisure and hospitality,VC,6.1906095,2015
+IND,India,Travel, leisure and hospitality,VC,11.06303,2016
+IND,India,Travel, leisure and hospitality,VC,12.400638,2017
+IND,India,Travel, leisure and hospitality,VC,12.521688,2018
+IND,India,Travel, leisure and hospitality,VC,6.926781,2019
+IND,India,Travel, leisure and hospitality,VC,14.637675000000002,2020
+IND,India,Travel, leisure and hospitality,VC,139.3404245,2021
+IND,India,Travel, leisure and hospitality,VC,7.671778,2022
+IND,India,Travel, leisure and hospitality,VC,34.535114,2023
+IND,India,Travel, leisure and hospitality,VC,21.95222,2024
+IND,India,Travel, leisure and hospitality,VC,11.4,2025
+DEU,Germany,Travel, leisure and hospitality,VC,2.145676,2014
+DEU,Germany,Travel, leisure and hospitality,VC,30.036181,2015
+DEU,Germany,Travel, leisure and hospitality,VC,3.5,2016
+DEU,Germany,Travel, leisure and hospitality,VC,1.780129,2017
+DEU,Germany,Travel, leisure and hospitality,VC,38.487122,2018
+DEU,Germany,Travel, leisure and hospitality,VC,48,2019
+DEU,Germany,Travel, leisure and hospitality,VC,44.729682999999994,2020
+DEU,Germany,Travel, leisure and hospitality,VC,11.195452,2021
+DEU,Germany,Travel, leisure and hospitality,VC,2.138496,2023
+DEU,Germany,Travel, leisure and hospitality,VC,34.779136,2024
+CHL,Chile,Travel, leisure and hospitality,VC,0.55,2018
+CHL,Chile,Travel, leisure and hospitality,VC,17.5,2020
+CHL,Chile,Travel, leisure and hospitality,VC,60.35,2021
+CHL,Chile,Travel, leisure and hospitality,VC,133.4,2022

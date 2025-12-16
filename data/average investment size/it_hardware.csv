@@ -1,0 +1,129 @@
+Average_deal,Country,Country_label,INDUSTRY,STAGE,Year
+3.6696773333333335,CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,2012
+4.038464846153846,CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,2013
+14.582775272727273,CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,2014
+13.350912722222223,CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,2015
+33.9628238627451,CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,2016
+45.968712839999995,CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,2017
+79.97975162903226,CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,2018
+43.83662381967213,CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,2019
+63.83028688461538,CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,2020
+47.73869521518987,CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,2021
+31.272705547058827,CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,2022
+27.759344394308943,CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,2023
+32.6047676875,CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,2024
+24.59165188659794,CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,2025
+0.381206,GBR,United Kingdom,Robots, sensors and IT hardware,VC,2014
+0.5592283333333333,GBR,United Kingdom,Robots, sensors and IT hardware,VC,2015
+5.988056333333333,GBR,United Kingdom,Robots, sensors and IT hardware,VC,2016
+22.07787475,GBR,United Kingdom,Robots, sensors and IT hardware,VC,2017
+46.953655600000005,GBR,United Kingdom,Robots, sensors and IT hardware,VC,2018
+3.842931285714286,GBR,United Kingdom,Robots, sensors and IT hardware,VC,2019
+45.269233888888884,GBR,United Kingdom,Robots, sensors and IT hardware,VC,2020
+67.4653275,GBR,United Kingdom,Robots, sensors and IT hardware,VC,2021
+4.456319428571429,GBR,United Kingdom,Robots, sensors and IT hardware,VC,2022
+5.728181821428572,GBR,United Kingdom,Robots, sensors and IT hardware,VC,2023
+16.13888393181818,GBR,United Kingdom,Robots, sensors and IT hardware,VC,2024
+99.784027375,GBR,United Kingdom,Robots, sensors and IT hardware,VC,2025
+4.524090909090909,USA,United States,Robots, sensors and IT hardware,VC,2012
+3.9266666666666663,USA,United States,Robots, sensors and IT hardware,VC,2013
+6.5872014390243905,USA,United States,Robots, sensors and IT hardware,VC,2014
+7.410137285714286,USA,United States,Robots, sensors and IT hardware,VC,2015
+13.5455,USA,United States,Robots, sensors and IT hardware,VC,2016
+16.79415623076923,USA,United States,Robots, sensors and IT hardware,VC,2017
+16.659859154929578,USA,United States,Robots, sensors and IT hardware,VC,2018
+16.74680791935484,USA,United States,Robots, sensors and IT hardware,VC,2019
+28.662655,USA,United States,Robots, sensors and IT hardware,VC,2020
+36.625546731182794,USA,United States,Robots, sensors and IT hardware,VC,2021
+27.889474511363634,USA,United States,Robots, sensors and IT hardware,VC,2022
+24.734047891566266,USA,United States,Robots, sensors and IT hardware,VC,2023
+27.51540498734177,USA,United States,Robots, sensors and IT hardware,VC,2024
+51.7036328051948,USA,United States,Robots, sensors and IT hardware,VC,2025
+22,ISR,Israel,Robots, sensors and IT hardware,VC,2012
+0.65,ISR,Israel,Robots, sensors and IT hardware,VC,2013
+12.1,ISR,Israel,Robots, sensors and IT hardware,VC,2015
+5.5,ISR,Israel,Robots, sensors and IT hardware,VC,2016
+23.857142857142858,ISR,Israel,Robots, sensors and IT hardware,VC,2017
+10.5,ISR,Israel,Robots, sensors and IT hardware,VC,2018
+45.050000000000004,ISR,Israel,Robots, sensors and IT hardware,VC,2019
+38.57142857142857,ISR,Israel,Robots, sensors and IT hardware,VC,2020
+31.631890300000002,ISR,Israel,Robots, sensors and IT hardware,VC,2021
+23.5625,ISR,Israel,Robots, sensors and IT hardware,VC,2022
+5.0817087999999995,ISR,Israel,Robots, sensors and IT hardware,VC,2023
+9.3625,ISR,Israel,Robots, sensors and IT hardware,VC,2024
+27,ISR,Israel,Robots, sensors and IT hardware,VC,2025
+10,CHE,Switzerland,Robots, sensors and IT hardware,VC,2012
+5.5,CHE,Switzerland,Robots, sensors and IT hardware,VC,2014
+3.208143,CHE,Switzerland,Robots, sensors and IT hardware,VC,2015
+5.56735675,CHE,Switzerland,Robots, sensors and IT hardware,VC,2016
+7.5,CHE,Switzerland,Robots, sensors and IT hardware,VC,2017
+9.038490333333334,CHE,Switzerland,Robots, sensors and IT hardware,VC,2018
+16.20717983333333,CHE,Switzerland,Robots, sensors and IT hardware,VC,2019
+25.631758625,CHE,Switzerland,Robots, sensors and IT hardware,VC,2020
+26.8214115,CHE,Switzerland,Robots, sensors and IT hardware,VC,2021
+38.952074,CHE,Switzerland,Robots, sensors and IT hardware,VC,2022
+25.296489166666664,CHE,Switzerland,Robots, sensors and IT hardware,VC,2023
+12.313356999999998,CHE,Switzerland,Robots, sensors and IT hardware,VC,2024
+50.327251,CHE,Switzerland,Robots, sensors and IT hardware,VC,2025
+2.5,CAN,Canada,Robots, sensors and IT hardware,VC,2013
+2.914092666666667,CAN,Canada,Robots, sensors and IT hardware,VC,2014
+1.128948,CAN,Canada,Robots, sensors and IT hardware,VC,2015
+0.85,CAN,Canada,Robots, sensors and IT hardware,VC,2016
+17.23086,CAN,Canada,Robots, sensors and IT hardware,VC,2017
+3.4752585624999996,CAN,Canada,Robots, sensors and IT hardware,VC,2018
+9.492529999999999,CAN,Canada,Robots, sensors and IT hardware,VC,2019
+12.101065142857143,CAN,Canada,Robots, sensors and IT hardware,VC,2020
+24.07688107692308,CAN,Canada,Robots, sensors and IT hardware,VC,2021
+55.839155,CAN,Canada,Robots, sensors and IT hardware,VC,2022
+11.525545,CAN,Canada,Robots, sensors and IT hardware,VC,2023
+60.300787923076925,CAN,Canada,Robots, sensors and IT hardware,VC,2024
+12.095160416666666,CAN,Canada,Robots, sensors and IT hardware,VC,2025
+0.5,BRA,Brazil,Robots, sensors and IT hardware,VC,2013
+0.150921,BRA,Brazil,Robots, sensors and IT hardware,VC,2014
+0.771469,BRA,Brazil,Robots, sensors and IT hardware,VC,2015
+1.5420509999999998,BRA,Brazil,Robots, sensors and IT hardware,VC,2017
+53.333333333333336,BRA,Brazil,Robots, sensors and IT hardware,VC,2020
+10.079035666666666,BRA,Brazil,Robots, sensors and IT hardware,VC,2021
+70,BRA,Brazil,Robots, sensors and IT hardware,VC,2022
+0.9945485,BRA,Brazil,Robots, sensors and IT hardware,VC,2023
+20.290649,BRA,Brazil,Robots, sensors and IT hardware,VC,2024
+54.811078,BRA,Brazil,Robots, sensors and IT hardware,VC,2025
+8.309804655172414,OECD,OECD countries,Robots, sensors and IT hardware,VC,2012
+3.588229153846154,OECD,OECD countries,Robots, sensors and IT hardware,VC,2013
+5.426674438596492,OECD,OECD countries,Robots, sensors and IT hardware,VC,2014
+6.131632090909091,OECD,OECD countries,Robots, sensors and IT hardware,VC,2015
+8.070724788235294,OECD,OECD countries,Robots, sensors and IT hardware,VC,2016
+12.5074479009009,OECD,OECD countries,Robots, sensors and IT hardware,VC,2017
+11.04329602795031,OECD,OECD countries,Robots, sensors and IT hardware,VC,2018
+12.152962157534246,OECD,OECD countries,Robots, sensors and IT hardware,VC,2019
+16.92575409090909,OECD,OECD countries,Robots, sensors and IT hardware,VC,2020
+23.07837869246862,OECD,OECD countries,Robots, sensors and IT hardware,VC,2021
+17.387628434210527,OECD,OECD countries,Robots, sensors and IT hardware,VC,2022
+14.645769000000001,OECD,OECD countries,Robots, sensors and IT hardware,VC,2023
+20.468859533141213,OECD,OECD countries,Robots, sensors and IT hardware,VC,2024
+39.069663417142856,OECD,OECD countries,Robots, sensors and IT hardware,VC,2025
+7.82040029032258,GPAI,GPAI countries,Robots, sensors and IT hardware,VC,2012
+3.4738502962962965,GPAI,GPAI countries,Robots, sensors and IT hardware,VC,2013
+5.26561633898305,GPAI,GPAI countries,Robots, sensors and IT hardware,VC,2014
+5.99566,GPAI,GPAI countries,Robots, sensors and IT hardware,VC,2015
+7.5864973846153845,GPAI,GPAI countries,Robots, sensors and IT hardware,VC,2016
+11.920289852941176,GPAI,GPAI countries,Robots, sensors and IT hardware,VC,2017
+10.098851189265536,GPAI,GPAI countries,Robots, sensors and IT hardware,VC,2018
+11.233845602484472,GPAI,GPAI countries,Robots, sensors and IT hardware,VC,2019
+15.892103085427136,GPAI,GPAI countries,Robots, sensors and IT hardware,VC,2020
+21.1329450037594,GPAI,GPAI countries,Robots, sensors and IT hardware,VC,2021
+15.973222968871596,GPAI,GPAI countries,Robots, sensors and IT hardware,VC,2022
+13.853704442508711,GPAI,GPAI countries,Robots, sensors and IT hardware,VC,2023
+19.107833201058202,GPAI,GPAI countries,Robots, sensors and IT hardware,VC,2024
+36.79076456084656,GPAI,GPAI countries,Robots, sensors and IT hardware,VC,2025
+3.766664,NLD,Netherlands,Robots, sensors and IT hardware,VC,2015
+3.214748,NLD,Netherlands,Robots, sensors and IT hardware,VC,2016
+3.8317375,NLD,Netherlands,Robots, sensors and IT hardware,VC,2017
+9.371819666666667,NLD,Netherlands,Robots, sensors and IT hardware,VC,2018
+5.0576239,NLD,Netherlands,Robots, sensors and IT hardware,VC,2019
+23.808995499999998,NLD,Netherlands,Robots, sensors and IT hardware,VC,2020
+13.299546428571428,NLD,Netherlands,Robots, sensors and IT hardware,VC,2021
+16.85,NLD,Netherlands,Robots, sensors and IT hardware,VC,2022
+42.414374,NLD,Netherlands,Robots, sensors and IT hardware,VC,2023
+13.844588666666668,NLD,Netherlands,Robots, sensors and IT hardware,VC,2024
+24.120223499999998,NLD,Netherlands,Robots, sensors and IT hardware,VC,2025

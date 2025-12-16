@@ -1,0 +1,139 @@
+Country,Country_label,Deals,INDUSTRY,STAGE,Year
+GPAI,GPAI countries,54,Digital security,VC,2012
+GPAI,GPAI countries,67,Digital security,VC,2013
+GPAI,GPAI countries,85,Digital security,VC,2014
+GPAI,GPAI countries,98,Digital security,VC,2015
+GPAI,GPAI countries,86,Digital security,VC,2016
+GPAI,GPAI countries,130,Digital security,VC,2017
+GPAI,GPAI countries,165,Digital security,VC,2018
+GPAI,GPAI countries,164,Digital security,VC,2019
+GPAI,GPAI countries,219,Digital security,VC,2020
+GPAI,GPAI countries,328,Digital security,VC,2021
+GPAI,GPAI countries,285,Digital security,VC,2022
+GPAI,GPAI countries,276,Digital security,VC,2023
+GPAI,GPAI countries,305,Digital security,VC,2024
+GPAI,GPAI countries,264,Digital security,VC,2025
+OECD,OECD countries,50,Digital security,VC,2012
+OECD,OECD countries,64,Digital security,VC,2013
+OECD,OECD countries,84,Digital security,VC,2014
+OECD,OECD countries,94,Digital security,VC,2015
+OECD,OECD countries,79,Digital security,VC,2016
+OECD,OECD countries,120,Digital security,VC,2017
+OECD,OECD countries,148,Digital security,VC,2018
+OECD,OECD countries,144,Digital security,VC,2019
+OECD,OECD countries,193,Digital security,VC,2020
+OECD,OECD countries,308,Digital security,VC,2021
+OECD,OECD countries,262,Digital security,VC,2022
+OECD,OECD countries,256,Digital security,VC,2023
+OECD,OECD countries,284,Digital security,VC,2024
+OECD,OECD countries,251,Digital security,VC,2025
+USA,United States,36,Digital security,VC,2012
+USA,United States,47,Digital security,VC,2013
+USA,United States,63,Digital security,VC,2014
+USA,United States,68,Digital security,VC,2015
+USA,United States,49,Digital security,VC,2016
+USA,United States,73,Digital security,VC,2017
+USA,United States,86,Digital security,VC,2018
+USA,United States,89,Digital security,VC,2019
+USA,United States,112,Digital security,VC,2020
+USA,United States,188,Digital security,VC,2021
+USA,United States,136,Digital security,VC,2022
+USA,United States,160,Digital security,VC,2023
+USA,United States,173,Digital security,VC,2024
+USA,United States,151,Digital security,VC,2025
+EU27,EU27,6,Digital security,VC,2012
+EU27,EU27,9,Digital security,VC,2013
+EU27,EU27,6,Digital security,VC,2014
+EU27,EU27,6,Digital security,VC,2015
+EU27,EU27,11,Digital security,VC,2016
+EU27,EU27,18,Digital security,VC,2017
+EU27,EU27,15,Digital security,VC,2018
+EU27,EU27,14,Digital security,VC,2019
+EU27,EU27,18,Digital security,VC,2020
+EU27,EU27,36,Digital security,VC,2021
+EU27,EU27,39,Digital security,VC,2022
+EU27,EU27,33,Digital security,VC,2023
+EU27,EU27,27,Digital security,VC,2024
+EU27,EU27,31,Digital security,VC,2025
+CHN,China (People's Republic of),3,Digital security,VC,2012
+CHN,China (People's Republic of),1,Digital security,VC,2013
+CHN,China (People's Republic of),2,Digital security,VC,2014
+CHN,China (People's Republic of),7,Digital security,VC,2015
+CHN,China (People's Republic of),8,Digital security,VC,2016
+CHN,China (People's Republic of),14,Digital security,VC,2017
+CHN,China (People's Republic of),24,Digital security,VC,2018
+CHN,China (People's Republic of),26,Digital security,VC,2019
+CHN,China (People's Republic of),28,Digital security,VC,2020
+CHN,China (People's Republic of),37,Digital security,VC,2021
+CHN,China (People's Republic of),32,Digital security,VC,2022
+CHN,China (People's Republic of),24,Digital security,VC,2023
+CHN,China (People's Republic of),14,Digital security,VC,2024
+CHN,China (People's Republic of),3,Digital security,VC,2025
+ISR,Israel,1,Digital security,VC,2012
+ISR,Israel,1,Digital security,VC,2013
+ISR,Israel,5,Digital security,VC,2014
+ISR,Israel,4,Digital security,VC,2015
+ISR,Israel,2,Digital security,VC,2016
+ISR,Israel,6,Digital security,VC,2017
+ISR,Israel,16,Digital security,VC,2018
+ISR,Israel,8,Digital security,VC,2019
+ISR,Israel,13,Digital security,VC,2020
+ISR,Israel,26,Digital security,VC,2021
+ISR,Israel,26,Digital security,VC,2022
+ISR,Israel,19,Digital security,VC,2023
+ISR,Israel,19,Digital security,VC,2024
+ISR,Israel,19,Digital security,VC,2025
+GBR,United Kingdom,1,Digital security,VC,2013
+GBR,United Kingdom,4,Digital security,VC,2014
+GBR,United Kingdom,9,Digital security,VC,2015
+GBR,United Kingdom,5,Digital security,VC,2016
+GBR,United Kingdom,5,Digital security,VC,2017
+GBR,United Kingdom,6,Digital security,VC,2018
+GBR,United Kingdom,7,Digital security,VC,2019
+GBR,United Kingdom,17,Digital security,VC,2020
+GBR,United Kingdom,14,Digital security,VC,2021
+GBR,United Kingdom,11,Digital security,VC,2022
+GBR,United Kingdom,12,Digital security,VC,2023
+GBR,United Kingdom,21,Digital security,VC,2024
+GBR,United Kingdom,23,Digital security,VC,2025
+KOR,Korea,2,Digital security,VC,2012
+KOR,Korea,3,Digital security,VC,2013
+KOR,Korea,1,Digital security,VC,2014
+KOR,Korea,4,Digital security,VC,2015
+KOR,Korea,4,Digital security,VC,2016
+KOR,Korea,4,Digital security,VC,2017
+KOR,Korea,4,Digital security,VC,2018
+KOR,Korea,11,Digital security,VC,2019
+KOR,Korea,12,Digital security,VC,2020
+KOR,Korea,11,Digital security,VC,2021
+KOR,Korea,17,Digital security,VC,2022
+KOR,Korea,12,Digital security,VC,2023
+KOR,Korea,14,Digital security,VC,2024
+KOR,Korea,9,Digital security,VC,2025
+IND,India,2,Digital security,VC,2012
+IND,India,1,Digital security,VC,2013
+IND,India,2,Digital security,VC,2015
+IND,India,5,Digital security,VC,2016
+IND,India,5,Digital security,VC,2017
+IND,India,7,Digital security,VC,2018
+IND,India,10,Digital security,VC,2019
+IND,India,9,Digital security,VC,2020
+IND,India,11,Digital security,VC,2021
+IND,India,11,Digital security,VC,2022
+IND,India,10,Digital security,VC,2023
+IND,India,13,Digital security,VC,2024
+IND,India,9,Digital security,VC,2025
+FRA,France,4,Digital security,VC,2012
+FRA,France,2,Digital security,VC,2013
+FRA,France,3,Digital security,VC,2014
+FRA,France,3,Digital security,VC,2015
+FRA,France,3,Digital security,VC,2016
+FRA,France,8,Digital security,VC,2017
+FRA,France,2,Digital security,VC,2018
+FRA,France,2,Digital security,VC,2019
+FRA,France,7,Digital security,VC,2020
+FRA,France,12,Digital security,VC,2021
+FRA,France,8,Digital security,VC,2022
+FRA,France,12,Digital security,VC,2023
+FRA,France,7,Digital security,VC,2024
+FRA,France,6,Digital security,VC,2025

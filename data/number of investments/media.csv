@@ -1,0 +1,141 @@
+Country,Country_label,Deals,INDUSTRY,STAGE,Year
+GPAI,GPAI countries,175,Media, social platforms and marketing,VC,2012
+GPAI,GPAI countries,264,Media, social platforms and marketing,VC,2013
+GPAI,GPAI countries,364,Media, social platforms and marketing,VC,2014
+GPAI,GPAI countries,377,Media, social platforms and marketing,VC,2015
+GPAI,GPAI countries,412,Media, social platforms and marketing,VC,2016
+GPAI,GPAI countries,411,Media, social platforms and marketing,VC,2017
+GPAI,GPAI countries,492,Media, social platforms and marketing,VC,2018
+GPAI,GPAI countries,528,Media, social platforms and marketing,VC,2019
+GPAI,GPAI countries,564,Media, social platforms and marketing,VC,2020
+GPAI,GPAI countries,838,Media, social platforms and marketing,VC,2021
+GPAI,GPAI countries,697,Media, social platforms and marketing,VC,2022
+GPAI,GPAI countries,677,Media, social platforms and marketing,VC,2023
+GPAI,GPAI countries,695,Media, social platforms and marketing,VC,2024
+GPAI,GPAI countries,444,Media, social platforms and marketing,VC,2025
+OECD,OECD countries,166,Media, social platforms and marketing,VC,2012
+OECD,OECD countries,251,Media, social platforms and marketing,VC,2013
+OECD,OECD countries,336,Media, social platforms and marketing,VC,2014
+OECD,OECD countries,339,Media, social platforms and marketing,VC,2015
+OECD,OECD countries,365,Media, social platforms and marketing,VC,2016
+OECD,OECD countries,366,Media, social platforms and marketing,VC,2017
+OECD,OECD countries,439,Media, social platforms and marketing,VC,2018
+OECD,OECD countries,445,Media, social platforms and marketing,VC,2019
+OECD,OECD countries,480,Media, social platforms and marketing,VC,2020
+OECD,OECD countries,735,Media, social platforms and marketing,VC,2021
+OECD,OECD countries,613,Media, social platforms and marketing,VC,2022
+OECD,OECD countries,625,Media, social platforms and marketing,VC,2023
+OECD,OECD countries,638,Media, social platforms and marketing,VC,2024
+OECD,OECD countries,400,Media, social platforms and marketing,VC,2025
+USA,United States,110,Media, social platforms and marketing,VC,2012
+USA,United States,165,Media, social platforms and marketing,VC,2013
+USA,United States,201,Media, social platforms and marketing,VC,2014
+USA,United States,196,Media, social platforms and marketing,VC,2015
+USA,United States,188,Media, social platforms and marketing,VC,2016
+USA,United States,195,Media, social platforms and marketing,VC,2017
+USA,United States,230,Media, social platforms and marketing,VC,2018
+USA,United States,195,Media, social platforms and marketing,VC,2019
+USA,United States,210,Media, social platforms and marketing,VC,2020
+USA,United States,352,Media, social platforms and marketing,VC,2021
+USA,United States,245,Media, social platforms and marketing,VC,2022
+USA,United States,267,Media, social platforms and marketing,VC,2023
+USA,United States,297,Media, social platforms and marketing,VC,2024
+USA,United States,182,Media, social platforms and marketing,VC,2025
+EU27,EU27,25,Media, social platforms and marketing,VC,2012
+EU27,EU27,40,Media, social platforms and marketing,VC,2013
+EU27,EU27,50,Media, social platforms and marketing,VC,2014
+EU27,EU27,62,Media, social platforms and marketing,VC,2015
+EU27,EU27,68,Media, social platforms and marketing,VC,2016
+EU27,EU27,69,Media, social platforms and marketing,VC,2017
+EU27,EU27,67,Media, social platforms and marketing,VC,2018
+EU27,EU27,72,Media, social platforms and marketing,VC,2019
+EU27,EU27,71,Media, social platforms and marketing,VC,2020
+EU27,EU27,117,Media, social platforms and marketing,VC,2021
+EU27,EU27,107,Media, social platforms and marketing,VC,2022
+EU27,EU27,96,Media, social platforms and marketing,VC,2023
+EU27,EU27,105,Media, social platforms and marketing,VC,2024
+EU27,EU27,64,Media, social platforms and marketing,VC,2025
+CHN,China (People's Republic of),7,Media, social platforms and marketing,VC,2012
+CHN,China (People's Republic of),10,Media, social platforms and marketing,VC,2013
+CHN,China (People's Republic of),29,Media, social platforms and marketing,VC,2014
+CHN,China (People's Republic of),53,Media, social platforms and marketing,VC,2015
+CHN,China (People's Republic of),51,Media, social platforms and marketing,VC,2016
+CHN,China (People's Republic of),67,Media, social platforms and marketing,VC,2017
+CHN,China (People's Republic of),58,Media, social platforms and marketing,VC,2018
+CHN,China (People's Republic of),55,Media, social platforms and marketing,VC,2019
+CHN,China (People's Republic of),38,Media, social platforms and marketing,VC,2020
+CHN,China (People's Republic of),83,Media, social platforms and marketing,VC,2021
+CHN,China (People's Republic of),75,Media, social platforms and marketing,VC,2022
+CHN,China (People's Republic of),89,Media, social platforms and marketing,VC,2023
+CHN,China (People's Republic of),77,Media, social platforms and marketing,VC,2024
+CHN,China (People's Republic of),49,Media, social platforms and marketing,VC,2025
+KOR,Korea,1,Media, social platforms and marketing,VC,2012
+KOR,Korea,1,Media, social platforms and marketing,VC,2013
+KOR,Korea,6,Media, social platforms and marketing,VC,2014
+KOR,Korea,8,Media, social platforms and marketing,VC,2015
+KOR,Korea,12,Media, social platforms and marketing,VC,2016
+KOR,Korea,17,Media, social platforms and marketing,VC,2017
+KOR,Korea,32,Media, social platforms and marketing,VC,2018
+KOR,Korea,55,Media, social platforms and marketing,VC,2019
+KOR,Korea,67,Media, social platforms and marketing,VC,2020
+KOR,Korea,99,Media, social platforms and marketing,VC,2021
+KOR,Korea,116,Media, social platforms and marketing,VC,2022
+KOR,Korea,101,Media, social platforms and marketing,VC,2023
+KOR,Korea,82,Media, social platforms and marketing,VC,2024
+KOR,Korea,44,Media, social platforms and marketing,VC,2025
+IND,India,6,Media, social platforms and marketing,VC,2012
+IND,India,8,Media, social platforms and marketing,VC,2013
+IND,India,19,Media, social platforms and marketing,VC,2014
+IND,India,29,Media, social platforms and marketing,VC,2015
+IND,India,35,Media, social platforms and marketing,VC,2016
+IND,India,26,Media, social platforms and marketing,VC,2017
+IND,India,34,Media, social platforms and marketing,VC,2018
+IND,India,53,Media, social platforms and marketing,VC,2019
+IND,India,54,Media, social platforms and marketing,VC,2020
+IND,India,64,Media, social platforms and marketing,VC,2021
+IND,India,57,Media, social platforms and marketing,VC,2022
+IND,India,27,Media, social platforms and marketing,VC,2023
+IND,India,37,Media, social platforms and marketing,VC,2024
+IND,India,30,Media, social platforms and marketing,VC,2025
+JPN,Japan,5,Media, social platforms and marketing,VC,2012
+JPN,Japan,6,Media, social platforms and marketing,VC,2013
+JPN,Japan,13,Media, social platforms and marketing,VC,2014
+JPN,Japan,9,Media, social platforms and marketing,VC,2015
+JPN,Japan,9,Media, social platforms and marketing,VC,2016
+JPN,Japan,20,Media, social platforms and marketing,VC,2017
+JPN,Japan,28,Media, social platforms and marketing,VC,2018
+JPN,Japan,35,Media, social platforms and marketing,VC,2019
+JPN,Japan,40,Media, social platforms and marketing,VC,2020
+JPN,Japan,41,Media, social platforms and marketing,VC,2021
+JPN,Japan,41,Media, social platforms and marketing,VC,2022
+JPN,Japan,60,Media, social platforms and marketing,VC,2023
+JPN,Japan,75,Media, social platforms and marketing,VC,2024
+JPN,Japan,48,Media, social platforms and marketing,VC,2025
+GBR,United Kingdom,10,Media, social platforms and marketing,VC,2012
+GBR,United Kingdom,17,Media, social platforms and marketing,VC,2013
+GBR,United Kingdom,23,Media, social platforms and marketing,VC,2014
+GBR,United Kingdom,22,Media, social platforms and marketing,VC,2015
+GBR,United Kingdom,29,Media, social platforms and marketing,VC,2016
+GBR,United Kingdom,23,Media, social platforms and marketing,VC,2017
+GBR,United Kingdom,28,Media, social platforms and marketing,VC,2018
+GBR,United Kingdom,27,Media, social platforms and marketing,VC,2019
+GBR,United Kingdom,28,Media, social platforms and marketing,VC,2020
+GBR,United Kingdom,46,Media, social platforms and marketing,VC,2021
+GBR,United Kingdom,43,Media, social platforms and marketing,VC,2022
+GBR,United Kingdom,42,Media, social platforms and marketing,VC,2023
+GBR,United Kingdom,41,Media, social platforms and marketing,VC,2024
+GBR,United Kingdom,29,Media, social platforms and marketing,VC,2025
+FRA,France,11,Media, social platforms and marketing,VC,2012
+FRA,France,8,Media, social platforms and marketing,VC,2013
+FRA,France,8,Media, social platforms and marketing,VC,2014
+FRA,France,13,Media, social platforms and marketing,VC,2015
+FRA,France,14,Media, social platforms and marketing,VC,2016
+FRA,France,26,Media, social platforms and marketing,VC,2017
+FRA,France,23,Media, social platforms and marketing,VC,2018
+FRA,France,24,Media, social platforms and marketing,VC,2019
+FRA,France,29,Media, social platforms and marketing,VC,2020
+FRA,France,31,Media, social platforms and marketing,VC,2021
+FRA,France,34,Media, social platforms and marketing,VC,2022
+FRA,France,24,Media, social platforms and marketing,VC,2023
+FRA,France,20,Media, social platforms and marketing,VC,2024
+FRA,France,7,Media, social platforms and marketing,VC,2025

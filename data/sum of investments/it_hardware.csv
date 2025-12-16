@@ -1,0 +1,135 @@
+Country,Country_label,INDUSTRY,STAGE,Sum_of_deals,Year
+CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,33.027096,2012
+CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,52.500043,2013
+CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,320.821056,2014
+CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,600.7910725,2015
+CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,1732.104017,2016
+CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,2298.435642,2017
+CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,4958.744601,2018
+CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,2674.034053,2019
+CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,4978.762377,2020
+CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,7542.713844,2021
+CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,5316.359943,2022
+CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,3414.3993605,2023
+CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,3390.8958395,2024
+CHN,China (People's Republic of),Robots, sensors and IT hardware,VC,2385.390233,2025
+GPAI,GPAI countries,Robots, sensors and IT hardware,VC,242.432409,2012
+GPAI,GPAI countries,Robots, sensors and IT hardware,VC,93.793958,2013
+GPAI,GPAI countries,Robots, sensors and IT hardware,VC,310.671364,2014
+GPAI,GPAI countries,Robots, sensors and IT hardware,VC,473.65714,2015
+GPAI,GPAI countries,Robots, sensors and IT hardware,VC,690.371262,2016
+GPAI,GPAI countries,Robots, sensors and IT hardware,VC,1418.5144925,2017
+GPAI,GPAI countries,Robots, sensors and IT hardware,VC,1787.4966605,2018
+GPAI,GPAI countries,Robots, sensors and IT hardware,VC,1808.649142,2019
+GPAI,GPAI countries,Robots, sensors and IT hardware,VC,3162.528514,2020
+GPAI,GPAI countries,Robots, sensors and IT hardware,VC,5621.363371,2021
+GPAI,GPAI countries,Robots, sensors and IT hardware,VC,4105.118303,2022
+GPAI,GPAI countries,Robots, sensors and IT hardware,VC,3976.013175,2023
+GPAI,GPAI countries,Robots, sensors and IT hardware,VC,7222.76095,2024
+GPAI,GPAI countries,Robots, sensors and IT hardware,VC,6953.454502,2025
+OECD,OECD countries,Robots, sensors and IT hardware,VC,240.984335,2012
+OECD,OECD countries,Robots, sensors and IT hardware,VC,93.293958,2013
+OECD,OECD countries,Robots, sensors and IT hardware,VC,309.320443,2014
+OECD,OECD countries,Robots, sensors and IT hardware,VC,472.135671,2015
+OECD,OECD countries,Robots, sensors and IT hardware,VC,686.011607,2016
+OECD,OECD countries,Robots, sensors and IT hardware,VC,1388.326717,2017
+OECD,OECD countries,Robots, sensors and IT hardware,VC,1777.9706605,2018
+OECD,OECD countries,Robots, sensors and IT hardware,VC,1774.332475,2019
+OECD,OECD countries,Robots, sensors and IT hardware,VC,2978.93272,2020
+OECD,OECD countries,Robots, sensors and IT hardware,VC,5515.7325075,2021
+OECD,OECD countries,Robots, sensors and IT hardware,VC,3964.379283,2022
+OECD,OECD countries,Robots, sensors and IT hardware,VC,3866.483016,2023
+OECD,OECD countries,Robots, sensors and IT hardware,VC,7102.694258,2024
+OECD,OECD countries,Robots, sensors and IT hardware,VC,6837.191098,2025
+USA,United States,Robots, sensors and IT hardware,VC,99.53,2012
+USA,United States,Robots, sensors and IT hardware,VC,70.67999999999999,2013
+USA,United States,Robots, sensors and IT hardware,VC,270.075259,2014
+USA,United States,Robots, sensors and IT hardware,VC,363.096727,2015
+USA,United States,Robots, sensors and IT hardware,VC,541.82,2016
+USA,United States,Robots, sensors and IT hardware,VC,873.296124,2017
+USA,United States,Robots, sensors and IT hardware,VC,1182.85,2018
+USA,United States,Robots, sensors and IT hardware,VC,1038.302091,2019
+USA,United States,Robots, sensors and IT hardware,VC,1748.421955,2020
+USA,United States,Robots, sensors and IT hardware,VC,3406.175846,2021
+USA,United States,Robots, sensors and IT hardware,VC,2454.273757,2022
+USA,United States,Robots, sensors and IT hardware,VC,2052.925975,2023
+USA,United States,Robots, sensors and IT hardware,VC,4347.433988,2024
+USA,United States,Robots, sensors and IT hardware,VC,3981.179726,2025
+GBR,United Kingdom,Robots, sensors and IT hardware,VC,1.524824,2014
+GBR,United Kingdom,Robots, sensors and IT hardware,VC,1.677685,2015
+GBR,United Kingdom,Robots, sensors and IT hardware,VC,35.928338,2016
+GBR,United Kingdom,Robots, sensors and IT hardware,VC,88.311499,2017
+GBR,United Kingdom,Robots, sensors and IT hardware,VC,234.768278,2018
+GBR,United Kingdom,Robots, sensors and IT hardware,VC,26.900519000000003,2019
+GBR,United Kingdom,Robots, sensors and IT hardware,VC,407.42310499999996,2020
+GBR,United Kingdom,Robots, sensors and IT hardware,VC,539.72262,2021
+GBR,United Kingdom,Robots, sensors and IT hardware,VC,62.388472,2022
+GBR,United Kingdom,Robots, sensors and IT hardware,VC,80.1945455,2023
+GBR,United Kingdom,Robots, sensors and IT hardware,VC,355.0554465,2024
+GBR,United Kingdom,Robots, sensors and IT hardware,VC,1197.4083285,2025
+KOR,Korea,Robots, sensors and IT hardware,VC,3.405776,2013
+KOR,Korea,Robots, sensors and IT hardware,VC,1.163266,2014
+KOR,Korea,Robots, sensors and IT hardware,VC,2.5434335,2015
+KOR,Korea,Robots, sensors and IT hardware,VC,14.147772999999999,2016
+KOR,Korea,Robots, sensors and IT hardware,VC,26.856386999999998,2017
+KOR,Korea,Robots, sensors and IT hardware,VC,108.525747,2018
+KOR,Korea,Robots, sensors and IT hardware,VC,67.47707,2019
+KOR,Korea,Robots, sensors and IT hardware,VC,74.7244995,2020
+KOR,Korea,Robots, sensors and IT hardware,VC,302.16075,2021
+KOR,Korea,Robots, sensors and IT hardware,VC,318.018881,2022
+KOR,Korea,Robots, sensors and IT hardware,VC,445.1130625,2023
+KOR,Korea,Robots, sensors and IT hardware,VC,622.220946,2024
+KOR,Korea,Robots, sensors and IT hardware,VC,777.6718165,2025
+EU27,EU27,Robots, sensors and IT hardware,VC,43.454335,2012
+EU27,EU27,Robots, sensors and IT hardware,VC,16.058182,2013
+EU27,EU27,Robots, sensors and IT hardware,VC,12.316386999999999,2014
+EU27,EU27,Robots, sensors and IT hardware,VC,18.140984,2015
+EU27,EU27,Robots, sensors and IT hardware,VC,12.286928,2016
+EU27,EU27,Robots, sensors and IT hardware,VC,30.578927,2017
+EU27,EU27,Robots, sensors and IT hardware,VC,91.435889,2018
+EU27,EU27,Robots, sensors and IT hardware,VC,44.163354,2019
+EU27,EU27,Robots, sensors and IT hardware,VC,108.7598055,2020
+EU27,EU27,Robots, sensors and IT hardware,VC,336.95710099999997,2021
+EU27,EU27,Robots, sensors and IT hardware,VC,220.480672,2022
+EU27,EU27,Robots, sensors and IT hardware,VC,584.066404,2023
+EU27,EU27,Robots, sensors and IT hardware,VC,568.629166,2024
+EU27,EU27,Robots, sensors and IT hardware,VC,405.209495,2025
+CAN,Canada,Robots, sensors and IT hardware,VC,2.5,2013
+CAN,Canada,Robots, sensors and IT hardware,VC,8.742278,2014
+CAN,Canada,Robots, sensors and IT hardware,VC,1.128948,2015
+CAN,Canada,Robots, sensors and IT hardware,VC,0.85,2016
+CAN,Canada,Robots, sensors and IT hardware,VC,120.61601999999999,2017
+CAN,Canada,Robots, sensors and IT hardware,VC,27.802068499999997,2018
+CAN,Canada,Robots, sensors and IT hardware,VC,47.46265,2019
+CAN,Canada,Robots, sensors and IT hardware,VC,84.70745600000001,2020
+CAN,Canada,Robots, sensors and IT hardware,VC,312.999454,2021
+CAN,Canada,Robots, sensors and IT hardware,VC,335.03493,2022
+CAN,Canada,Robots, sensors and IT hardware,VC,172.883175,2023
+CAN,Canada,Robots, sensors and IT hardware,VC,783.910243,2024
+CAN,Canada,Robots, sensors and IT hardware,VC,145.141925,2025
+ISR,Israel,Robots, sensors and IT hardware,VC,88,2012
+ISR,Israel,Robots, sensors and IT hardware,VC,0.65,2013
+ISR,Israel,Robots, sensors and IT hardware,VC,60.5,2015
+ISR,Israel,Robots, sensors and IT hardware,VC,16.5,2016
+ISR,Israel,Robots, sensors and IT hardware,VC,167,2017
+ISR,Israel,Robots, sensors and IT hardware,VC,21,2018
+ISR,Israel,Robots, sensors and IT hardware,VC,315.35,2019
+ISR,Israel,Robots, sensors and IT hardware,VC,270,2020
+ISR,Israel,Robots, sensors and IT hardware,VC,316.31890300000003,2021
+ISR,Israel,Robots, sensors and IT hardware,VC,188.5,2022
+ISR,Israel,Robots, sensors and IT hardware,VC,50.817088,2023
+ISR,Israel,Robots, sensors and IT hardware,VC,74.9,2024
+ISR,Israel,Robots, sensors and IT hardware,VC,54,2025
+CHE,Switzerland,Robots, sensors and IT hardware,VC,10,2012
+CHE,Switzerland,Robots, sensors and IT hardware,VC,5.5,2014
+CHE,Switzerland,Robots, sensors and IT hardware,VC,3.208143,2015
+CHE,Switzerland,Robots, sensors and IT hardware,VC,22.269427,2016
+CHE,Switzerland,Robots, sensors and IT hardware,VC,7.5,2017
+CHE,Switzerland,Robots, sensors and IT hardware,VC,54.230942,2018
+CHE,Switzerland,Robots, sensors and IT hardware,VC,97.243079,2019
+CHE,Switzerland,Robots, sensors and IT hardware,VC,205.054069,2020
+CHE,Switzerland,Robots, sensors and IT hardware,VC,80.4642345,2021
+CHE,Switzerland,Robots, sensors and IT hardware,VC,155.808296,2022
+CHE,Switzerland,Robots, sensors and IT hardware,VC,151.778935,2023
+CHE,Switzerland,Robots, sensors and IT hardware,VC,135.446927,2024
+CHE,Switzerland,Robots, sensors and IT hardware,VC,150.981753,2025

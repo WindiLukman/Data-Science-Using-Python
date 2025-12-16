@@ -1,0 +1,77 @@
+Country,Country_label,INDUSTRY,STAGE,Sum_of_deals,Year
+GPAI,GPAI countries,Government, security and defence,VC,32.14,2012
+GPAI,GPAI countries,Government, security and defence,VC,18.81,2013
+GPAI,GPAI countries,Government, security and defence,VC,4.83,2014
+GPAI,GPAI countries,Government, security and defence,VC,6.1,2015
+GPAI,GPAI countries,Government, security and defence,VC,39.298202,2016
+GPAI,GPAI countries,Government, security and defence,VC,81.0979275,2017
+GPAI,GPAI countries,Government, security and defence,VC,69.363978,2018
+GPAI,GPAI countries,Government, security and defence,VC,250.439173,2019
+GPAI,GPAI countries,Government, security and defence,VC,258.415119,2020
+GPAI,GPAI countries,Government, security and defence,VC,1085.391075,2021
+GPAI,GPAI countries,Government, security and defence,VC,1840.2424785,2022
+GPAI,GPAI countries,Government, security and defence,VC,484.66222,2023
+GPAI,GPAI countries,Government, security and defence,VC,2320.56678,2024
+GPAI,GPAI countries,Government, security and defence,VC,1555.960648,2025
+OECD,OECD countries,Government, security and defence,VC,26.25,2012
+OECD,OECD countries,Government, security and defence,VC,18.81,2013
+OECD,OECD countries,Government, security and defence,VC,4.83,2014
+OECD,OECD countries,Government, security and defence,VC,6.1,2015
+OECD,OECD countries,Government, security and defence,VC,38.85,2016
+OECD,OECD countries,Government, security and defence,VC,80.820895,2017
+OECD,OECD countries,Government, security and defence,VC,69.02,2018
+OECD,OECD countries,Government, security and defence,VC,225.97,2019
+OECD,OECD countries,Government, security and defence,VC,258.1,2020
+OECD,OECD countries,Government, security and defence,VC,1085.391075,2021
+OECD,OECD countries,Government, security and defence,VC,1831.5207965,2022
+OECD,OECD countries,Government, security and defence,VC,484.66222,2023
+OECD,OECD countries,Government, security and defence,VC,2318.314623,2024
+OECD,OECD countries,Government, security and defence,VC,1525.024532,2025
+USA,United States,Government, security and defence,VC,26.25,2012
+USA,United States,Government, security and defence,VC,18.81,2013
+USA,United States,Government, security and defence,VC,4.83,2014
+USA,United States,Government, security and defence,VC,6.1,2015
+USA,United States,Government, security and defence,VC,38.85,2016
+USA,United States,Government, security and defence,VC,79.55499999999999,2017
+USA,United States,Government, security and defence,VC,69.02,2018
+USA,United States,Government, security and defence,VC,225.97,2019
+USA,United States,Government, security and defence,VC,258.1,2020
+USA,United States,Government, security and defence,VC,1061.8,2021
+USA,United States,Government, security and defence,VC,1616.7699910000001,2022
+USA,United States,Government, security and defence,VC,179.267972,2023
+USA,United States,Government, security and defence,VC,1672.2605879999999,2024
+USA,United States,Government, security and defence,VC,562.04856,2025
+EU27,EU27,Government, security and defence,VC,23.591075,2021
+EU27,EU27,Government, security and defence,VC,214.7508055,2022
+EU27,EU27,Government, security and defence,VC,305.394248,2023
+EU27,EU27,Government, security and defence,VC,645.788304,2024
+EU27,EU27,Government, security and defence,VC,959.212156,2025
+DEU,Germany,Government, security and defence,VC,23.591075,2021
+DEU,Germany,Government, security and defence,VC,191.1985835,2022
+DEU,Germany,Government, security and defence,VC,293.814712,2023
+DEU,Germany,Government, security and defence,VC,544.741418,2024
+DEU,Germany,Government, security and defence,VC,886.796408,2025
+CHN,China (People's Republic of),Government, security and defence,VC,0.30808,2016
+CHN,China (People's Republic of),Government, security and defence,VC,73.852845,2017
+CHN,China (People's Republic of),Government, security and defence,VC,183.115341,2018
+CHN,China (People's Republic of),Government, security and defence,VC,308.32102100000003,2019
+CHN,China (People's Republic of),Government, security and defence,VC,0,2020
+CHN,China (People's Republic of),Government, security and defence,VC,1.479873,2021
+CHN,China (People's Republic of),Government, security and defence,VC,30.689921,2022
+CHN,China (People's Republic of),Government, security and defence,VC,286.36101199999996,2024
+CHN,China (People's Republic of),Government, security and defence,VC,30.5228655,2025
+PRT,Portugal,Government, security and defence,VC,23.552222,2022
+PRT,Portugal,Government, security and defence,VC,76.10565,2024
+PRT,Portugal,Government, security and defence,VC,2.618132,2025
+IND,India,Government, security and defence,VC,5.89,2012
+IND,India,Government, security and defence,VC,0.448202,2016
+IND,India,Government, security and defence,VC,0.2770325,2017
+IND,India,Government, security and defence,VC,0.343978,2018
+IND,India,Government, security and defence,VC,24.469172999999998,2019
+IND,India,Government, security and defence,VC,8.721682,2022
+IND,India,Government, security and defence,VC,2.252157,2024
+IND,India,Government, security and defence,VC,30.936116000000002,2025
+EST,Estonia,Government, security and defence,VC,7.0842469999999995,2024
+EST,Estonia,Government, security and defence,VC,58.209903,2025
+FRA,France,Government, security and defence,VC,3.150668,2023
+FRA,France,Government, security and defence,VC,9.219709,2024

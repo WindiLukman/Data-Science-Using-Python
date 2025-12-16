@@ -1,0 +1,137 @@
+Country,Country_label,INDUSTRY,STAGE,Sum_of_deals,Year
+GPAI,GPAI countries,Financial and insurance services,VC,265.456977,2012
+GPAI,GPAI countries,Financial and insurance services,VC,439.559414,2013
+GPAI,GPAI countries,Financial and insurance services,VC,1921.952854,2014
+GPAI,GPAI countries,Financial and insurance services,VC,3359.432115,2015
+GPAI,GPAI countries,Financial and insurance services,VC,1881.717481,2016
+GPAI,GPAI countries,Financial and insurance services,VC,2872.2134665,2017
+GPAI,GPAI countries,Financial and insurance services,VC,4715.3841455,2018
+GPAI,GPAI countries,Financial and insurance services,VC,7787.876079,2019
+GPAI,GPAI countries,Financial and insurance services,VC,7453.192785,2020
+GPAI,GPAI countries,Financial and insurance services,VC,19079.6758525,2021
+GPAI,GPAI countries,Financial and insurance services,VC,14141.4654375,2022
+GPAI,GPAI countries,Financial and insurance services,VC,14598.46294,2023
+GPAI,GPAI countries,Financial and insurance services,VC,4515.283974,2024
+GPAI,GPAI countries,Financial and insurance services,VC,11353.778815000001,2025
+OECD,OECD countries,Financial and insurance services,VC,239.32917600000002,2012
+OECD,OECD countries,Financial and insurance services,VC,406.845205,2013
+OECD,OECD countries,Financial and insurance services,VC,1913.8636995,2014
+OECD,OECD countries,Financial and insurance services,VC,3265.539273,2015
+OECD,OECD countries,Financial and insurance services,VC,1794.167443,2016
+OECD,OECD countries,Financial and insurance services,VC,2764.320418,2017
+OECD,OECD countries,Financial and insurance services,VC,4522.9784745,2018
+OECD,OECD countries,Financial and insurance services,VC,7330.7256925,2019
+OECD,OECD countries,Financial and insurance services,VC,6539.126277,2020
+OECD,OECD countries,Financial and insurance services,VC,17461.6454775,2021
+OECD,OECD countries,Financial and insurance services,VC,12563.6905305,2022
+OECD,OECD countries,Financial and insurance services,VC,13226.793566,2023
+OECD,OECD countries,Financial and insurance services,VC,3787.204401,2024
+OECD,OECD countries,Financial and insurance services,VC,10915.248926,2025
+USA,United States,Financial and insurance services,VC,210.76,2012
+USA,United States,Financial and insurance services,VC,281.027576,2013
+USA,United States,Financial and insurance services,VC,1408.012696,2014
+USA,United States,Financial and insurance services,VC,2582.126333,2015
+USA,United States,Financial and insurance services,VC,1309.92784,2016
+USA,United States,Financial and insurance services,VC,2111.41534,2017
+USA,United States,Financial and insurance services,VC,3507.975982,2018
+USA,United States,Financial and insurance services,VC,4331.565808,2019
+USA,United States,Financial and insurance services,VC,4639.029399,2020
+USA,United States,Financial and insurance services,VC,9672.577811,2021
+USA,United States,Financial and insurance services,VC,8121.136551,2022
+USA,United States,Financial and insurance services,VC,11304.370934,2023
+USA,United States,Financial and insurance services,VC,2730.492091,2024
+USA,United States,Financial and insurance services,VC,3912.659859,2025
+CHN,China (People's Republic of),Financial and insurance services,VC,6.117452,2013
+CHN,China (People's Republic of),Financial and insurance services,VC,53.3019005,2014
+CHN,China (People's Republic of),Financial and insurance services,VC,773.03039,2015
+CHN,China (People's Republic of),Financial and insurance services,VC,2611.6431035,2016
+CHN,China (People's Republic of),Financial and insurance services,VC,2913.1692939999994,2017
+CHN,China (People's Republic of),Financial and insurance services,VC,6144.186242,2018
+CHN,China (People's Republic of),Financial and insurance services,VC,856.562618,2019
+CHN,China (People's Republic of),Financial and insurance services,VC,407.86285050000004,2020
+CHN,China (People's Republic of),Financial and insurance services,VC,1630.9353919999999,2021
+CHN,China (People's Republic of),Financial and insurance services,VC,322.14727600000003,2022
+CHN,China (People's Republic of),Financial and insurance services,VC,379.185927,2023
+CHN,China (People's Republic of),Financial and insurance services,VC,374.039737,2024
+CHN,China (People's Republic of),Financial and insurance services,VC,316.280857,2025
+EU27,EU27,Financial and insurance services,VC,8.345599,2012
+EU27,EU27,Financial and insurance services,VC,35.120329,2013
+EU27,EU27,Financial and insurance services,VC,455.89891900000003,2014
+EU27,EU27,Financial and insurance services,VC,414.4575755,2015
+EU27,EU27,Financial and insurance services,VC,153.186308,2016
+EU27,EU27,Financial and insurance services,VC,143.19645,2017
+EU27,EU27,Financial and insurance services,VC,41.490661499999995,2018
+EU27,EU27,Financial and insurance services,VC,913.534702,2019
+EU27,EU27,Financial and insurance services,VC,1306.2231120000001,2020
+EU27,EU27,Financial and insurance services,VC,4104.384048,2021
+EU27,EU27,Financial and insurance services,VC,1994.120406,2022
+EU27,EU27,Financial and insurance services,VC,731.946402,2023
+EU27,EU27,Financial and insurance services,VC,226.5627515,2024
+EU27,EU27,Financial and insurance services,VC,612.1509925,2025
+GBR,United Kingdom,Financial and insurance services,VC,6.253577,2012
+GBR,United Kingdom,Financial and insurance services,VC,85.54574699999999,2013
+GBR,United Kingdom,Financial and insurance services,VC,15.799692,2014
+GBR,United Kingdom,Financial and insurance services,VC,198.12633799999998,2015
+GBR,United Kingdom,Financial and insurance services,VC,142.521765,2016
+GBR,United Kingdom,Financial and insurance services,VC,375.002423,2017
+GBR,United Kingdom,Financial and insurance services,VC,227.6423525,2018
+GBR,United Kingdom,Financial and insurance services,VC,730.862856,2019
+GBR,United Kingdom,Financial and insurance services,VC,150.574942,2020
+GBR,United Kingdom,Financial and insurance services,VC,677.831055,2021
+GBR,United Kingdom,Financial and insurance services,VC,639.567453,2022
+GBR,United Kingdom,Financial and insurance services,VC,377.08745749999997,2023
+GBR,United Kingdom,Financial and insurance services,VC,260.83741100000003,2024
+GBR,United Kingdom,Financial and insurance services,VC,5717.4678415,2025
+IND,India,Financial and insurance services,VC,14.127801,2012
+IND,India,Financial and insurance services,VC,26.714209,2013
+IND,India,Financial and insurance services,VC,5.7506235000000006,2014
+IND,India,Financial and insurance services,VC,61.334374,2015
+IND,India,Financial and insurance services,VC,75.300038,2016
+IND,India,Financial and insurance services,VC,84.28768050000001,2017
+IND,India,Financial and insurance services,VC,153.324548,2018
+IND,India,Financial and insurance services,VC,378.86863900000003,2019
+IND,India,Financial and insurance services,VC,749.666816,2020
+IND,India,Financial and insurance services,VC,946.615233,2021
+IND,India,Financial and insurance services,VC,831.143286,2022
+IND,India,Financial and insurance services,VC,864.725439,2023
+IND,India,Financial and insurance services,VC,306.841891,2024
+IND,India,Financial and insurance services,VC,218.167843,2025
+SWE,Sweden,Financial and insurance services,VC,121.10466,2014
+SWE,Sweden,Financial and insurance services,VC,36.868788,2016
+SWE,Sweden,Financial and insurance services,VC,5.9105360000000005,2017
+SWE,Sweden,Financial and insurance services,VC,20,2018
+SWE,Sweden,Financial and insurance services,VC,565.517005,2019
+SWE,Sweden,Financial and insurance services,VC,862.2518825,2020
+SWE,Sweden,Financial and insurance services,VC,1672.94087,2021
+SWE,Sweden,Financial and insurance services,VC,1012.6875640000001,2022
+SWE,Sweden,Financial and insurance services,VC,193.28247000000002,2023
+SWE,Sweden,Financial and insurance services,VC,23.910472,2024
+SWE,Sweden,Financial and insurance services,VC,21.732657,2025
+SGP,Singapore,Financial and insurance services,VC,12,2012
+SGP,Singapore,Financial and insurance services,VC,6,2013
+SGP,Singapore,Financial and insurance services,VC,2.338531,2014
+SGP,Singapore,Financial and insurance services,VC,31.558467999999998,2015
+SGP,Singapore,Financial and insurance services,VC,12.25,2016
+SGP,Singapore,Financial and insurance services,VC,22.88,2017
+SGP,Singapore,Financial and insurance services,VC,29.251644,2018
+SGP,Singapore,Financial and insurance services,VC,62.183312,2019
+SGP,Singapore,Financial and insurance services,VC,124.584465,2020
+SGP,Singapore,Financial and insurance services,VC,580.660536,2021
+SGP,Singapore,Financial and insurance services,VC,613.588427,2022
+SGP,Singapore,Financial and insurance services,VC,474.14799999999997,2023
+SGP,Singapore,Financial and insurance services,VC,350.862,2024
+SGP,Singapore,Financial and insurance services,VC,145.681255,2025
+CAN,Canada,Financial and insurance services,VC,6.97,2012
+CAN,Canada,Financial and insurance services,VC,3.1501770000000002,2013
+CAN,Canada,Financial and insurance services,VC,2.442278,2014
+CAN,Canada,Financial and insurance services,VC,5.5,2015
+CAN,Canada,Financial and insurance services,VC,44.67,2016
+CAN,Canada,Financial and insurance services,VC,8.88602,2017
+CAN,Canada,Financial and insurance services,VC,130.3949165,2018
+CAN,Canada,Financial and insurance services,VC,455.44347300000004,2019
+CAN,Canada,Financial and insurance services,VC,72.11971,2020
+CAN,Canada,Financial and insurance services,VC,881.6133209999999,2021
+CAN,Canada,Financial and insurance services,VC,423.22754499999996,2022
+CAN,Canada,Financial and insurance services,VC,262.343939,2023
+CAN,Canada,Financial and insurance services,VC,37.540576,2024
+CAN,Canada,Financial and insurance services,VC,39.76572,2025

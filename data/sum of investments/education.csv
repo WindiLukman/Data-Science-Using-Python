@@ -1,0 +1,137 @@
+Country,Country_label,INDUSTRY,STAGE,Sum_of_deals,Year
+GPAI,GPAI countries,Education and training,VC,87.94815150000001,2012
+GPAI,GPAI countries,Education and training,VC,189.9351015,2013
+GPAI,GPAI countries,Education and training,VC,360.0744865,2014
+GPAI,GPAI countries,Education and training,VC,487.204388,2015
+GPAI,GPAI countries,Education and training,VC,285.3952,2016
+GPAI,GPAI countries,Education and training,VC,303.2983145,2017
+GPAI,GPAI countries,Education and training,VC,671.1581975,2018
+GPAI,GPAI countries,Education and training,VC,786.0563125,2019
+GPAI,GPAI countries,Education and training,VC,930.6474145,2020
+GPAI,GPAI countries,Education and training,VC,3351.5188645,2021
+GPAI,GPAI countries,Education and training,VC,1950.7420525,2022
+GPAI,GPAI countries,Education and training,VC,890.2690485,2023
+GPAI,GPAI countries,Education and training,VC,953.1221625,2024
+GPAI,GPAI countries,Education and training,VC,835.5802645,2025
+OECD,OECD countries,Education and training,VC,86.9796515,2012
+OECD,OECD countries,Education and training,VC,182.952971,2013
+OECD,OECD countries,Education and training,VC,353.6042195,2014
+OECD,OECD countries,Education and training,VC,465.385222,2015
+OECD,OECD countries,Education and training,VC,271.723483,2016
+OECD,OECD countries,Education and training,VC,226.071323,2017
+OECD,OECD countries,Education and training,VC,593.6167445,2018
+OECD,OECD countries,Education and training,VC,608.3759605,2019
+OECD,OECD countries,Education and training,VC,847.15353,2020
+OECD,OECD countries,Education and training,VC,2663.9454245,2021
+OECD,OECD countries,Education and training,VC,1413.9599504999999,2022
+OECD,OECD countries,Education and training,VC,708.115218,2023
+OECD,OECD countries,Education and training,VC,854.937585,2024
+OECD,OECD countries,Education and training,VC,727.4846825,2025
+CHN,China (People's Republic of),Education and training,VC,17.377316,2013
+CHN,China (People's Republic of),Education and training,VC,81.50296399999999,2014
+CHN,China (People's Republic of),Education and training,VC,139.513915,2015
+CHN,China (People's Republic of),Education and training,VC,404.88802,2016
+CHN,China (People's Republic of),Education and training,VC,877.6238425,2017
+CHN,China (People's Republic of),Education and training,VC,2132.589891,2018
+CHN,China (People's Republic of),Education and training,VC,789.088259,2019
+CHN,China (People's Republic of),Education and training,VC,3342.882704,2020
+CHN,China (People's Republic of),Education and training,VC,600.139263,2021
+CHN,China (People's Republic of),Education and training,VC,251.476561,2022
+CHN,China (People's Republic of),Education and training,VC,81.68038899999999,2023
+CHN,China (People's Republic of),Education and training,VC,10.546015,2024
+CHN,China (People's Republic of),Education and training,VC,2.773917,2025
+USA,United States,Education and training,VC,64.43,2012
+USA,United States,Education and training,VC,156.33,2013
+USA,United States,Education and training,VC,329.645001,2014
+USA,United States,Education and training,VC,393.18,2015
+USA,United States,Education and training,VC,241.693095,2016
+USA,United States,Education and training,VC,184.92,2017
+USA,United States,Education and training,VC,405.265752,2018
+USA,United States,Education and training,VC,463.435267,2019
+USA,United States,Education and training,VC,619.601985,2020
+USA,United States,Education and training,VC,1531.336458,2021
+USA,United States,Education and training,VC,471.613295,2022
+USA,United States,Education and training,VC,282.0500705,2023
+USA,United States,Education and training,VC,574.560144,2024
+USA,United States,Education and training,VC,571.635863,2025
+IND,India,Education and training,VC,0.9685,2012
+IND,India,Education and training,VC,6.8921305,2013
+IND,India,Education and training,VC,0.041032,2014
+IND,India,Education and training,VC,21.489166,2015
+IND,India,Education and training,VC,11.556349,2016
+IND,India,Education and training,VC,51.9505615,2017
+IND,India,Education and training,VC,72.020065,2018
+IND,India,Education and training,VC,155.077761,2019
+IND,India,Education and training,VC,47.6081475,2020
+IND,India,Education and training,VC,503.782465,2021
+IND,India,Education and training,VC,491.517687,2022
+IND,India,Education and training,VC,161.4842355,2023
+IND,India,Education and training,VC,81.5712565,2024
+IND,India,Education and training,VC,67.174526,2025
+GBR,United Kingdom,Education and training,VC,4.9303245,2012
+GBR,United Kingdom,Education and training,VC,0.822383,2013
+GBR,United Kingdom,Education and training,VC,1.776005,2014
+GBR,United Kingdom,Education and training,VC,6.377732,2015
+GBR,United Kingdom,Education and training,VC,6.588311,2016
+GBR,United Kingdom,Education and training,VC,11.859385,2017
+GBR,United Kingdom,Education and training,VC,25.01274,2018
+GBR,United Kingdom,Education and training,VC,30.7274325,2019
+GBR,United Kingdom,Education and training,VC,33.229875,2020
+GBR,United Kingdom,Education and training,VC,469.494808,2021
+GBR,United Kingdom,Education and training,VC,475.368142,2022
+GBR,United Kingdom,Education and training,VC,175.416896,2023
+GBR,United Kingdom,Education and training,VC,41.398548,2024
+GBR,United Kingdom,Education and training,VC,33.4984325,2025
+KOR,Korea,Education and training,VC,1.346172,2012
+KOR,Korea,Education and training,VC,1.8630689999999999,2013
+KOR,Korea,Education and training,VC,4.9755139999999995,2014
+KOR,Korea,Education and training,VC,8.335222,2015
+KOR,Korea,Education and training,VC,4.8420895,2016
+KOR,Korea,Education and training,VC,9.319745000000001,2017
+KOR,Korea,Education and training,VC,36.948274,2018
+KOR,Korea,Education and training,VC,64.34321,2019
+KOR,Korea,Education and training,VC,107.206215,2020
+KOR,Korea,Education and training,VC,375.19221650000003,2021
+KOR,Korea,Education and training,VC,209.810065,2022
+KOR,Korea,Education and training,VC,93.7279425,2023
+KOR,Korea,Education and training,VC,55.410894,2024
+KOR,Korea,Education and training,VC,31.95908,2025
+EU27,EU27,Education and training,VC,7.221997,2012
+EU27,EU27,Education and training,VC,13.258073999999999,2013
+EU27,EU27,Education and training,VC,2.8133065000000004,2014
+EU27,EU27,Education and training,VC,41.616473,2015
+EU27,EU27,Education and training,VC,7.3148599999999995,2016
+EU27,EU27,Education and training,VC,7.731968999999999,2017
+EU27,EU27,Education and training,VC,96.2515615,2018
+EU27,EU27,Education and training,VC,37.296619,2019
+EU27,EU27,Education and training,VC,61.044810999999996,2020
+EU27,EU27,Education and training,VC,237.119271,2021
+EU27,EU27,Education and training,VC,160.3977855,2022
+EU27,EU27,Education and training,VC,46.565905,2023
+EU27,EU27,Education and training,VC,108.38798,2024
+EU27,EU27,Education and training,VC,49.800475,2025
+FRA,France,Education and training,VC,1.656909,2012
+FRA,France,Education and training,VC,2.6294259999999996,2013
+FRA,France,Education and training,VC,0.026885,2014
+FRA,France,Education and training,VC,1.5279120000000002,2015
+FRA,France,Education and training,VC,6.665379,2016
+FRA,France,Education and training,VC,1.254112,2017
+FRA,France,Education and training,VC,62.6077775,2018
+FRA,France,Education and training,VC,26.227628,2019
+FRA,France,Education and training,VC,24.887652000000003,2020
+FRA,France,Education and training,VC,79.491253,2021
+FRA,France,Education and training,VC,2.881101,2022
+FRA,France,Education and training,VC,8.055621,2023
+FRA,France,Education and training,VC,7.430618000000001,2024
+FRA,France,Education and training,VC,14.928704000000002,2025
+DEU,Germany,Education and training,VC,10,2013
+DEU,Germany,Education and training,VC,27,2015
+DEU,Germany,Education and training,VC,2.751432,2017
+DEU,Germany,Education and training,VC,8.529078,2018
+DEU,Germany,Education and training,VC,2.298352,2019
+DEU,Germany,Education and training,VC,23.378141,2020
+DEU,Germany,Education and training,VC,39.305087,2021
+DEU,Germany,Education and training,VC,44.462963,2022
+DEU,Germany,Education and training,VC,29.328860999999996,2023
+DEU,Germany,Education and training,VC,34.325036,2024
+DEU,Germany,Education and training,VC,3.6745669999999997,2025

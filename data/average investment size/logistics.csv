@@ -1,0 +1,120 @@
+Average_deal,Country,Country_label,INDUSTRY,STAGE,Year
+2.5,CHN,China (People's Republic of),Logistics, wholesale and retail,VC,2012
+30,CHN,China (People's Republic of),Logistics, wholesale and retail,VC,2013
+32.1152661,CHN,China (People's Republic of),Logistics, wholesale and retail,VC,2014
+31.6728441,CHN,China (People's Republic of),Logistics, wholesale and retail,VC,2015
+134.81587932142858,CHN,China (People's Republic of),Logistics, wholesale and retail,VC,2016
+66.48719618518518,CHN,China (People's Republic of),Logistics, wholesale and retail,VC,2017
+218.248425625,CHN,China (People's Republic of),Logistics, wholesale and retail,VC,2018
+334.4636235,CHN,China (People's Republic of),Logistics, wholesale and retail,VC,2019
+86.11026199999999,CHN,China (People's Republic of),Logistics, wholesale and retail,VC,2020
+60.05970524137931,CHN,China (People's Republic of),Logistics, wholesale and retail,VC,2021
+31.750282807692308,CHN,China (People's Republic of),Logistics, wholesale and retail,VC,2022
+10.96873204347826,CHN,China (People's Republic of),Logistics, wholesale and retail,VC,2023
+18.680591,CHN,China (People's Republic of),Logistics, wholesale and retail,VC,2024
+18.4899268125,CHN,China (People's Republic of),Logistics, wholesale and retail,VC,2025
+2.944,USA,United States,Logistics, wholesale and retail,VC,2012
+2.043963923076923,USA,United States,Logistics, wholesale and retail,VC,2013
+12.528931466666668,USA,United States,Logistics, wholesale and retail,VC,2014
+20.768371666666667,USA,United States,Logistics, wholesale and retail,VC,2015
+27.614074074074075,USA,United States,Logistics, wholesale and retail,VC,2016
+15.747788305555556,USA,United States,Logistics, wholesale and retail,VC,2017
+27.406242914893618,USA,United States,Logistics, wholesale and retail,VC,2018
+49.04477272727272,USA,United States,Logistics, wholesale and retail,VC,2019
+33.07003194871795,USA,United States,Logistics, wholesale and retail,VC,2020
+22.413870720430108,USA,United States,Logistics, wholesale and retail,VC,2021
+22.670036552238805,USA,United States,Logistics, wholesale and retail,VC,2022
+28.809912103773588,USA,United States,Logistics, wholesale and retail,VC,2023
+11.202271137931033,USA,United States,Logistics, wholesale and retail,VC,2024
+12.134783916666667,USA,United States,Logistics, wholesale and retail,VC,2025
+,DEU,Germany,Logistics, wholesale and retail,VC,2013
+34.561381,DEU,Germany,Logistics, wholesale and retail,VC,2015
+7.3070425000000006,DEU,Germany,Logistics, wholesale and retail,VC,2016
+20,DEU,Germany,Logistics, wholesale and retail,VC,2017
+2.7362168333333337,DEU,Germany,Logistics, wholesale and retail,VC,2018
+30,DEU,Germany,Logistics, wholesale and retail,VC,2019
+33.1814215,DEU,Germany,Logistics, wholesale and retail,VC,2020
+63.399172500000006,DEU,Germany,Logistics, wholesale and retail,VC,2021
+66.68960925,DEU,Germany,Logistics, wholesale and retail,VC,2022
+10.367973428571428,DEU,Germany,Logistics, wholesale and retail,VC,2023
+10.367246999999999,DEU,Germany,Logistics, wholesale and retail,VC,2024
+4.841461166666667,DEU,Germany,Logistics, wholesale and retail,VC,2025
+1.3,MEX,Mexico,Logistics, wholesale and retail,VC,2018
+8.5,MEX,Mexico,Logistics, wholesale and retail,VC,2019
+12,MEX,Mexico,Logistics, wholesale and retail,VC,2020
+34.25,MEX,Mexico,Logistics, wholesale and retail,VC,2021
+150,MEX,Mexico,Logistics, wholesale and retail,VC,2022
+2.15,MEX,Mexico,Logistics, wholesale and retail,VC,2023
+2,MEX,Mexico,Logistics, wholesale and retail,VC,2024
+2.7670069166666664,OECD,OECD countries,Logistics, wholesale and retail,VC,2012
+1.7424049705882352,OECD,OECD countries,Logistics, wholesale and retail,VC,2013
+12.271796666666667,OECD,OECD countries,Logistics, wholesale and retail,VC,2014
+16.10185519767442,OECD,OECD countries,Logistics, wholesale and retail,VC,2015
+18.11834530392157,OECD,OECD countries,Logistics, wholesale and retail,VC,2016
+11.054031426229509,OECD,OECD countries,Logistics, wholesale and retail,VC,2017
+19.709012312499997,OECD,OECD countries,Logistics, wholesale and retail,VC,2018
+27.49205357386364,OECD,OECD countries,Logistics, wholesale and retail,VC,2019
+19.122590239130435,OECD,OECD countries,Logistics, wholesale and retail,VC,2020
+17.61293634530387,OECD,OECD countries,Logistics, wholesale and retail,VC,2021
+23.83758080392157,OECD,OECD countries,Logistics, wholesale and retail,VC,2022
+17.669681495575222,OECD,OECD countries,Logistics, wholesale and retail,VC,2023
+8.075188201550388,OECD,OECD countries,Logistics, wholesale and retail,VC,2024
+10.950957221153846,OECD,OECD countries,Logistics, wholesale and retail,VC,2025
+1.6115275,SWE,Sweden,Logistics, wholesale and retail,VC,2017
+3.0303305000000003,SWE,Sweden,Logistics, wholesale and retail,VC,2018
+27.283492,SWE,Sweden,Logistics, wholesale and retail,VC,2019
+10,SWE,Sweden,Logistics, wholesale and retail,VC,2020
+44.56234366666666,SWE,Sweden,Logistics, wholesale and retail,VC,2021
+101.53072139999999,SWE,Sweden,Logistics, wholesale and retail,VC,2022
+9.050766333333334,SWE,Sweden,Logistics, wholesale and retail,VC,2024
+2.148197,SWE,Sweden,Logistics, wholesale and retail,VC,2025
+2.7670069166666664,GPAI,GPAI countries,Logistics, wholesale and retail,VC,2012
+1.6366611315789474,GPAI,GPAI countries,Logistics, wholesale and retail,VC,2013
+10.219466977272727,GPAI,GPAI countries,Logistics, wholesale and retail,VC,2014
+12.28094835,GPAI,GPAI countries,Logistics, wholesale and retail,VC,2015
+12.9056143,GPAI,GPAI countries,Logistics, wholesale and retail,VC,2016
+10.444166396103896,GPAI,GPAI countries,Logistics, wholesale and retail,VC,2017
+17.817086013274338,GPAI,GPAI countries,Logistics, wholesale and retail,VC,2018
+21.267507563909774,GPAI,GPAI countries,Logistics, wholesale and retail,VC,2019
+17.037740574074075,GPAI,GPAI countries,Logistics, wholesale and retail,VC,2020
+20.26402553333333,GPAI,GPAI countries,Logistics, wholesale and retail,VC,2021
+21.18759329656863,GPAI,GPAI countries,Logistics, wholesale and retail,VC,2022
+19.24494168581081,GPAI,GPAI countries,Logistics, wholesale and retail,VC,2023
+7.548483376506025,GPAI,GPAI countries,Logistics, wholesale and retail,VC,2024
+11.500944791666665,GPAI,GPAI countries,Logistics, wholesale and retail,VC,2025
+0.5582335,SGP,Singapore,Logistics, wholesale and retail,VC,2015
+2.145,SGP,Singapore,Logistics, wholesale and retail,VC,2016
+9.5,SGP,Singapore,Logistics, wholesale and retail,VC,2017
+8.3,SGP,Singapore,Logistics, wholesale and retail,VC,2018
+5.823333333333333,SGP,Singapore,Logistics, wholesale and retail,VC,2019
+6.7136995,SGP,Singapore,Logistics, wholesale and retail,VC,2020
+5.014184210526316,SGP,Singapore,Logistics, wholesale and retail,VC,2021
+4.075430625,SGP,Singapore,Logistics, wholesale and retail,VC,2022
+95.672,SGP,Singapore,Logistics, wholesale and retail,VC,2023
+4.62,SGP,Singapore,Logistics, wholesale and retail,VC,2024
+31.4744175,SGP,Singapore,Logistics, wholesale and retail,VC,2025
+1.859433,KOR,Korea,Logistics, wholesale and retail,VC,2012
+24.633368,KOR,Korea,Logistics, wholesale and retail,VC,2014
+0.1,KOR,Korea,Logistics, wholesale and retail,VC,2015
+50.366121,KOR,Korea,Logistics, wholesale and retail,VC,2016
+10.335802333333334,KOR,Korea,Logistics, wholesale and retail,VC,2017
+47.09218442857143,KOR,Korea,Logistics, wholesale and retail,VC,2018
+1.8976887857142857,KOR,Korea,Logistics, wholesale and retail,VC,2019
+2.1441440000000003,KOR,Korea,Logistics, wholesale and retail,VC,2020
+6.3012919375,KOR,Korea,Logistics, wholesale and retail,VC,2021
+7.122056639999999,KOR,Korea,Logistics, wholesale and retail,VC,2022
+4.6152362,KOR,Korea,Logistics, wholesale and retail,VC,2023
+5.520192421052632,KOR,Korea,Logistics, wholesale and retail,VC,2024
+1.8857443333333332,KOR,Korea,Logistics, wholesale and retail,VC,2025
+,EU27,EU27,Logistics, wholesale and retail,VC,2013
+10.39945275,EU27,EU27,Logistics, wholesale and retail,VC,2015
+6.0615797222222225,EU27,EU27,Logistics, wholesale and retail,VC,2016
+6.038731,EU27,EU27,Logistics, wholesale and retail,VC,2017
+3.502813125,EU27,EU27,Logistics, wholesale and retail,VC,2018
+6.541570615384615,EU27,EU27,Logistics, wholesale and retail,VC,2019
+15.21804803125,EU27,EU27,Logistics, wholesale and retail,VC,2020
+24.836728605263158,EU27,EU27,Logistics, wholesale and retail,VC,2021
+52.479720615384615,EU27,EU27,Logistics, wholesale and retail,VC,2022
+5.8648967857142855,EU27,EU27,Logistics, wholesale and retail,VC,2023
+5.059118631578947,EU27,EU27,Logistics, wholesale and retail,VC,2024
+6.319493694444445,EU27,EU27,Logistics, wholesale and retail,VC,2025

@@ -1,0 +1,140 @@
+Average_deal,Country,Country_label,INDUSTRY,STAGE,Year
+3,CHN,China (People's Republic of),Business processes and support services,VC,2012
+4.948675833333334,CHN,China (People's Republic of),Business processes and support services,VC,2013
+11.237946379999999,CHN,China (People's Republic of),Business processes and support services,VC,2014
+15.872325511904762,CHN,China (People's Republic of),Business processes and support services,VC,2015
+14.646954548780489,CHN,China (People's Republic of),Business processes and support services,VC,2016
+18.438673,CHN,China (People's Republic of),Business processes and support services,VC,2017
+58.40490084444445,CHN,China (People's Republic of),Business processes and support services,VC,2018
+42.026739303030304,CHN,China (People's Republic of),Business processes and support services,VC,2019
+41.12769516666666,CHN,China (People's Republic of),Business processes and support services,VC,2020
+49.70699614925373,CHN,China (People's Republic of),Business processes and support services,VC,2021
+23.268646008196722,CHN,China (People's Republic of),Business processes and support services,VC,2022
+16.71646853125,CHN,China (People's Republic of),Business processes and support services,VC,2023
+10.222373575757576,CHN,China (People's Republic of),Business processes and support services,VC,2024
+20.83956036842105,CHN,China (People's Republic of),Business processes and support services,VC,2025
+3.1313605000000004,DEU,Germany,Business processes and support services,VC,2012
+1.5338978571428572,DEU,Germany,Business processes and support services,VC,2013
+5.984395,DEU,Germany,Business processes and support services,VC,2014
+1.9986566666666665,DEU,Germany,Business processes and support services,VC,2015
+5.338672555555556,DEU,Germany,Business processes and support services,VC,2016
+8.625638071428572,DEU,Germany,Business processes and support services,VC,2017
+16.137220714285714,DEU,Germany,Business processes and support services,VC,2018
+27.107214538461538,DEU,Germany,Business processes and support services,VC,2019
+10.6223575,DEU,Germany,Business processes and support services,VC,2020
+60.679446695652175,DEU,Germany,Business processes and support services,VC,2021
+40.62933980645161,DEU,Germany,Business processes and support services,VC,2022
+19.59508777142857,DEU,Germany,Business processes and support services,VC,2023
+8.597991266666666,DEU,Germany,Business processes and support services,VC,2024
+15.857349159999998,DEU,Germany,Business processes and support services,VC,2025
+7.1761395,USA,United States,Business processes and support services,VC,2012
+6.454921537735849,USA,United States,Business processes and support services,VC,2013
+12.769061270833333,USA,United States,Business processes and support services,VC,2014
+11.125388079754602,USA,United States,Business processes and support services,VC,2015
+8.455489933774835,USA,United States,Business processes and support services,VC,2016
+14.572223160714286,USA,United States,Business processes and support services,VC,2017
+20.41976070769231,USA,United States,Business processes and support services,VC,2018
+28.086118413978497,USA,United States,Business processes and support services,VC,2019
+18.79147996039604,USA,United States,Business processes and support services,VC,2020
+27.1522013549884,USA,United States,Business processes and support services,VC,2021
+16.574728351955308,USA,United States,Business processes and support services,VC,2022
+11.655047010135135,USA,United States,Business processes and support services,VC,2023
+13.992191246478873,USA,United States,Business processes and support services,VC,2024
+17.620439878378377,USA,United States,Business processes and support services,VC,2025
+0.11,ESP,Spain,Business processes and support services,VC,2012
+1.2350877142857144,ESP,Spain,Business processes and support services,VC,2013
+2.413214,ESP,Spain,Business processes and support services,VC,2014
+13.922817666666667,ESP,Spain,Business processes and support services,VC,2015
+15.732165,ESP,Spain,Business processes and support services,VC,2016
+7.332366899999999,ESP,Spain,Business processes and support services,VC,2017
+7.690853999999999,ESP,Spain,Business processes and support services,VC,2018
+20.716480124999997,ESP,Spain,Business processes and support services,VC,2019
+19.355558666666667,ESP,Spain,Business processes and support services,VC,2020
+39.19102259375,ESP,Spain,Business processes and support services,VC,2021
+35.93239252631579,ESP,Spain,Business processes and support services,VC,2022
+1.7050322142857142,ESP,Spain,Business processes and support services,VC,2023
+0.7701328461538461,ESP,Spain,Business processes and support services,VC,2024
+11.684460461538462,ESP,Spain,Business processes and support services,VC,2025
+1.369677,BEL,Belgium,Business processes and support services,VC,2012
+0.243159,BEL,Belgium,Business processes and support services,VC,2013
+0.935,BEL,Belgium,Business processes and support services,VC,2014
+8.596862,BEL,Belgium,Business processes and support services,VC,2015
+30.934644,BEL,Belgium,Business processes and support services,VC,2017
+12.798302000000001,BEL,Belgium,Business processes and support services,VC,2018
+50.198366,BEL,Belgium,Business processes and support services,VC,2019
+20.311924166666667,BEL,Belgium,Business processes and support services,VC,2020
+33.4394120625,BEL,Belgium,Business processes and support services,VC,2021
+2.465432888888889,BEL,Belgium,Business processes and support services,VC,2022
+2.099662125,BEL,Belgium,Business processes and support services,VC,2023
+5.5048887,BEL,Belgium,Business processes and support services,VC,2024
+3.0353659166666667,BEL,Belgium,Business processes and support services,VC,2025
+5.997132193693694,OECD,OECD countries,Business processes and support services,VC,2012
+5.085291474683544,OECD,OECD countries,Business processes and support services,VC,2013
+9.4583668,OECD,OECD countries,Business processes and support services,VC,2014
+8.74584926061776,OECD,OECD countries,Business processes and support services,VC,2015
+6.450879358455882,OECD,OECD countries,Business processes and support services,VC,2016
+11.51894515349544,OECD,OECD countries,Business processes and support services,VC,2017
+12.355457772076372,OECD,OECD countries,Business processes and support services,VC,2018
+18.747843809139784,OECD,OECD countries,Business processes and support services,VC,2019
+13.591288895238096,OECD,OECD countries,Business processes and support services,VC,2020
+20.95480749116608,OECD,OECD countries,Business processes and support services,VC,2021
+14.183539047418968,OECD,OECD countries,Business processes and support services,VC,2022
+8.571553433923706,OECD,OECD countries,Business processes and support services,VC,2023
+10.552833052787664,OECD,OECD countries,Business processes and support services,VC,2024
+14.24243019047619,OECD,OECD countries,Business processes and support services,VC,2025
+5.702207597560976,GPAI,GPAI countries,Business processes and support services,VC,2012
+4.717323707386364,GPAI,GPAI countries,Business processes and support services,VC,2013
+9.246346222222222,GPAI,GPAI countries,Business processes and support services,VC,2014
+8.307345905405406,GPAI,GPAI countries,Business processes and support services,VC,2015
+5.914405836038961,GPAI,GPAI countries,Business processes and support services,VC,2016
+10.446447046296296,GPAI,GPAI countries,Business processes and support services,VC,2017
+11.114792372899158,GPAI,GPAI countries,Business processes and support services,VC,2018
+15.888782584615385,GPAI,GPAI countries,Business processes and support services,VC,2019
+11.732028167315175,GPAI,GPAI countries,Business processes and support services,VC,2020
+19.393005972395834,GPAI,GPAI countries,Business processes and support services,VC,2021
+13.21123024533195,GPAI,GPAI countries,Business processes and support services,VC,2022
+8.405499245410038,GPAI,GPAI countries,Business processes and support services,VC,2023
+11.858451213987474,GPAI,GPAI countries,Business processes and support services,VC,2024
+13.68904980715198,GPAI,GPAI countries,Business processes and support services,VC,2025
+0.75,SGP,Singapore,Business processes and support services,VC,2012
+0.9357845714285714,SGP,Singapore,Business processes and support services,VC,2013
+4.6728408,SGP,Singapore,Business processes and support services,VC,2014
+3.207492777777778,SGP,Singapore,Business processes and support services,VC,2015
+5.578,SGP,Singapore,Business processes and support services,VC,2016
+3.035391583333334,SGP,Singapore,Business processes and support services,VC,2017
+3.0607592105263155,SGP,Singapore,Business processes and support services,VC,2018
+4.502826586206897,SGP,Singapore,Business processes and support services,VC,2019
+6.97446134375,SGP,Singapore,Business processes and support services,VC,2020
+17.993027382352942,SGP,Singapore,Business processes and support services,VC,2021
+9.504305133333332,SGP,Singapore,Business processes and support services,VC,2022
+8.8028,SGP,Singapore,Business processes and support services,VC,2023
+62.09869383870968,SGP,Singapore,Business processes and support services,VC,2024
+9.474665333333332,SGP,Singapore,Business processes and support services,VC,2025
+2.025,CAN,Canada,Business processes and support services,VC,2012
+5.240647125,CAN,Canada,Business processes and support services,VC,2013
+7.337893,CAN,Canada,Business processes and support services,VC,2014
+5.836995125,CAN,Canada,Business processes and support services,VC,2015
+5.278571428571429,CAN,Canada,Business processes and support services,VC,2016
+12.692391777777779,CAN,Canada,Business processes and support services,VC,2017
+5.909144025,CAN,Canada,Business processes and support services,VC,2018
+19.099612375,CAN,Canada,Business processes and support services,VC,2019
+7.402978194444444,CAN,Canada,Business processes and support services,VC,2020
+30.167744390625,CAN,Canada,Business processes and support services,VC,2021
+9.760209285714286,CAN,Canada,Business processes and support services,VC,2022
+10.955263692307692,CAN,Canada,Business processes and support services,VC,2023
+7.083660166666666,CAN,Canada,Business processes and support services,VC,2024
+5.244833947368422,CAN,Canada,Business processes and support services,VC,2025
+0.6,ISR,Israel,Business processes and support services,VC,2012
+0.9,ISR,Israel,Business processes and support services,VC,2013
+6.1000000000000005,ISR,Israel,Business processes and support services,VC,2014
+3.816,ISR,Israel,Business processes and support services,VC,2015
+4.0875,ISR,Israel,Business processes and support services,VC,2016
+5.333333333333333,ISR,Israel,Business processes and support services,VC,2017
+3.1358333333333337,ISR,Israel,Business processes and support services,VC,2018
+5.858333333333333,ISR,Israel,Business processes and support services,VC,2019
+9.071428571428571,ISR,Israel,Business processes and support services,VC,2020
+15.1875,ISR,Israel,Business processes and support services,VC,2021
+13.119047619047619,ISR,Israel,Business processes and support services,VC,2022
+7.9484338823529415,ISR,Israel,Business processes and support services,VC,2023
+26.792307692307695,ISR,Israel,Business processes and support services,VC,2024
+29.826315789473686,ISR,Israel,Business processes and support services,VC,2025

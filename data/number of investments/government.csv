@@ -1,0 +1,76 @@
+Country,Country_label,Deals,INDUSTRY,STAGE,Year
+GPAI,GPAI countries,5,Government, security and defence,VC,2012
+GPAI,GPAI countries,4,Government, security and defence,VC,2013
+GPAI,GPAI countries,1,Government, security and defence,VC,2014
+GPAI,GPAI countries,2,Government, security and defence,VC,2015
+GPAI,GPAI countries,7,Government, security and defence,VC,2016
+GPAI,GPAI countries,9,Government, security and defence,VC,2017
+GPAI,GPAI countries,7,Government, security and defence,VC,2018
+GPAI,GPAI countries,13,Government, security and defence,VC,2019
+GPAI,GPAI countries,7,Government, security and defence,VC,2020
+GPAI,GPAI countries,16,Government, security and defence,VC,2021
+GPAI,GPAI countries,16,Government, security and defence,VC,2022
+GPAI,GPAI countries,16,Government, security and defence,VC,2023
+GPAI,GPAI countries,33,Government, security and defence,VC,2024
+GPAI,GPAI countries,38,Government, security and defence,VC,2025
+OECD,OECD countries,4,Government, security and defence,VC,2012
+OECD,OECD countries,4,Government, security and defence,VC,2013
+OECD,OECD countries,1,Government, security and defence,VC,2014
+OECD,OECD countries,2,Government, security and defence,VC,2015
+OECD,OECD countries,6,Government, security and defence,VC,2016
+OECD,OECD countries,8,Government, security and defence,VC,2017
+OECD,OECD countries,6,Government, security and defence,VC,2018
+OECD,OECD countries,9,Government, security and defence,VC,2019
+OECD,OECD countries,6,Government, security and defence,VC,2020
+OECD,OECD countries,16,Government, security and defence,VC,2021
+OECD,OECD countries,14,Government, security and defence,VC,2022
+OECD,OECD countries,16,Government, security and defence,VC,2023
+OECD,OECD countries,31,Government, security and defence,VC,2024
+OECD,OECD countries,35,Government, security and defence,VC,2025
+USA,United States,4,Government, security and defence,VC,2012
+USA,United States,4,Government, security and defence,VC,2013
+USA,United States,1,Government, security and defence,VC,2014
+USA,United States,2,Government, security and defence,VC,2015
+USA,United States,6,Government, security and defence,VC,2016
+USA,United States,7,Government, security and defence,VC,2017
+USA,United States,6,Government, security and defence,VC,2018
+USA,United States,9,Government, security and defence,VC,2019
+USA,United States,6,Government, security and defence,VC,2020
+USA,United States,13,Government, security and defence,VC,2021
+USA,United States,9,Government, security and defence,VC,2022
+USA,United States,10,Government, security and defence,VC,2023
+USA,United States,15,Government, security and defence,VC,2024
+USA,United States,19,Government, security and defence,VC,2025
+EU27,EU27,3,Government, security and defence,VC,2021
+EU27,EU27,5,Government, security and defence,VC,2022
+EU27,EU27,6,Government, security and defence,VC,2023
+EU27,EU27,15,Government, security and defence,VC,2024
+EU27,EU27,13,Government, security and defence,VC,2025
+CHN,China (People's Republic of),3,Government, security and defence,VC,2016
+CHN,China (People's Republic of),3,Government, security and defence,VC,2017
+CHN,China (People's Republic of),3,Government, security and defence,VC,2018
+CHN,China (People's Republic of),3,Government, security and defence,VC,2019
+CHN,China (People's Republic of),1,Government, security and defence,VC,2020
+CHN,China (People's Republic of),7,Government, security and defence,VC,2021
+CHN,China (People's Republic of),5,Government, security and defence,VC,2022
+CHN,China (People's Republic of),2,Government, security and defence,VC,2024
+CHN,China (People's Republic of),2,Government, security and defence,VC,2025
+DEU,Germany,3,Government, security and defence,VC,2021
+DEU,Germany,4,Government, security and defence,VC,2022
+DEU,Germany,3,Government, security and defence,VC,2023
+DEU,Germany,3,Government, security and defence,VC,2024
+DEU,Germany,6,Government, security and defence,VC,2025
+IND,India,1,Government, security and defence,VC,2012
+IND,India,1,Government, security and defence,VC,2016
+IND,India,1,Government, security and defence,VC,2017
+IND,India,1,Government, security and defence,VC,2018
+IND,India,4,Government, security and defence,VC,2019
+IND,India,2,Government, security and defence,VC,2022
+IND,India,2,Government, security and defence,VC,2024
+IND,India,3,Government, security and defence,VC,2025
+EST,Estonia,3,Government, security and defence,VC,2024
+EST,Estonia,2,Government, security and defence,VC,2025
+GBR,United Kingdom,1,Government, security and defence,VC,2017
+UKR,Ukraine,1,Government, security and defence,VC,2024
+UKR,Ukraine,2,Government, security and defence,VC,2025
+GBR,United Kingdom,2,Government, security and defence,VC,2025

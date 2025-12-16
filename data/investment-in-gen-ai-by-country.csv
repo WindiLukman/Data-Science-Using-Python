@@ -1,0 +1,204 @@
+Country,Country_label,INDUSTRY,Quarter,STAGE,Sum_of_deals
+USA,United States,-- All industries --,20121,VC,1
+USA,United States,-- All industries --,20122,VC,1
+USA,United States,-- All industries --,20124,VC,42
+USA,United States,-- All industries --,20131,VC,39
+USA,United States,-- All industries --,20132,VC,34
+USA,United States,-- All industries --,20133,VC,67
+USA,United States,-- All industries --,20134,VC,37
+USA,United States,-- All industries --,20141,VC,4
+USA,United States,-- All industries --,20142,VC,168
+USA,United States,-- All industries --,20143,VC,142
+USA,United States,-- All industries --,20144,VC,1
+USA,United States,-- All industries --,20151,VC,44
+USA,United States,-- All industries --,20152,VC,369
+USA,United States,-- All industries --,20153,VC,14
+USA,United States,-- All industries --,20154,VC,29
+USA,United States,-- All industries --,20161,VC,41
+USA,United States,-- All industries --,20162,VC,64
+USA,United States,-- All industries --,20163,VC,77
+USA,United States,-- All industries --,20164,VC,105
+USA,United States,-- All industries --,20171,VC,38
+USA,United States,-- All industries --,20172,VC,22
+USA,United States,-- All industries --,20173,VC,191
+USA,United States,-- All industries --,20174,VC,328
+USA,United States,-- All industries --,20181,VC,35
+USA,United States,-- All industries --,20182,VC,97
+USA,United States,-- All industries --,20183,VC,83
+USA,United States,-- All industries --,20184,VC,163
+USA,United States,-- All industries --,20191,VC,340
+USA,United States,-- All industries --,20192,VC,103
+USA,United States,-- All industries --,20193,VC,1196
+USA,United States,-- All industries --,20194,VC,845
+USA,United States,-- All industries --,20201,VC,168
+USA,United States,-- All industries --,20202,VC,142
+USA,United States,-- All industries --,20203,VC,86
+USA,United States,-- All industries --,20204,VC,493
+USA,United States,-- All industries --,20211,VC,1538
+USA,United States,-- All industries --,20212,VC,813
+USA,United States,-- All industries --,20213,VC,1797
+USA,United States,-- All industries --,20214,VC,889
+USA,United States,-- All industries --,20221,VC,430
+USA,United States,-- All industries --,20222,VC,456
+USA,United States,-- All industries --,20223,VC,225
+USA,United States,-- All industries --,20224,VC,339
+USA,United States,-- All industries --,20231,VC,10166
+USA,United States,-- All industries --,20232,VC,842
+USA,United States,-- All industries --,20233,VC,1316
+USA,United States,-- All industries --,20234,VC,706
+USA,United States,-- All industries --,20241,VC,655
+USA,United States,-- All industries --,20242,VC,2220
+USA,United States,-- All industries --,20243,VC,605
+USA,United States,-- All industries --,20244,VC,16469
+USA,United States,-- All industries --,20251,VC,11136
+USA,United States,-- All industries --,20252,VC,1200
+USA,United States,-- All industries --,20253,VC,10669
+EU27,EU27,-- All industries --,20131,VC,0
+EU27,EU27,-- All industries --,20132,VC,1
+EU27,EU27,-- All industries --,20133,VC,0
+EU27,EU27,-- All industries --,20134,VC,3
+EU27,EU27,-- All industries --,20141,VC,3
+EU27,EU27,-- All industries --,20142,VC,0
+EU27,EU27,-- All industries --,20143,VC,5
+EU27,EU27,-- All industries --,20162,VC,14
+EU27,EU27,-- All industries --,20163,VC,0
+EU27,EU27,-- All industries --,20164,VC,0
+EU27,EU27,-- All industries --,20171,VC,0
+EU27,EU27,-- All industries --,20172,VC,1
+EU27,EU27,-- All industries --,20173,VC,17
+EU27,EU27,-- All industries --,20174,VC,34
+EU27,EU27,-- All industries --,20182,VC,2
+EU27,EU27,-- All industries --,20183,VC,27
+EU27,EU27,-- All industries --,20184,VC,34
+EU27,EU27,-- All industries --,20191,VC,5
+EU27,EU27,-- All industries --,20192,VC,0
+EU27,EU27,-- All industries --,20193,VC,12
+EU27,EU27,-- All industries --,20194,VC,11
+EU27,EU27,-- All industries --,20201,VC,9
+EU27,EU27,-- All industries --,20202,VC,83
+EU27,EU27,-- All industries --,20203,VC,9
+EU27,EU27,-- All industries --,20204,VC,32
+EU27,EU27,-- All industries --,20211,VC,54
+EU27,EU27,-- All industries --,20212,VC,32
+EU27,EU27,-- All industries --,20213,VC,294
+EU27,EU27,-- All industries --,20214,VC,10
+EU27,EU27,-- All industries --,20221,VC,72
+EU27,EU27,-- All industries --,20222,VC,19
+EU27,EU27,-- All industries --,20223,VC,147
+EU27,EU27,-- All industries --,20224,VC,50
+EU27,EU27,-- All industries --,20231,VC,70
+EU27,EU27,-- All industries --,20232,VC,207
+EU27,EU27,-- All industries --,20233,VC,13
+EU27,EU27,-- All industries --,20234,VC,429
+EU27,EU27,-- All industries --,20241,VC,69
+EU27,EU27,-- All industries --,20242,VC,694
+EU27,EU27,-- All industries --,20243,VC,25
+EU27,EU27,-- All industries --,20244,VC,45
+EU27,EU27,-- All industries --,20251,VC,55
+EU27,EU27,-- All industries --,20252,VC,39
+EU27,EU27,-- All industries --,20253,VC,1880
+KOR,Korea,-- All industries --,20162,VC,0
+KOR,Korea,-- All industries --,20164,VC,0
+KOR,Korea,-- All industries --,20172,VC,1
+KOR,Korea,-- All industries --,20173,VC,2
+KOR,Korea,-- All industries --,20181,VC,21
+KOR,Korea,-- All industries --,20182,VC,2
+KOR,Korea,-- All industries --,20183,VC,13
+KOR,Korea,-- All industries --,20184,VC,6
+KOR,Korea,-- All industries --,20191,VC,0
+KOR,Korea,-- All industries --,20192,VC,0
+KOR,Korea,-- All industries --,20193,VC,20
+KOR,Korea,-- All industries --,20194,VC,11
+KOR,Korea,-- All industries --,20201,VC,5
+KOR,Korea,-- All industries --,20202,VC,14
+KOR,Korea,-- All industries --,20203,VC,19
+KOR,Korea,-- All industries --,20204,VC,2
+KOR,Korea,-- All industries --,20211,VC,0
+KOR,Korea,-- All industries --,20212,VC,68
+KOR,Korea,-- All industries --,20213,VC,23
+KOR,Korea,-- All industries --,20214,VC,60
+KOR,Korea,-- All industries --,20221,VC,0
+KOR,Korea,-- All industries --,20222,VC,87
+KOR,Korea,-- All industries --,20223,VC,33
+KOR,Korea,-- All industries --,20231,VC,0
+KOR,Korea,-- All industries --,20232,VC,4
+KOR,Korea,-- All industries --,20233,VC,16
+KOR,Korea,-- All industries --,20234,VC,193
+KOR,Korea,-- All industries --,20241,VC,127
+KOR,Korea,-- All industries --,20242,VC,7
+KOR,Korea,-- All industries --,20243,VC,34
+KOR,Korea,-- All industries --,20244,VC,65
+KOR,Korea,-- All industries --,20251,VC,6
+KOR,Korea,-- All industries --,20252,VC,21
+KOR,Korea,-- All industries --,20253,VC,625
+GBR,United Kingdom,-- All industries --,20122,VC,0
+GBR,United Kingdom,-- All industries --,20132,VC,1
+GBR,United Kingdom,-- All industries --,20133,VC,0
+GBR,United Kingdom,-- All industries --,20141,VC,6
+GBR,United Kingdom,-- All industries --,20151,VC,1
+GBR,United Kingdom,-- All industries --,20161,VC,2
+GBR,United Kingdom,-- All industries --,20162,VC,3
+GBR,United Kingdom,-- All industries --,20163,VC,0
+GBR,United Kingdom,-- All industries --,20171,VC,1
+GBR,United Kingdom,-- All industries --,20172,VC,1
+GBR,United Kingdom,-- All industries --,20173,VC,4
+GBR,United Kingdom,-- All industries --,20174,VC,6
+GBR,United Kingdom,-- All industries --,20181,VC,1
+GBR,United Kingdom,-- All industries --,20183,VC,3
+GBR,United Kingdom,-- All industries --,20184,VC,2
+GBR,United Kingdom,-- All industries --,20194,VC,10
+GBR,United Kingdom,-- All industries --,20201,VC,4
+GBR,United Kingdom,-- All industries --,20202,VC,2
+GBR,United Kingdom,-- All industries --,20203,VC,1
+GBR,United Kingdom,-- All industries --,20204,VC,7
+GBR,United Kingdom,-- All industries --,20211,VC,59
+GBR,United Kingdom,-- All industries --,20214,VC,20
+GBR,United Kingdom,-- All industries --,20221,VC,11
+GBR,United Kingdom,-- All industries --,20223,VC,113
+GBR,United Kingdom,-- All industries --,20224,VC,4
+GBR,United Kingdom,-- All industries --,20231,VC,17
+GBR,United Kingdom,-- All industries --,20232,VC,38
+GBR,United Kingdom,-- All industries --,20233,VC,22
+GBR,United Kingdom,-- All industries --,20234,VC,78
+GBR,United Kingdom,-- All industries --,20241,VC,7
+GBR,United Kingdom,-- All industries --,20242,VC,111
+GBR,United Kingdom,-- All industries --,20243,VC,92
+GBR,United Kingdom,-- All industries --,20244,VC,67
+GBR,United Kingdom,-- All industries --,20251,VC,602
+GBR,United Kingdom,-- All industries --,20252,VC,7
+GBR,United Kingdom,-- All industries --,20253,VC,15
+IND,India,-- All industries --,20154,VC,0
+IND,India,-- All industries --,20161,VC,0
+IND,India,-- All industries --,20164,VC,0
+IND,India,-- All industries --,20172,VC,0
+IND,India,-- All industries --,20173,VC,1
+IND,India,-- All industries --,20174,VC,0
+IND,India,-- All industries --,20181,VC,3
+IND,India,-- All industries --,20184,VC,0
+IND,India,-- All industries --,20191,VC,0
+IND,India,-- All industries --,20192,VC,2
+IND,India,-- All industries --,20193,VC,1
+IND,India,-- All industries --,20194,VC,0
+IND,India,-- All industries --,20201,VC,2
+IND,India,-- All industries --,20202,VC,6
+IND,India,-- All industries --,20203,VC,4
+IND,India,-- All industries --,20204,VC,0
+IND,India,-- All industries --,20211,VC,0
+IND,India,-- All industries --,20212,VC,0
+IND,India,-- All industries --,20213,VC,24
+IND,India,-- All industries --,20214,VC,18
+IND,India,-- All industries --,20221,VC,47
+IND,India,-- All industries --,20222,VC,15
+IND,India,-- All industries --,20223,VC,3
+IND,India,-- All industries --,20224,VC,3
+IND,India,-- All industries --,20231,VC,0
+IND,India,-- All industries --,20232,VC,2
+IND,India,-- All industries --,20233,VC,45
+IND,India,-- All industries --,20234,VC,30
+IND,India,-- All industries --,20241,VC,23
+IND,India,-- All industries --,20242,VC,1
+IND,India,-- All industries --,20243,VC,13
+IND,India,-- All industries --,20244,VC,31
+IND,India,-- All industries --,20251,VC,0
+IND,India,-- All industries --,20252,VC,20
+IND,India,-- All industries --,20253,VC,19

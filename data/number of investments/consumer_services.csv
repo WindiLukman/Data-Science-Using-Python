@@ -1,0 +1,106 @@
+Country,Country_label,Deals,INDUSTRY,STAGE,Year
+GPAI,GPAI countries,3,Consumer services,VC,2012
+GPAI,GPAI countries,2,Consumer services,VC,2013
+GPAI,GPAI countries,3,Consumer services,VC,2014
+GPAI,GPAI countries,13,Consumer services,VC,2015
+GPAI,GPAI countries,12,Consumer services,VC,2016
+GPAI,GPAI countries,13,Consumer services,VC,2017
+GPAI,GPAI countries,9,Consumer services,VC,2018
+GPAI,GPAI countries,16,Consumer services,VC,2019
+GPAI,GPAI countries,18,Consumer services,VC,2020
+GPAI,GPAI countries,42,Consumer services,VC,2021
+GPAI,GPAI countries,43,Consumer services,VC,2022
+GPAI,GPAI countries,17,Consumer services,VC,2023
+GPAI,GPAI countries,20,Consumer services,VC,2024
+GPAI,GPAI countries,11,Consumer services,VC,2025
+OECD,OECD countries,3,Consumer services,VC,2012
+OECD,OECD countries,2,Consumer services,VC,2013
+OECD,OECD countries,2,Consumer services,VC,2014
+OECD,OECD countries,9,Consumer services,VC,2015
+OECD,OECD countries,8,Consumer services,VC,2016
+OECD,OECD countries,11,Consumer services,VC,2017
+OECD,OECD countries,7,Consumer services,VC,2018
+OECD,OECD countries,14,Consumer services,VC,2019
+OECD,OECD countries,15,Consumer services,VC,2020
+OECD,OECD countries,38,Consumer services,VC,2021
+OECD,OECD countries,37,Consumer services,VC,2022
+OECD,OECD countries,17,Consumer services,VC,2023
+OECD,OECD countries,19,Consumer services,VC,2024
+OECD,OECD countries,9,Consumer services,VC,2025
+CHN,China (People's Republic of),4,Consumer services,VC,2014
+CHN,China (People's Republic of),11,Consumer services,VC,2015
+CHN,China (People's Republic of),8,Consumer services,VC,2016
+CHN,China (People's Republic of),12,Consumer services,VC,2017
+CHN,China (People's Republic of),8,Consumer services,VC,2018
+CHN,China (People's Republic of),6,Consumer services,VC,2019
+CHN,China (People's Republic of),5,Consumer services,VC,2020
+CHN,China (People's Republic of),20,Consumer services,VC,2021
+CHN,China (People's Republic of),17,Consumer services,VC,2022
+CHN,China (People's Republic of),14,Consumer services,VC,2023
+CHN,China (People's Republic of),11,Consumer services,VC,2024
+CHN,China (People's Republic of),14,Consumer services,VC,2025
+USA,United States,2,Consumer services,VC,2012
+USA,United States,1,Consumer services,VC,2013
+USA,United States,2,Consumer services,VC,2014
+USA,United States,6,Consumer services,VC,2015
+USA,United States,1,Consumer services,VC,2016
+USA,United States,4,Consumer services,VC,2017
+USA,United States,5,Consumer services,VC,2018
+USA,United States,6,Consumer services,VC,2019
+USA,United States,4,Consumer services,VC,2020
+USA,United States,9,Consumer services,VC,2021
+USA,United States,13,Consumer services,VC,2022
+USA,United States,4,Consumer services,VC,2023
+USA,United States,6,Consumer services,VC,2024
+USA,United States,5,Consumer services,VC,2025
+KOR,Korea,1,Consumer services,VC,2012
+KOR,Korea,1,Consumer services,VC,2013
+KOR,Korea,1,Consumer services,VC,2015
+KOR,Korea,1,Consumer services,VC,2016
+KOR,Korea,5,Consumer services,VC,2017
+KOR,Korea,1,Consumer services,VC,2018
+KOR,Korea,2,Consumer services,VC,2019
+KOR,Korea,2,Consumer services,VC,2020
+KOR,Korea,15,Consumer services,VC,2021
+KOR,Korea,14,Consumer services,VC,2022
+KOR,Korea,7,Consumer services,VC,2023
+KOR,Korea,6,Consumer services,VC,2024
+KOR,Korea,1,Consumer services,VC,2025
+EU27,EU27,3,Consumer services,VC,2016
+EU27,EU27,1,Consumer services,VC,2017
+EU27,EU27,1,Consumer services,VC,2018
+EU27,EU27,2,Consumer services,VC,2019
+EU27,EU27,5,Consumer services,VC,2020
+EU27,EU27,9,Consumer services,VC,2021
+EU27,EU27,4,Consumer services,VC,2022
+EU27,EU27,5,Consumer services,VC,2023
+EU27,EU27,2,Consumer services,VC,2024
+EU27,EU27,2,Consumer services,VC,2025
+IND,India,1,Consumer services,VC,2014
+IND,India,4,Consumer services,VC,2015
+IND,India,4,Consumer services,VC,2016
+IND,India,2,Consumer services,VC,2017
+IND,India,2,Consumer services,VC,2018
+IND,India,2,Consumer services,VC,2019
+IND,India,2,Consumer services,VC,2020
+IND,India,4,Consumer services,VC,2021
+IND,India,5,Consumer services,VC,2022
+IND,India,1,Consumer services,VC,2024
+IND,India,2,Consumer services,VC,2025
+GBR,United Kingdom,1,Consumer services,VC,2016
+GBR,United Kingdom,2,Consumer services,VC,2019
+GBR,United Kingdom,3,Consumer services,VC,2020
+GBR,United Kingdom,4,Consumer services,VC,2021
+GBR,United Kingdom,3,Consumer services,VC,2022
+GBR,United Kingdom,2,Consumer services,VC,2024
+GBR,United Kingdom,1,Consumer services,VC,2025
+ESP,Spain,5,Consumer services,VC,2021
+ESP,Spain,2,Consumer services,VC,2022
+ESP,Spain,2,Consumer services,VC,2023
+ESP,Spain,1,Consumer services,VC,2024
+EGY,Egypt,1,Consumer services,VC,2012
+EGY,Egypt,1,Consumer services,VC,2017
+EGY,Egypt,1,Consumer services,VC,2019
+EGY,Egypt,1,Consumer services,VC,2020
+EGY,Egypt,2,Consumer services,VC,2021
+EGY,Egypt,2,Consumer services,VC,2022

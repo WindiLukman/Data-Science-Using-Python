@@ -1,0 +1,141 @@
+Country,Country_label,INDUSTRY,STAGE,Sum_of_deals,Year
+GPAI,GPAI countries,Business processes and support services,VC,701.3715345,2012
+GPAI,GPAI countries,Business processes and support services,VC,830.2489725,2013
+GPAI,GPAI countries,Business processes and support services,VC,2163.645016,2014
+GPAI,GPAI countries,Business processes and support services,VC,2458.974388,2015
+GPAI,GPAI countries,Business processes and support services,VC,1821.6369975,2016
+GPAI,GPAI countries,Business processes and support services,VC,3948.7569835,2017
+GPAI,GPAI countries,Business processes and support services,VC,5290.6411695,2018
+GPAI,GPAI countries,Business processes and support services,VC,7229.396076,2019
+GPAI,GPAI countries,Business processes and support services,VC,6030.262478,2020
+GPAI,GPAI countries,Business processes and support services,VC,18617.2857335,2021
+GPAI,GPAI countries,Business processes and support services,VC,12735.6259565,2022
+GPAI,GPAI countries,Business processes and support services,VC,6867.2928835,2023
+GPAI,GPAI countries,Business processes and support services,VC,11360.396263,2024
+GPAI,GPAI countries,Business processes and support services,VC,10718.525999,2025
+OECD,OECD countries,Business processes and support services,VC,665.6816735,2012
+OECD,OECD countries,Business processes and support services,VC,803.476053,2013
+OECD,OECD countries,Business processes and support services,VC,2080.840696,2014
+OECD,OECD countries,Business processes and support services,VC,2265.1749585,2015
+OECD,OECD countries,Business processes and support services,VC,1754.6391855,2016
+OECD,OECD countries,Business processes and support services,VC,3789.7329555,2017
+OECD,OECD countries,Business processes and support services,VC,5176.9368065,2018
+OECD,OECD countries,Business processes and support services,VC,6974.197897,2019
+OECD,OECD countries,Business processes and support services,VC,5708.341336,2020
+OECD,OECD countries,Business processes and support services,VC,17790.63156,2021
+OECD,OECD countries,Business processes and support services,VC,11814.8880265,2022
+OECD,OECD countries,Business processes and support services,VC,6291.5202205,2023
+OECD,OECD countries,Business processes and support services,VC,8896.0382635,2024
+OECD,OECD countries,Business processes and support services,VC,10169.095156,2025
+USA,United States,Business processes and support services,VC,602.795718,2012
+USA,United States,Business processes and support services,VC,684.221683,2013
+USA,United States,Business processes and support services,VC,1838.744823,2014
+USA,United States,Business processes and support services,VC,1813.438257,2015
+USA,United States,Business processes and support services,VC,1276.77898,2016
+USA,United States,Business processes and support services,VC,2448.133491,2017
+USA,United States,Business processes and support services,VC,3981.853338,2018
+USA,United States,Business processes and support services,VC,5224.018025,2019
+USA,United States,Business processes and support services,VC,3795.878952,2020
+USA,United States,Business processes and support services,VC,11702.598784,2021
+USA,United States,Business processes and support services,VC,5933.75275,2022
+USA,United States,Business processes and support services,VC,3449.893915,2023
+USA,United States,Business processes and support services,VC,5960.673471,2024
+USA,United States,Business processes and support services,VC,6519.562755,2025
+CHN,China (People's Republic of),Business processes and support services,VC,3,2012
+CHN,China (People's Republic of),Business processes and support services,VC,29.692055,2013
+CHN,China (People's Republic of),Business processes and support services,VC,280.94865949999996,2014
+CHN,China (People's Republic of),Business processes and support services,VC,666.6376715,2015
+CHN,China (People's Republic of),Business processes and support services,VC,600.5251365,2016
+CHN,China (People's Republic of),Business processes and support services,VC,774.424266,2017
+CHN,China (People's Republic of),Business processes and support services,VC,2628.220538,2018
+CHN,China (People's Republic of),Business processes and support services,VC,1386.882397,2019
+CHN,China (People's Republic of),Business processes and support services,VC,1727.363197,2020
+CHN,China (People's Republic of),Business processes and support services,VC,3330.368742,2021
+CHN,China (People's Republic of),Business processes and support services,VC,1419.3874065,2022
+CHN,China (People's Republic of),Business processes and support services,VC,534.926993,2023
+CHN,China (People's Republic of),Business processes and support services,VC,337.338328,2024
+CHN,China (People's Republic of),Business processes and support services,VC,395.951647,2025
+EU27,EU27,Business processes and support services,VC,19.476092,2012
+EU27,EU27,Business processes and support services,VC,40.82998,2013
+EU27,EU27,Business processes and support services,VC,62.719213,2014
+EU27,EU27,Business processes and support services,VC,116.930148,2015
+EU27,EU27,Business processes and support services,VC,167.526514,2016
+EU27,EU27,Business processes and support services,VC,289.0860575,2017
+EU27,EU27,Business processes and support services,VC,465.1584915,2018
+EU27,EU27,Business processes and support services,VC,743.560816,2019
+EU27,EU27,Business processes and support services,VC,682.95311,2020
+EU27,EU27,Business processes and support services,VC,3161.101432,2021
+EU27,EU27,Business processes and support services,VC,3162.1413675000003,2022
+EU27,EU27,Business processes and support services,VC,1102.90563,2023
+EU27,EU27,Business processes and support services,VC,1467.9025125,2024
+EU27,EU27,Business processes and support services,VC,1320.881887,2025
+GBR,United Kingdom,Business processes and support services,VC,28.8731595,2012
+GBR,United Kingdom,Business processes and support services,VC,6.0904315,2013
+GBR,United Kingdom,Business processes and support services,VC,55.4025035,2014
+GBR,United Kingdom,Business processes and support services,VC,118.964427,2015
+GBR,United Kingdom,Business processes and support services,VC,122.931493,2016
+GBR,United Kingdom,Business processes and support services,VC,641.560131,2017
+GBR,United Kingdom,Business processes and support services,VC,226.2614085,2018
+GBR,United Kingdom,Business processes and support services,VC,350.782053,2019
+GBR,United Kingdom,Business processes and support services,VC,551.998815,2020
+GBR,United Kingdom,Business processes and support services,VC,515.351475,2021
+GBR,United Kingdom,Business processes and support services,VC,860.5697295,2022
+GBR,United Kingdom,Business processes and support services,VC,325.6453325,2023
+GBR,United Kingdom,Business processes and support services,VC,323.546182,2024
+GBR,United Kingdom,Business processes and support services,VC,1237.88113,2025
+DEU,Germany,Business processes and support services,VC,6.262721000000001,2012
+DEU,Germany,Business processes and support services,VC,10.737285,2013
+DEU,Germany,Business processes and support services,VC,35.90637,2014
+DEU,Germany,Business processes and support services,VC,11.99194,2015
+DEU,Germany,Business processes and support services,VC,48.048053,2016
+DEU,Germany,Business processes and support services,VC,120.758933,2017
+DEU,Germany,Business processes and support services,VC,225.92109,2018
+DEU,Germany,Business processes and support services,VC,352.39378899999997,2019
+DEU,Germany,Business processes and support services,VC,212.44715,2020
+DEU,Germany,Business processes and support services,VC,1395.627274,2021
+DEU,Germany,Business processes and support services,VC,1259.509534,2022
+DEU,Germany,Business processes and support services,VC,685.828072,2023
+DEU,Germany,Business processes and support services,VC,386.909607,2024
+DEU,Germany,Business processes and support services,VC,396.43372899999997,2025
+SGP,Singapore,Business processes and support services,VC,0.75,2012
+SGP,Singapore,Business processes and support services,VC,6.550492,2013
+SGP,Singapore,Business processes and support services,VC,23.364204,2014
+SGP,Singapore,Business processes and support services,VC,28.867435,2015
+SGP,Singapore,Business processes and support services,VC,27.89,2016
+SGP,Singapore,Business processes and support services,VC,36.424699000000004,2017
+SGP,Singapore,Business processes and support services,VC,58.154424999999996,2018
+SGP,Singapore,Business processes and support services,VC,130.581971,2019
+SGP,Singapore,Business processes and support services,VC,223.182763,2020
+SGP,Singapore,Business processes and support services,VC,611.762931,2021
+SGP,Singapore,Business processes and support services,VC,285.12915399999997,2022
+SGP,Singapore,Business processes and support services,VC,132.042,2023
+SGP,Singapore,Business processes and support services,VC,1925.059509,2024
+SGP,Singapore,Business processes and support services,VC,142.11998,2025
+CAN,Canada,Business processes and support services,VC,10.125,2012
+CAN,Canada,Business processes and support services,VC,41.925177,2013
+CAN,Canada,Business processes and support services,VC,58.703144,2014
+CAN,Canada,Business processes and support services,VC,46.695961,2015
+CAN,Canada,Business processes and support services,VC,36.95,2016
+CAN,Canada,Business processes and support services,VC,228.463052,2017
+CAN,Canada,Business processes and support services,VC,118.1828805,2018
+CAN,Canada,Business processes and support services,VC,305.593798,2019
+CAN,Canada,Business processes and support services,VC,133.2536075,2020
+CAN,Canada,Business processes and support services,VC,965.3678205,2021
+CAN,Canada,Business processes and support services,VC,341.607325,2022
+CAN,Canada,Business processes and support services,VC,284.836856,2023
+CAN,Canada,Business processes and support services,VC,212.509805,2024
+CAN,Canada,Business processes and support services,VC,99.65184500000001,2025
+JPN,Japan,Business processes and support services,VC,3.631317,2012
+JPN,Japan,Business processes and support services,VC,3.8093,2013
+JPN,Japan,Business processes and support services,VC,19.559514999999998,2014
+JPN,Japan,Business processes and support services,VC,24.3840535,2015
+JPN,Japan,Business processes and support services,VC,87.5125455,2016
+JPN,Japan,Business processes and support services,VC,35.710879,2017
+JPN,Japan,Business processes and support services,VC,233.172886,2018
+JPN,Japan,Business processes and support services,VC,96.553484,2019
+JPN,Japan,Business processes and support services,VC,241.5182,2020
+JPN,Japan,Business processes and support services,VC,340.849835,2021
+JPN,Japan,Business processes and support services,VC,360.892489,2022
+JPN,Japan,Business processes and support services,VC,631.825714,2023
+JPN,Japan,Business processes and support services,VC,226.5362345,2024
+JPN,Japan,Business processes and support services,VC,233.9498265,2025

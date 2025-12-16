@@ -1,0 +1,127 @@
+Country,Country_label,Deals,INDUSTRY,STAGE,Year
+GPAI,GPAI countries,12,Energy, raw materials and utilities,VC,2012
+GPAI,GPAI countries,18,Energy, raw materials and utilities,VC,2013
+GPAI,GPAI countries,13,Energy, raw materials and utilities,VC,2014
+GPAI,GPAI countries,18,Energy, raw materials and utilities,VC,2015
+GPAI,GPAI countries,23,Energy, raw materials and utilities,VC,2016
+GPAI,GPAI countries,28,Energy, raw materials and utilities,VC,2017
+GPAI,GPAI countries,36,Energy, raw materials and utilities,VC,2018
+GPAI,GPAI countries,38,Energy, raw materials and utilities,VC,2019
+GPAI,GPAI countries,46,Energy, raw materials and utilities,VC,2020
+GPAI,GPAI countries,91,Energy, raw materials and utilities,VC,2021
+GPAI,GPAI countries,79,Energy, raw materials and utilities,VC,2022
+GPAI,GPAI countries,90,Energy, raw materials and utilities,VC,2023
+GPAI,GPAI countries,90,Energy, raw materials and utilities,VC,2024
+GPAI,GPAI countries,73,Energy, raw materials and utilities,VC,2025
+OECD,OECD countries,12,Energy, raw materials and utilities,VC,2012
+OECD,OECD countries,17,Energy, raw materials and utilities,VC,2013
+OECD,OECD countries,13,Energy, raw materials and utilities,VC,2014
+OECD,OECD countries,16,Energy, raw materials and utilities,VC,2015
+OECD,OECD countries,22,Energy, raw materials and utilities,VC,2016
+OECD,OECD countries,24,Energy, raw materials and utilities,VC,2017
+OECD,OECD countries,33,Energy, raw materials and utilities,VC,2018
+OECD,OECD countries,34,Energy, raw materials and utilities,VC,2019
+OECD,OECD countries,39,Energy, raw materials and utilities,VC,2020
+OECD,OECD countries,85,Energy, raw materials and utilities,VC,2021
+OECD,OECD countries,68,Energy, raw materials and utilities,VC,2022
+OECD,OECD countries,84,Energy, raw materials and utilities,VC,2023
+OECD,OECD countries,79,Energy, raw materials and utilities,VC,2024
+OECD,OECD countries,65,Energy, raw materials and utilities,VC,2025
+USA,United States,3,Energy, raw materials and utilities,VC,2012
+USA,United States,7,Energy, raw materials and utilities,VC,2013
+USA,United States,7,Energy, raw materials and utilities,VC,2014
+USA,United States,9,Energy, raw materials and utilities,VC,2015
+USA,United States,7,Energy, raw materials and utilities,VC,2016
+USA,United States,12,Energy, raw materials and utilities,VC,2017
+USA,United States,14,Energy, raw materials and utilities,VC,2018
+USA,United States,15,Energy, raw materials and utilities,VC,2019
+USA,United States,18,Energy, raw materials and utilities,VC,2020
+USA,United States,29,Energy, raw materials and utilities,VC,2021
+USA,United States,24,Energy, raw materials and utilities,VC,2022
+USA,United States,19,Energy, raw materials and utilities,VC,2023
+USA,United States,29,Energy, raw materials and utilities,VC,2024
+USA,United States,21,Energy, raw materials and utilities,VC,2025
+EU27,EU27,1,Energy, raw materials and utilities,VC,2012
+EU27,EU27,2,Energy, raw materials and utilities,VC,2013
+EU27,EU27,3,Energy, raw materials and utilities,VC,2014
+EU27,EU27,2,Energy, raw materials and utilities,VC,2015
+EU27,EU27,5,Energy, raw materials and utilities,VC,2016
+EU27,EU27,3,Energy, raw materials and utilities,VC,2017
+EU27,EU27,6,Energy, raw materials and utilities,VC,2018
+EU27,EU27,7,Energy, raw materials and utilities,VC,2019
+EU27,EU27,7,Energy, raw materials and utilities,VC,2020
+EU27,EU27,28,Energy, raw materials and utilities,VC,2021
+EU27,EU27,19,Energy, raw materials and utilities,VC,2022
+EU27,EU27,33,Energy, raw materials and utilities,VC,2023
+EU27,EU27,20,Energy, raw materials and utilities,VC,2024
+EU27,EU27,19,Energy, raw materials and utilities,VC,2025
+CHN,China (People's Republic of),2,Energy, raw materials and utilities,VC,2012
+CHN,China (People's Republic of),1,Energy, raw materials and utilities,VC,2014
+CHN,China (People's Republic of),3,Energy, raw materials and utilities,VC,2015
+CHN,China (People's Republic of),4,Energy, raw materials and utilities,VC,2016
+CHN,China (People's Republic of),3,Energy, raw materials and utilities,VC,2017
+CHN,China (People's Republic of),5,Energy, raw materials and utilities,VC,2018
+CHN,China (People's Republic of),8,Energy, raw materials and utilities,VC,2019
+CHN,China (People's Republic of),13,Energy, raw materials and utilities,VC,2020
+CHN,China (People's Republic of),25,Energy, raw materials and utilities,VC,2021
+CHN,China (People's Republic of),24,Energy, raw materials and utilities,VC,2022
+CHN,China (People's Republic of),19,Energy, raw materials and utilities,VC,2023
+CHN,China (People's Republic of),12,Energy, raw materials and utilities,VC,2024
+CHN,China (People's Republic of),22,Energy, raw materials and utilities,VC,2025
+CAN,Canada,4,Energy, raw materials and utilities,VC,2012
+CAN,Canada,6,Energy, raw materials and utilities,VC,2013
+CAN,Canada,2,Energy, raw materials and utilities,VC,2014
+CAN,Canada,2,Energy, raw materials and utilities,VC,2015
+CAN,Canada,7,Energy, raw materials and utilities,VC,2016
+CAN,Canada,3,Energy, raw materials and utilities,VC,2017
+CAN,Canada,3,Energy, raw materials and utilities,VC,2018
+CAN,Canada,1,Energy, raw materials and utilities,VC,2019
+CAN,Canada,3,Energy, raw materials and utilities,VC,2020
+CAN,Canada,9,Energy, raw materials and utilities,VC,2021
+CAN,Canada,3,Energy, raw materials and utilities,VC,2022
+CAN,Canada,5,Energy, raw materials and utilities,VC,2023
+CAN,Canada,3,Energy, raw materials and utilities,VC,2024
+CAN,Canada,8,Energy, raw materials and utilities,VC,2025
+IND,India,1,Energy, raw materials and utilities,VC,2013
+IND,India,2,Energy, raw materials and utilities,VC,2015
+IND,India,1,Energy, raw materials and utilities,VC,2016
+IND,India,3,Energy, raw materials and utilities,VC,2017
+IND,India,2,Energy, raw materials and utilities,VC,2018
+IND,India,4,Energy, raw materials and utilities,VC,2019
+IND,India,3,Energy, raw materials and utilities,VC,2020
+IND,India,4,Energy, raw materials and utilities,VC,2021
+IND,India,6,Energy, raw materials and utilities,VC,2022
+IND,India,5,Energy, raw materials and utilities,VC,2023
+IND,India,9,Energy, raw materials and utilities,VC,2024
+IND,India,6,Energy, raw materials and utilities,VC,2025
+KOR,Korea,1,Energy, raw materials and utilities,VC,2014
+KOR,Korea,1,Energy, raw materials and utilities,VC,2015
+KOR,Korea,1,Energy, raw materials and utilities,VC,2016
+KOR,Korea,1,Energy, raw materials and utilities,VC,2017
+KOR,Korea,5,Energy, raw materials and utilities,VC,2018
+KOR,Korea,2,Energy, raw materials and utilities,VC,2019
+KOR,Korea,1,Energy, raw materials and utilities,VC,2020
+KOR,Korea,8,Energy, raw materials and utilities,VC,2021
+KOR,Korea,5,Energy, raw materials and utilities,VC,2022
+KOR,Korea,8,Energy, raw materials and utilities,VC,2023
+KOR,Korea,9,Energy, raw materials and utilities,VC,2024
+KOR,Korea,2,Energy, raw materials and utilities,VC,2025
+DEU,Germany,1,Energy, raw materials and utilities,VC,2017
+DEU,Germany,1,Energy, raw materials and utilities,VC,2018
+DEU,Germany,2,Energy, raw materials and utilities,VC,2019
+DEU,Germany,2,Energy, raw materials and utilities,VC,2020
+DEU,Germany,9,Energy, raw materials and utilities,VC,2021
+DEU,Germany,10,Energy, raw materials and utilities,VC,2022
+DEU,Germany,10,Energy, raw materials and utilities,VC,2023
+DEU,Germany,4,Energy, raw materials and utilities,VC,2024
+DEU,Germany,4,Energy, raw materials and utilities,VC,2025
+GBR,United Kingdom,1,Energy, raw materials and utilities,VC,2012
+GBR,United Kingdom,2,Energy, raw materials and utilities,VC,2015
+GBR,United Kingdom,1,Energy, raw materials and utilities,VC,2017
+GBR,United Kingdom,1,Energy, raw materials and utilities,VC,2018
+GBR,United Kingdom,1,Energy, raw materials and utilities,VC,2020
+GBR,United Kingdom,2,Energy, raw materials and utilities,VC,2021
+GBR,United Kingdom,6,Energy, raw materials and utilities,VC,2022
+GBR,United Kingdom,6,Energy, raw materials and utilities,VC,2023
+GBR,United Kingdom,7,Energy, raw materials and utilities,VC,2024
+GBR,United Kingdom,5,Energy, raw materials and utilities,VC,2025

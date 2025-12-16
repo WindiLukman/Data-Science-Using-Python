@@ -1,0 +1,138 @@
+Country,Country_label,Deals,INDUSTRY,STAGE,Year
+GPAI,GPAI countries,79,Healthcare, drugs and biotechnology,VC,2012
+GPAI,GPAI countries,121,Healthcare, drugs and biotechnology,VC,2013
+GPAI,GPAI countries,177,Healthcare, drugs and biotechnology,VC,2014
+GPAI,GPAI countries,222,Healthcare, drugs and biotechnology,VC,2015
+GPAI,GPAI countries,284,Healthcare, drugs and biotechnology,VC,2016
+GPAI,GPAI countries,318,Healthcare, drugs and biotechnology,VC,2017
+GPAI,GPAI countries,441,Healthcare, drugs and biotechnology,VC,2018
+GPAI,GPAI countries,517,Healthcare, drugs and biotechnology,VC,2019
+GPAI,GPAI countries,669,Healthcare, drugs and biotechnology,VC,2020
+GPAI,GPAI countries,966,Healthcare, drugs and biotechnology,VC,2021
+GPAI,GPAI countries,876,Healthcare, drugs and biotechnology,VC,2022
+GPAI,GPAI countries,729,Healthcare, drugs and biotechnology,VC,2023
+GPAI,GPAI countries,770,Healthcare, drugs and biotechnology,VC,2024
+GPAI,GPAI countries,598,Healthcare, drugs and biotechnology,VC,2025
+OECD,OECD countries,75,Healthcare, drugs and biotechnology,VC,2012
+OECD,OECD countries,119,Healthcare, drugs and biotechnology,VC,2013
+OECD,OECD countries,171,Healthcare, drugs and biotechnology,VC,2014
+OECD,OECD countries,211,Healthcare, drugs and biotechnology,VC,2015
+OECD,OECD countries,269,Healthcare, drugs and biotechnology,VC,2016
+OECD,OECD countries,278,Healthcare, drugs and biotechnology,VC,2017
+OECD,OECD countries,399,Healthcare, drugs and biotechnology,VC,2018
+OECD,OECD countries,459,Healthcare, drugs and biotechnology,VC,2019
+OECD,OECD countries,603,Healthcare, drugs and biotechnology,VC,2020
+OECD,OECD countries,889,Healthcare, drugs and biotechnology,VC,2021
+OECD,OECD countries,807,Healthcare, drugs and biotechnology,VC,2022
+OECD,OECD countries,671,Healthcare, drugs and biotechnology,VC,2023
+OECD,OECD countries,730,Healthcare, drugs and biotechnology,VC,2024
+OECD,OECD countries,560,Healthcare, drugs and biotechnology,VC,2025
+USA,United States,64,Healthcare, drugs and biotechnology,VC,2012
+USA,United States,91,Healthcare, drugs and biotechnology,VC,2013
+USA,United States,129,Healthcare, drugs and biotechnology,VC,2014
+USA,United States,155,Healthcare, drugs and biotechnology,VC,2015
+USA,United States,165,Healthcare, drugs and biotechnology,VC,2016
+USA,United States,171,Healthcare, drugs and biotechnology,VC,2017
+USA,United States,212,Healthcare, drugs and biotechnology,VC,2018
+USA,United States,230,Healthcare, drugs and biotechnology,VC,2019
+USA,United States,305,Healthcare, drugs and biotechnology,VC,2020
+USA,United States,467,Healthcare, drugs and biotechnology,VC,2021
+USA,United States,361,Healthcare, drugs and biotechnology,VC,2022
+USA,United States,303,Healthcare, drugs and biotechnology,VC,2023
+USA,United States,340,Healthcare, drugs and biotechnology,VC,2024
+USA,United States,265,Healthcare, drugs and biotechnology,VC,2025
+CHN,China (People's Republic of),6,Healthcare, drugs and biotechnology,VC,2012
+CHN,China (People's Republic of),7,Healthcare, drugs and biotechnology,VC,2013
+CHN,China (People's Republic of),23,Healthcare, drugs and biotechnology,VC,2014
+CHN,China (People's Republic of),44,Healthcare, drugs and biotechnology,VC,2015
+CHN,China (People's Republic of),56,Healthcare, drugs and biotechnology,VC,2016
+CHN,China (People's Republic of),61,Healthcare, drugs and biotechnology,VC,2017
+CHN,China (People's Republic of),83,Healthcare, drugs and biotechnology,VC,2018
+CHN,China (People's Republic of),70,Healthcare, drugs and biotechnology,VC,2019
+CHN,China (People's Republic of),127,Healthcare, drugs and biotechnology,VC,2020
+CHN,China (People's Republic of),212,Healthcare, drugs and biotechnology,VC,2021
+CHN,China (People's Republic of),197,Healthcare, drugs and biotechnology,VC,2022
+CHN,China (People's Republic of),191,Healthcare, drugs and biotechnology,VC,2023
+CHN,China (People's Republic of),154,Healthcare, drugs and biotechnology,VC,2024
+CHN,China (People's Republic of),130,Healthcare, drugs and biotechnology,VC,2025
+KOR,Korea,1,Healthcare, drugs and biotechnology,VC,2012
+KOR,Korea,7,Healthcare, drugs and biotechnology,VC,2014
+KOR,Korea,9,Healthcare, drugs and biotechnology,VC,2015
+KOR,Korea,21,Healthcare, drugs and biotechnology,VC,2016
+KOR,Korea,26,Healthcare, drugs and biotechnology,VC,2017
+KOR,Korea,53,Healthcare, drugs and biotechnology,VC,2018
+KOR,Korea,73,Healthcare, drugs and biotechnology,VC,2019
+KOR,Korea,112,Healthcare, drugs and biotechnology,VC,2020
+KOR,Korea,139,Healthcare, drugs and biotechnology,VC,2021
+KOR,Korea,117,Healthcare, drugs and biotechnology,VC,2022
+KOR,Korea,92,Healthcare, drugs and biotechnology,VC,2023
+KOR,Korea,89,Healthcare, drugs and biotechnology,VC,2024
+KOR,Korea,62,Healthcare, drugs and biotechnology,VC,2025
+EU27,EU27,3,Healthcare, drugs and biotechnology,VC,2012
+EU27,EU27,12,Healthcare, drugs and biotechnology,VC,2013
+EU27,EU27,10,Healthcare, drugs and biotechnology,VC,2014
+EU27,EU27,16,Healthcare, drugs and biotechnology,VC,2015
+EU27,EU27,30,Healthcare, drugs and biotechnology,VC,2016
+EU27,EU27,24,Healthcare, drugs and biotechnology,VC,2017
+EU27,EU27,43,Healthcare, drugs and biotechnology,VC,2018
+EU27,EU27,55,Healthcare, drugs and biotechnology,VC,2019
+EU27,EU27,67,Healthcare, drugs and biotechnology,VC,2020
+EU27,EU27,95,Healthcare, drugs and biotechnology,VC,2021
+EU27,EU27,110,Healthcare, drugs and biotechnology,VC,2022
+EU27,EU27,102,Healthcare, drugs and biotechnology,VC,2023
+EU27,EU27,122,Healthcare, drugs and biotechnology,VC,2024
+EU27,EU27,86,Healthcare, drugs and biotechnology,VC,2025
+GBR,United Kingdom,4,Healthcare, drugs and biotechnology,VC,2012
+GBR,United Kingdom,9,Healthcare, drugs and biotechnology,VC,2013
+GBR,United Kingdom,10,Healthcare, drugs and biotechnology,VC,2014
+GBR,United Kingdom,11,Healthcare, drugs and biotechnology,VC,2015
+GBR,United Kingdom,21,Healthcare, drugs and biotechnology,VC,2016
+GBR,United Kingdom,20,Healthcare, drugs and biotechnology,VC,2017
+GBR,United Kingdom,30,Healthcare, drugs and biotechnology,VC,2018
+GBR,United Kingdom,27,Healthcare, drugs and biotechnology,VC,2019
+GBR,United Kingdom,30,Healthcare, drugs and biotechnology,VC,2020
+GBR,United Kingdom,68,Healthcare, drugs and biotechnology,VC,2021
+GBR,United Kingdom,81,Healthcare, drugs and biotechnology,VC,2022
+GBR,United Kingdom,53,Healthcare, drugs and biotechnology,VC,2023
+GBR,United Kingdom,74,Healthcare, drugs and biotechnology,VC,2024
+GBR,United Kingdom,42,Healthcare, drugs and biotechnology,VC,2025
+JPN,Japan,1,Healthcare, drugs and biotechnology,VC,2014
+JPN,Japan,2,Healthcare, drugs and biotechnology,VC,2015
+JPN,Japan,5,Healthcare, drugs and biotechnology,VC,2016
+JPN,Japan,10,Healthcare, drugs and biotechnology,VC,2017
+JPN,Japan,21,Healthcare, drugs and biotechnology,VC,2018
+JPN,Japan,25,Healthcare, drugs and biotechnology,VC,2019
+JPN,Japan,17,Healthcare, drugs and biotechnology,VC,2020
+JPN,Japan,41,Healthcare, drugs and biotechnology,VC,2021
+JPN,Japan,46,Healthcare, drugs and biotechnology,VC,2022
+JPN,Japan,52,Healthcare, drugs and biotechnology,VC,2023
+JPN,Japan,50,Healthcare, drugs and biotechnology,VC,2024
+JPN,Japan,57,Healthcare, drugs and biotechnology,VC,2025
+IND,India,1,Healthcare, drugs and biotechnology,VC,2012
+IND,India,2,Healthcare, drugs and biotechnology,VC,2013
+IND,India,5,Healthcare, drugs and biotechnology,VC,2014
+IND,India,8,Healthcare, drugs and biotechnology,VC,2015
+IND,India,10,Healthcare, drugs and biotechnology,VC,2016
+IND,India,29,Healthcare, drugs and biotechnology,VC,2017
+IND,India,22,Healthcare, drugs and biotechnology,VC,2018
+IND,India,32,Healthcare, drugs and biotechnology,VC,2019
+IND,India,34,Healthcare, drugs and biotechnology,VC,2020
+IND,India,44,Healthcare, drugs and biotechnology,VC,2021
+IND,India,32,Healthcare, drugs and biotechnology,VC,2022
+IND,India,24,Healthcare, drugs and biotechnology,VC,2023
+IND,India,26,Healthcare, drugs and biotechnology,VC,2024
+IND,India,21,Healthcare, drugs and biotechnology,VC,2025
+FRA,France,1,Healthcare, drugs and biotechnology,VC,2012
+FRA,France,5,Healthcare, drugs and biotechnology,VC,2013
+FRA,France,2,Healthcare, drugs and biotechnology,VC,2014
+FRA,France,5,Healthcare, drugs and biotechnology,VC,2015
+FRA,France,7,Healthcare, drugs and biotechnology,VC,2016
+FRA,France,9,Healthcare, drugs and biotechnology,VC,2017
+FRA,France,16,Healthcare, drugs and biotechnology,VC,2018
+FRA,France,11,Healthcare, drugs and biotechnology,VC,2019
+FRA,France,19,Healthcare, drugs and biotechnology,VC,2020
+FRA,France,23,Healthcare, drugs and biotechnology,VC,2021
+FRA,France,25,Healthcare, drugs and biotechnology,VC,2022
+FRA,France,25,Healthcare, drugs and biotechnology,VC,2023
+FRA,France,26,Healthcare, drugs and biotechnology,VC,2024
+FRA,France,20,Healthcare, drugs and biotechnology,VC,2025
